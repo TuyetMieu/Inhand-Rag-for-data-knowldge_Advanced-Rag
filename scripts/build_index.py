@@ -1,6 +1,7 @@
 """Dựng lại hai collection Qdrant "luat" và "hoso" từ các file chunk.
 
-Cần Qdrant đang chạy (xem README) và GPU trống khoảng 2 GB: tắt Ollama trước khi chạy.
+Ghi vào Qdrant nhúng (data/qdrant_local; hoặc máy chủ nếu đặt QDRANT_URL). Cần GPU trống khoảng 2 GB: tắt Ollama
+và app desktop trước khi chạy.
 Embed khoảng 6.000 chunk mất chừng 1,5–2 phút trên RTX 5070 Laptop.
 
 Cách chạy (từ gốc repo):

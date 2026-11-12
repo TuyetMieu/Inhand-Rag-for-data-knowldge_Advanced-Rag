@@ -29,8 +29,23 @@ INDEXES = {
 STATS = ROOT / "data" / "index_stats.json"  # avgdl của BM25 cho từng collection
 
 
+LOCAL_PATH = ROOT / "data" / "qdrant_local"
+_client: QdrantClient | None = None
+
+
 def client() -> QdrantClient:
-    return QdrantClient(url=os.environ.get("QDRANT_URL", "http://localhost:6333"), timeout=60)
+    """Mặc định Qdrant nhúng trong tiến trình (lưu ở data/qdrant_local, không mở cổng). Chế độ này khóa thư mục,
+    nên trong một tiến trình chỉ mở một lần và hai chương trình không dùng chung cùng lúc.
+    Đặt QDRANT_URL nếu muốn dùng máy chủ Qdrant như trước."""
+    global _client
+    if os.environ.get("QDRANT_URL"):
+        return QdrantClient(url=os.environ["QDRANT_URL"], timeout=60)
+    if _client is None:
+        LOCAL_PATH.mkdir(parents=True, exist_ok=True)
+        _client = QdrantClient(path=str(LOCAL_PATH))
+        import atexit
+        atexit.register(_client.close)  # đóng trước khi Python tắt, tránh lỗi "sys.meta_path is None"
+    return _client
 
 
 def load(name: str) -> list[dict]:
@@ -54,6 +69,8 @@ def recreate(cl: QdrantClient, name: str) -> None:
         vectors_config={"dense": models.VectorParams(size=DIM, distance=models.Distance.COSINE)},
         sparse_vectors_config={"bm25": models.SparseVectorParams(modifier=models.Modifier.IDF)},
     )
+    if _client is not None and cl is _client:
+        return  # Qdrant nhúng không dùng payload index (lọc vẫn chạy), tạo chỉ gây cảnh báo
     kinds = {"keyword": models.PayloadSchemaType.KEYWORD, "integer": models.PayloadSchemaType.INTEGER}
     for field, kind in INDEXES[name].items():
         cl.create_payload_index(name, field, field_schema=kinds[kind])

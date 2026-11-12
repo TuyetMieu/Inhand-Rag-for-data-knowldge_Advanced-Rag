@@ -51,6 +51,8 @@ LEGAL_TERMS = {
 }
 RE_HOI_MAU = re.compile(r"\b(mẫu|phụ lục)\b", re.I)
 MAX_REWRITES = 1
+# App gán hàm nhận từng mẩu chữ của bước answer để hiện bản nháp trong lúc sinh (app chỉ hỏi một câu một lúc).
+ON_TOKEN = None
 SOURCES = {"hoso": ("hoso",), "luat": ("luat",), "ca_hai": ("hoso", "luat")}
 RE_MA_HO_SO = re.compile(r"\bKH\d{3,}\b")
 
@@ -61,6 +63,7 @@ class State(TypedDict, total=False):
     nguon: str
     cau_hoi: str
     ma_ho_so: str
+    ma_mac_dinh: str  # hồ sơ đang chọn trong app, dùng khi câu hỏi không nêu mã
     queries: dict[str, str]  # truy vấn theo collection
     hits: dict[str, list[dict]]
     pinned: list[dict]
@@ -143,7 +146,7 @@ def understand(state: State) -> dict:
         for word, term in LEGAL_TERMS.items():
             ql = re.sub(word, term, ql, flags=re.I)
         queries["luat"] = ql
-    return {"nguon": nguon, "cau_hoi": cau_hoi, "ma_ho_so": m.group(0) if m else MA_HO_SO,
+    return {"nguon": nguon, "cau_hoi": cau_hoi, "ma_ho_so": m.group(0) if m else (state.get("ma_mac_dinh") or MA_HO_SO),
             "queries": queries, "rewrites": state.get("rewrites", 0)}
 
 
@@ -307,7 +310,7 @@ def answer(state: State) -> dict:
         user = "TÀI LIỆU:\n%s\n\n%s" % (context_block(contexts), P.ANSWER.format(question=state["cau_hoi"]))
         try:
             r = llm.chat([{"role": "system", "content": P.SYSTEM}, {"role": "user", "content": user}],
-                         max_tokens=ANSWER_MAX_TOKENS)
+                         max_tokens=ANSWER_MAX_TOKENS, on_token=ON_TOKEN)
             return {"raw_answer": r.text, "truncated": r.done_reason == "length", "contexts": contexts}
         except llm.LLMError as e:
             if "context size" not in str(e) or len(contexts) <= 1:
@@ -331,6 +334,46 @@ RE_EMPTY_PAREN = re.compile(r"\(\s*[,;]?\s*\)")
 RE_LOOSE_SEP = re.compile(r"(?:\s*[,;])+\s*([.;]|$)|(?<=\])(?:\s*[,;]){2,}")  # ", , ;" còn lại sau khi gỡ mã
 RE_RESTATE = re.compile(r"code tính|kết luận|kết quả kiểm tra", re.I)
 RE_LUAT_TEXT = re.compile(r"^([A-Z0-9]+-\d{4})\s*(?:-D|,?\s*Điều\s*)(\d+)", re.I)
+
+
+# Kiểm số liệu: số tiền/CCCD/tài khoản (>= 5 chữ số) và ngày trong câu trả lời phải có trong tài liệu
+RE_BIG_NUM = re.compile(r"(?<![\w.,/])(\d{1,3}(?:\.\d{3})+|\d{5,})(?![\w%]|[.,]\d|/\d)")
+RE_DATE = re.compile(r"(?<!\d)(\d{1,2})/(\d{1,2})/(\d{4})(?!\d)")
+RE_UNIT = re.compile(r"(\d+(?:[.,]\d+)?)\s*(triệu|tỷ|tỉ)\b", re.I)
+RE_DATA_VALUE = re.compile(r"\s*([A-ZÀ-Ỹ][\wÀ-ỹ]*(?: [A-ZÀ-Ỹ][\wÀ-ỹ]*){1,4}):.*?dữ liệu khách hàng ghi (\d{6,})")
+UNIT = {"triệu": 10**6, "tỷ": 10**9, "tỉ": 10**9}
+
+
+def numbers_in(text: str) -> set[str]:
+    """Số đã chuẩn hóa: '3.038.686.489' -> '3038686489', '150 triệu' -> '150000000', '5/12/2027' -> '5/12/2027'."""
+    out = {m.group(1).replace(".", "") for m in RE_BIG_NUM.finditer(text)}
+    out |= {"%d/%d/%s" % (int(d), int(mo), y) for d, mo, y in RE_DATE.findall(text)}
+    for n, u in RE_UNIT.findall(text):
+        out.add(str(round(float(n.replace(",", ".")) * UNIT[u.lower()])))
+    return out
+
+
+def ungrounded_numbers(line: str, source: set[str]) -> list[str]:
+    return sorted(n for n in numbers_in(RE_CITE.sub(" ", line)) if n not in source)
+
+
+def rule_data_values(rules: list[dict]) -> dict[str, str]:
+    """{tên người: giá trị trong dữ liệu khách hàng} mà code quy tắc đã đọc (vd R13: CCCD)."""
+    out = {}
+    for r in rules:
+        for seg in re.split(r"(?<=\d)\.\s+", r.get("chi_tiet", "")):
+            m = RE_DATA_VALUE.match(seg)
+            if m:
+                out[m.group(1)] = m.group(2)
+    return out
+
+
+def contradicts_rule(line: str, data_values: dict[str, str]) -> bool:
+    """Dòng nói 'dữ liệu khách hàng ... ghi X' cho một người, mà X khác giá trị code đã đọc."""
+    if "dữ liệu khách hàng" not in line.lower():
+        return False
+    nums = {n for n in numbers_in(line) if "/" not in n}
+    return any(name in line and nums and val not in nums for name, val in data_values.items())
 
 
 def normalize_cite(raw: str) -> str:
@@ -379,6 +422,10 @@ def verify(state: State) -> dict:
             if d not in rule_docs:
                 rule_docs.append(d)
     kept, removed, used = [], [], []
+    source = numbers_in("\n".join([state.get("question", ""), state.get("cau_hoi", "")]
+                                  + [c["label"] + "\n" + c["text"] for c in state["contexts"]]
+                                  + [r.get("chi_tiet", "") + " " + r.get("nhan_xet_chuyen_gia", "") for r in rules]))
+    data_values = rule_data_values(rules)
     raw = state.get("raw_answer", "")
     lines = [] if P.NOT_ENOUGH.rstrip(".") in raw else [x for x in raw.splitlines() if x.strip()]
     if state.get("truncated") and lines:
@@ -411,6 +458,13 @@ def verify(state: State) -> dict:
         dieu_named = set(RE_DIEU_NAMED.findall(line))
         if dieu_cited and dieu_named and not dieu_named & dieu_cited:
             removed.append(line)  # nêu "Điều 25" nhưng trích mã của Điều khác
+            continue
+        missing = ungrounded_numbers(line, source)
+        if missing:
+            removed.append("%s  (số không có trong tài liệu: %s)" % (line, ", ".join(missing)))
+            continue
+        if contradicts_rule(line, data_values):
+            removed.append("%s  (trái với dữ liệu khách hàng mà code đã đọc)" % line)
             continue
         kept.append(line)
         used += [k for k in dict.fromkeys(good) if k not in used]

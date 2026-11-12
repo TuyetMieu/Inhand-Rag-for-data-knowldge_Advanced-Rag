@@ -39,6 +39,22 @@ def build():
     return g.compile()
 
 
-def ask(question: str, history: list[dict] | None = None) -> dict:
+def _start(question: str, history: list[dict] | None, ma_ho_so: str | None) -> dict:
+    s = {"question": question, "history": history or [], "timing": {}, "rewrites": 0}
+    if ma_ho_so:
+        s["ma_mac_dinh"] = ma_ho_so
+    return s
+
+
+def ask(question: str, history: list[dict] | None = None, ma_ho_so: str | None = None) -> dict:
     """Chạy cả đồ thị cho một câu hỏi; trả về state cuối (answer, citations, contexts, timing...)."""
-    return build().invoke({"question": question, "history": history or [], "timing": {}, "rewrites": 0})
+    return build().invoke(_start(question, history, ma_ho_so))
+
+
+def ask_steps(question: str, history: list[dict] | None = None, ma_ho_so: str | None = None):
+    """Như ask nhưng trả từng bước: yield (tên node, state đến lúc đó); bước cuối là state đầy đủ."""
+    state = _start(question, history, ma_ho_so)
+    for upd in build().stream(state, stream_mode="updates"):
+        for node, out in upd.items():
+            state.update(out or {})
+            yield node, state

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InHand RAG</title>
+<link rel="stylesheet" href="app.css">
+<script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+</head>
+<body>
+<div id="splash">
+  <div class="splash-box">
+    <div class="logo big">IH</div>
+    <h1>InHand RAG</h1>
+    <p class="muted">Trợ lý hồ sơ và pháp lý bất động sản, chạy hoàn toàn trên máy này</p>
+    <div class="spinner"></div>
+    <p id="splash-detail" class="muted small">Đang khởi động…</p>
+  </div>
+</div>
+
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand"><div class="logo">IH</div><span>InHand RAG</span></div>
+    <button class="new-chat" id="btn-new-chat"><span>＋</span> Cuộc trò chuyện mới</button>
+    <nav>
+      <button class="nav active" data-tab="chat"><span class="ico">💬</span>Chat</button>
+      <button class="nav" data-tab="hoso"><span class="ico">📁</span>Hồ sơ khách hàng</button>
+      <button class="nav" data-tab="ocr"><span class="ico">🖼</span>OCR ảnh</button>
+    </nav>
+    <div class="side-label">Gần đây</div>
+    <div id="sessions"></div>
+    <div class="side-foot">
+      <div class="small muted">Khách đang chọn</div>
+      <div id="current-customer" class="current-customer">—</div>
+      <div id="model-status" class="small muted"></div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- CHAT -->
+    <section id="tab-chat" class="tab active">
+      <header class="topbar">
+        <div><span class="title" id="chat-title">Cuộc trò chuyện mới</span></div>
+        <div class="chip" id="chat-customer-chip" title="Đổi khách ở tab Hồ sơ khách hàng">—</div>
+      </header>
+      <div id="chat-scroll">
+        <div id="chat-empty" class="empty">
+          <h2>Hỏi về hồ sơ khách hàng hoặc quy định pháp luật</h2>
+          <div class="suggest">
+            <button>Tiền đặt cọc của khách này có đúng quy định không?</button>
+            <button>Tiến độ thanh toán có vượt mức được thu trước khi bàn giao không?</button>
+            <button>Hồ sơ vay còn thiếu giấy tờ gì?</button>
+            <button>Chủ đầu tư phải nộp hồ sơ cấp sổ trong thời hạn nào, đã đúng hạn chưa?</button>
+          </div>
+        </div>
+        <div id="messages"></div>
+      </div>
+      <div class="composer-wrap">
+        <div class="composer">
+          <textarea id="input" rows="1" placeholder="Nhập câu hỏi… (Enter để gửi, Shift+Enter xuống dòng)"></textarea>
+          <button id="btn-send" title="Gửi">➤</button>
+        </div>
+        <div class="small muted center">Câu trả lời do mô hình tạo từ tài liệu trong kho; kết luận quy tắc do code tính. Hãy kiểm tra nguồn trước khi dùng.</div>
+      </div>
+    </section>
+
+    <!-- HỒ SƠ -->
+    <section id="tab-hoso" class="tab">
+      <header class="topbar"><span class="title">Hồ sơ khách hàng</span></header>
+      <div class="hoso-layout">
+        <div class="cust-list">
+          <input id="cust-search" placeholder="Tìm mã, tên, mã căn…">
+          <label class="small muted"><input type="checkbox" id="only-hoso" checked> Chỉ khách có hồ sơ</label>
+          <div id="customers"></div>
+        </div>
+        <div class="cust-detail" id="cust-detail">
+          <div class="empty"><h2>Chọn một khách hàng</h2><p class="muted">Danh sách tài liệu, thông tin giao dịch và kết quả kiểm quy tắc sẽ hiện ở đây.</p></div>
+        </div>
+        <div class="doc-viewer" id="doc-viewer">
+          <div class="empty small muted">Bấm vào một tài liệu để xem nội dung</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OCR -->
+    <section id="tab-ocr" class="tab">
+      <header class="topbar">
+        <span class="title">OCR ảnh hồ sơ</span>
+        <div class="chip" id="ocr-customer-chip">—</div>
+      </header>
+      <div class="ocr-layout">
+        <div class="ocr-left">
+          <div id="dropzone" class="dropzone">
+            <div class="drop-ico">⬆</div>
+            <div><b>Kéo thả ảnh hoặc PDF vào đây</b></div>
+            <div class="muted small">hoặc</div>
+            <button id="btn-pick" class="btn">Chọn file…</button>
+            <div class="muted small">PNG, JPG, TIFF, PDF · xử lý trên máy, không gửi đi đâu</div>
+          </div>
+          <div id="ocr-preview" class="ocr-preview hidden"></div>
+          <button id="btn-ocr" class="btn primary" disabled>Nhận dạng chữ</button>
+          <div id="ocr-status" class="small muted"></div>
+        </div>
+        <div class="ocr-right">
+          <div class="ocr-toolbar">
+            <label class="small"><input type="radio" name="ocrview" value="text" checked> Đã sửa dấu</label>
+            <label class="small"><input type="radio" name="ocrview" value="raw"> Chữ OCR thô</label>
+            <span id="ocr-meta" class="small muted"></span>
+          </div>
+          <textarea id="ocr-text" placeholder="Kết quả nhận dạng sẽ hiện ở đây, có thể sửa tay trước khi lưu."></textarea>
+          <div id="ocr-fixes" class="small muted"></div>
+          <div class="ocr-save">
+            <input id="ocr-title" placeholder="Tên tài liệu (ví dụ: Ảnh CCCD chồng, Phiếu thu đợt 2)">
+            <button id="btn-save-doc" class="btn primary" disabled>Lưu vào hồ sơ và đưa vào tìm kiếm</button>
+          </div>
+          <div id="ocr-saved" class="small"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

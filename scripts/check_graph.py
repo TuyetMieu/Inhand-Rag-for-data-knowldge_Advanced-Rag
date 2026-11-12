@@ -21,7 +21,8 @@ from inhand_rag.graph.nodes import normalize_cite, resources  # noqa: E402
 from inhand_rag.retrieve.rerank import CANDIDATES as RERANK_K  # noqa: E402
 
 EXTRA = [  # (id, câu hỏi, nguồn vàng)
-    ("a1", "Đợt 2 KH002 bao nhiêu là vốn tự có, bao nhiêu là vốn vay?", ["KH002-G3-006", "KH002-G3-009", "KH002-G2-032"]),
+    # G3-028 (Đề nghị giải ngân đợt 2) có bảng cơ cấu nguồn vốn ghi đúng vốn tự có / vay của đợt 2
+    ("a1", "Đợt 2 KH002 bao nhiêu là vốn tự có, bao nhiêu là vốn vay?", ["KH002-G3-006", "KH002-G3-009", "KH002-G2-032", "KH002-G3-028"]),
     ("a2", "Ai là người làm chứng khi ký hợp đồng đặt cọc của KH002?", ["KH002-G1-011"]),
     ("a3", "Biên bản bàn giao căn CT2-04 ghi nhận những thiết bị gì?", ["KH002-G4-007", "KH002-G4-008"]),
 ]

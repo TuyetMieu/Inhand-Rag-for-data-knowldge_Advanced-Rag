@@ -275,6 +275,51 @@ Nhà hình thành trong tương lai được suy ra từ dữ liệu (ký HĐMB 
 
 Trong pipeline, bước `legal_checks` (sau `expand`) chọn quy tắc theo `tu_khoa` trong câu hỏi, đặt kết quả lên đầu tài liệu (mã `KQ-R03`) kèm đúng khoản luật làm căn cứ. Bước `verify` tự in kết luận của quy tắc ở đầu câu trả lời (Granite chép lại hay sai hoặc viết ngược), phần Granite viết đứng sau dưới mục "Giải thích". Lần đo đầu với bước này (15 câu, không rerank): g01–g04 nêu đúng kết luận và số liệu, g06 nêu "chưa xác định đồng vay", g08 nêu thu nhập lệch 400/500 triệu, g11 nêu 3 dạng số CCCD; trung vị 13,9 s mỗi câu.
 
+## App desktop (chạy hoàn toàn trên máy, không mở cổng)
+
+Cửa sổ PySide6 6.12 với 3 tab: **Chat** (hỏi theo khách đang chọn, hiện từng bước và bản nháp trong lúc Granite viết, bấm mã nguồn để mở tài liệu), **Hồ sơ khách hàng** (50 khách trong SQLite; KH002 có 117 tài liệu theo giai đoạn, kết quả 15 quy tắc, xem nội dung), **OCR ảnh** (kéo thả ảnh/PDF, EasyOCR + sửa dấu, sửa tay rồi lưu vào hồ sơ và chỉ mục để hỏi được ngay).
+
+Không có máy chủ nào: giao diện HTML trong QWebEngineView nói chuyện với Python qua QWebChannel; Granite chạy trong tiến trình bằng llama-cpp-python (đọc thẳng file GGUF trong `models\blobs`, không cần Ollama); Qdrant ở chế độ nhúng (`data\qdrant_local`, không cần `qdrant.exe`). Đặt `LLM_BACKEND=ollama` hoặc `QDRANT_URL=...` để quay lại cách cũ.
+
+Cài lần đầu (tắt Ollama trước; file wheel llama-cpp-python bản CUDA 13.0 đã tải vào `tools\wheels`):
+
+```bat
+set UV_CACHE_DIR=%CD%\.cache\uv
+```
+```bat
+uv pip install --python .venv\Scripts\python.exe tools\wheels\llama_cpp_python-0.3.36-py3-none-win_amd64.whl pyside6==6.12.0
+```
+```bat
+.venv\Scripts\python scripts\check_llamacpp.py
+```
+```bat
+.venv\Scripts\python scripts\build_index.py
+```
+
+Mở app: nhấp đúp `run_app.bat`. Lần đầu nên chạy có cửa sổ lệnh để thấy lỗi:
+
+```bat
+set PYTHONPATH=%CD%\src
+```
+```bat
+.venv\Scripts\python -m inhand_rag.app
+```
+
+GPU 8 GB: Granite (~5,8 GB) chiếm gần hết, nên embedding và OCR chạy trên CPU; tắt game và app dùng GPU trước khi demo. Qdrant nhúng khóa thư mục `data\qdrant_local`, nên không chạy `check_graph.py` khi app đang mở. Tài liệu thêm qua OCR lưu ở `data\hoso\<mã>\UP\` và `uploads.json`; lịch sử chat ở `data\app\chat.sqlite3`.
+
+### Chấm điểm bằng DeepEval
+
+`scripts/eval_deepeval.py` chạy pipeline trên 12 câu vàng và a1–a3, rồi chấm faithfulness, answer relevancy, contextual precision và contextual recall. Giám khảo là chính Granite chạy trong tiến trình, không gọi API ngoài. Script tắt telemetry của DeepEval và để mọi file của nó trong `.cache\deepeval`. Giám khảo 8B tự chấm nên điểm dùng để so các phiên bản pipeline với nhau; lý do từng điểm nằm trong `eval\results\deepeval_*.json`. Mất khoảng 40 phút cho 15 câu (đóng app trước).
+
+```bat
+uv pip install --python .venv\Scripts\python.exe deepeval==4.3.4
+```
+```bat
+.venv\Scripts\python -W ignore scripts\eval_deepeval.py
+```
+
+Kết quả 13/11/2026: faithfulness 0,75, answer relevancy 0,73, contextual precision 0,97, contextual recall 0,86. `scripts/compare_embed.py` so harrier với EmbeddingGemma 2: Gemma kém ở phần luật (MRR 0,42 so với 0,66), nên giữ harrier.
+
 ## Cấu trúc
 
 ```
@@ -286,11 +331,17 @@ src/inhand_rag/index/          BM25 thưa, ghi Qdrant
 src/inhand_rag/retrieve/       hybrid RRF, rerank, mở rộng chunk cha, tra trích dẫn Điều/Khoản
 src/inhand_rag/graph/          đồ thị LangGraph: prompts, nodes, graph (ask)
 src/inhand_rag/rules/          legal_checks: quy tắc pháp lý và nhất quán dữ liệu do code tính
+src/inhand_rag/app/            app desktop PySide6: backend.py (dữ liệu, hỏi đáp, OCR), main.py (cửa sổ), ui/
+run_app.bat                  mở app desktop
+scripts/check_llamacpp.py    kiểm Granite chạy trong tiến trình bằng llama-cpp-python
 scripts/legal_check.py       chạy mọi quy tắc trên một hồ sơ
 scripts/build_index.py       dựng collection luat, hoso
 scripts/check_hybrid.py      so BM25 / vector / hybrid / rerank
 scripts/ask.py               hỏi pipeline từ dòng lệnh
 scripts/check_graph.py       đo pipeline trên câu vàng và câu ngoài phạm vi
+scripts/eval_deepeval.py     chấm pipeline bằng DeepEval, giám khảo Granite
+scripts/compare_embed.py     so model embedding (harrier, EmbeddingGemma 2)
+scripts/check_llamacpp.py    kiểm Granite chạy trong tiến trình (llama.cpp)
 scripts/check_env.py         kiểm GPU, embedding, Qdrant
 scripts/check_hoso_vs_bang.py  đối chiếu hồ sơ docx với SQLite
 scripts/smoke_llm.py         kiểm nhanh LLM
