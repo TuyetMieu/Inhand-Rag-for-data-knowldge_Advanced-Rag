@@ -69,6 +69,7 @@ class State(TypedDict, total=False):
     rewrites: int
     raw_answer: str
     truncated: bool  # câu trả lời bị cắt vì hết max_tokens
+    rule_results: list[dict]  # kết quả quy tắc đưa vào ngữ cảnh (rules/legal_checks.py)
     answer: str
     citations: list[dict]
     removed: list[str]
@@ -222,14 +223,64 @@ def expand(state: State) -> dict:
     return {"contexts": contexts}
 
 
+# ④b ------------------------------------------------------------------------------------------------
+@timed("legal_checks")
+def legal_checks(state: State) -> dict:
+    """Quy tắc liên quan câu hỏi (rules/legal_checks.py, code tính) đưa lên đầu ngữ cảnh, kèm khoản luật làm
+    căn cứ nếu truy hồi chưa lấy được Điều đó. LLM chép kết luận và số liệu, không tự tính."""
+    from inhand_rag.rules import legal_checks as LC
+
+    try:
+        results = LC.select(LC.run(state["ma_ho_so"]), state["question"] + " " + state.get("cau_hoi", ""))
+    except FileNotFoundError:  # hồ sơ chưa có manifest/SQLite
+        return {"rule_results": []}
+    contexts = list(state["contexts"])
+    front, have = [], set()
+    for r in results:
+        front.append({"src": "quy_tac", "key": r.key, "label": "Kết quả kiểm tra %s (code tính): %s" % (r.id, r.ten),
+                      "vi_tri": "", "text": r.to_text(), "cat_bot": False, "child_ids": []})
+        for c in r.can_cu:
+            if not c["key"] or c["key"] in have:
+                continue
+            have.add(c["key"])
+            found = next((x for x in contexts if x["key"] == c["key"]), None)
+            if found:  # truy hồi đã lấy Điều này: đưa lên đầu để không bị cắt khi giữ ngân sách
+                contexts.remove(found)
+                front.append(found)
+            else:
+                front.append({"src": "luat", "key": c["key"], "label": c["label"], "vi_tri": "",
+                              "text": _khoan_text(c["key"], c["label"]) or c.get("trich", ""),
+                              "cat_bot": False, "child_ids": []})
+    contexts = front + contexts
+    while len(contexts) > len(front) and sum(len(c["text"]) for c in contexts) > MAX_CONTEXT_CHARS:
+        contexts.pop()  # bỏ đoạn truy hồi xếp cuối để giữ ngân sách
+    return {"contexts": contexts, "rule_results": [r.to_dict() for r in results]}
+
+
+def _khoan_text(key: str, label: str) -> str:
+    """Văn bản đúng khoản ghi trong nhãn căn cứ ("... Điều 25 khoản 1"), không thì cả Điều (cắt 2.500 ký tự)."""
+    vb, dieu = key.rsplit("-D", 1)
+    m = re.search(r"khoản (\d+)", label)
+    try:
+        dieu_tab, chunks = citation._load(str(ROOT / "data" / "luat"))
+    except FileNotFoundError:
+        return ""
+    if m:
+        parts = chunks.get((vb, int(dieu), int(m.group(1))), [])
+        if parts:
+            return "\n".join(p["text"] for p in parts)
+    d = dieu_tab.get(key)
+    return d["text"][:2500] if d else ""
+
+
 def context_block(contexts: list[dict]) -> str:
     return "\n\n".join("[%s] %s\n%s" % (c["key"], c["label"], c["text"]) for c in contexts)
 
 
 # ⑥ grade: cạnh điều kiện sau answer ----------------------------------------------------------------
 def grade(state: State) -> str:
-    if P.NOT_ENOUGH.rstrip(".") not in state.get("raw_answer", ""):
-        return "verify"
+    if P.NOT_ENOUGH.rstrip(".") not in state.get("raw_answer", "") or state.get("rule_results"):
+        return "verify"  # có kết quả quy tắc do code tính thì vẫn trả lời bằng kết quả đó
     return "rewrite" if state.get("rewrites", 0) < MAX_REWRITES else "refuse"
 
 
@@ -275,6 +326,10 @@ def out_of_scope(state: State) -> dict:
 # ⑦ ------------------------------------------------------------------------------------------------
 RE_CITE = re.compile(r"\[([^\[\]]+)\]")
 RE_DIEU_NAMED = re.compile(r"Điều\s+(\d+)")
+RE_DOC_KEY = re.compile(r"\b[A-Z]{2}\d{3}-(?:G\d|QL)-\d{3}\b")
+RE_EMPTY_PAREN = re.compile(r"\(\s*[,;]?\s*\)")
+RE_LOOSE_SEP = re.compile(r"(?:\s*[,;])+\s*([.;]|$)|(?<=\])(?:\s*[,;]){2,}")  # ", , ;" còn lại sau khi gỡ mã
+RE_RESTATE = re.compile(r"code tính|kết luận|kết quả kiểm tra", re.I)
 RE_LUAT_TEXT = re.compile(r"^([A-Z0-9]+-\d{4})\s*(?:-D|,?\s*Điều\s*)(\d+)", re.I)
 
 
@@ -292,33 +347,86 @@ def normalize_cite(raw: str) -> str:
     return m.group(1) if m else s
 
 
+KET_QUA_VI = {"dat": "ĐẠT", "vi_pham": "VI PHẠM", "thieu": "THIẾU", "lech": "LỆCH", "chua_kiem": "CHƯA KIỂM TỰ ĐỘNG"}
+
+
+def rule_lines(rule_results: list[dict]) -> list[str]:
+    """Kết luận của quy tắc do code viết thẳng vào câu trả lời (LLM chép lại hay sai hoặc viết ngược)."""
+    out = []
+    for r in rule_results:
+        laws = "".join("[%s]" % c["key"] for c in r["can_cu"] if c["key"])
+        if r["ket_qua"] == "chua_kiem":  # chưa kiểm tự động: nêu nhận xét chuyên gia thay cho kết luận
+            if r.get("nhan_xet_chuyen_gia"):
+                out.append("- **Lưu ý** – %s: %s [%s]%s" % (r["ten"], r["nhan_xet_chuyen_gia"], r["key"], laws))
+            continue
+        out.append("- **%s** – %s: %s [%s]%s" % (KET_QUA_VI.get(r["ket_qua"], r["ket_qua"]), r["ten"],
+                                                r["chi_tiet"], r["key"], laws))
+    return out
+
+
 @timed("verify")
 def verify(state: State) -> dict:
     allowed = {}
     for c in state["contexts"]:
         allowed.setdefault(c["key"], c)
+    rules = state.get("rule_results") or []
+    rule_docs = []  # tài liệu hồ sơ mà code đã đọc để ra kết luận: được phép trích dù không nằm trong ngữ cảnh
+    for r in rules:
+        for d in r.get("tai_lieu", []) + RE_DOC_KEY.findall(r["chi_tiet"] + " " + r.get("nhan_xet_chuyen_gia", "")):
+            if d not in allowed:
+                allowed[d] = {"src": "hoso", "key": d, "label": "%s – căn cứ của kết quả %s" % (d, r["id"]),
+                              "vi_tri": ""}
+            if d not in rule_docs:
+                rule_docs.append(d)
     kept, removed, used = [], [], []
-    lines = [x for x in state.get("raw_answer", "").splitlines() if x.strip()]
+    raw = state.get("raw_answer", "")
+    lines = [] if P.NOT_ENOUGH.rstrip(".") in raw else [x for x in raw.splitlines() if x.strip()]
     if state.get("truncated") and lines:
         removed.append(lines.pop())  # dòng cuối dở dang vì hết token
     for line in lines:
         cites = [x for m in RE_CITE.finditer(line) for x in re.split(r"[,;]", m.group(1)) if x.strip()]
         keys = [normalize_cite(x) for x in cites]
-        if any(k not in allowed for k in keys):
-            removed.append(line)
+        if not keys:
+            removed.append(line)  # ý không ghi nguồn thì không kiểm được
             continue
-        dieu_cited = {k.rsplit("-D", 1)[1] for k in keys if allowed[k]["src"] == "luat" and "-D" in k}
+        if not re.sub(r"[\W_]+", "", RE_CITE.sub("", line)):
+            removed.append(line)  # dòng chỉ có mã nguồn, không có nội dung
+            continue
+        if rules and all(k.startswith("KQ-") for k in keys) and RE_RESTATE.search(line):
+            removed.append(line)  # nhắc lại kết luận mà code đã in ở đầu câu trả lời
+            continue
+        bad = [k for k in keys if k not in allowed]
+        good = [k for k in keys if k in allowed]
+        if bad and not good:
+            removed.append(line)  # mọi mã nguồn đều không có trong tài liệu
+            continue
+        if bad:  # còn mã đúng: chỉ gỡ mã sai khỏi dòng
+            line = RE_CITE.sub(lambda m: "" if all(normalize_cite(x) not in allowed
+                                                   for x in re.split(r"[,;]", m.group(1)) if x.strip()) else m.group(0),
+                               line).rstrip()
+            line = RE_EMPTY_PAREN.sub("", line)
+            line = RE_LOOSE_SEP.sub(lambda m: m.group(1) or "", line).rstrip(" ,;")
+            removed.append("(gỡ mã nguồn không có trong tài liệu: %s)" % ", ".join(bad))
+        dieu_cited = {k.rsplit("-D", 1)[1] for k in good if allowed[k]["src"] == "luat" and "-D" in k}
         dieu_named = set(RE_DIEU_NAMED.findall(line))
         if dieu_cited and dieu_named and not dieu_named & dieu_cited:
             removed.append(line)  # nêu "Điều 25" nhưng trích mã của Điều khác
             continue
         kept.append(line)
-        used += [k for k in keys if k not in used]
-    text = "\n".join(kept).strip()
-    if not text or P.NOT_ENOUGH.rstrip(".") in text:
+        used += [k for k in dict.fromkeys(good) if k not in used]
+    head = rule_lines(rules)
+    for r in rules:
+        used = [k for k in [r["key"]] + [c["key"] for c in r["can_cu"] if c["key"] in allowed] if k not in used] + used
+    if not kept and not head:
         return {"answer": P.NOT_ENOUGH, "citations": [], "removed": removed}
-    if state["nguon"] in ("luat", "ca_hai") and any(allowed[k]["src"] == "luat" for k in used):
+    text = "\n".join(head + (["", "Giải thích:"] if head and kept else []) + kept).strip()
+    if any(allowed[k]["src"] == "luat" for k in used if k in allowed):
         text += "\n\n_" + P.LEGAL_NOTE + "_"
     cits = [{"key": k, "src": allowed[k]["src"], "label": allowed[k]["label"], "vi_tri": allowed[k]["vi_tri"]}
-            for k in used]
+            for k in used if k in allowed]
+    seen = {c["key"] for c in cits}
+    for d in rule_docs:
+        if d not in seen:
+            seen.add(d)
+            cits.append({k: allowed[d][k] for k in ("key", "src", "label", "vi_tri")})
     return {"answer": text, "citations": cits, "removed": removed}

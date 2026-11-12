@@ -1,11 +1,11 @@
 """Đồ thị LangGraph của pipeline trả lời.
 
     understand ─┬─ ngoai_pham_vi ─► out_of_scope ─► END
-                └─► retrieve ─► rerank ─► expand ─► answer ─┬─ đủ căn cứ ─────► verify ─► END
+                └─► retrieve ─► rerank ─► expand ─► legal_checks ─► answer ─┬─ đủ căn cứ ─► verify ─► END
                        ▲                                     ├─ thiếu, lần 1 ─► rewrite ─┐
                        └─────────────────────────────────────┼───────────────────────────┘
                                                              └─ thiếu, lần 2 ─► refuse ─► END
-    (cạnh điều kiện sau answer là bước chấm context, nodes.grade)
+    (cạnh điều kiện sau answer là bước chấm context, nodes.grade; legal_checks: quy tắc do code tính)
 
     from inhand_rag.graph import ask
     out = ask("Đợt 2 khách KH002 phải thanh toán bao nhiêu?")
@@ -23,14 +23,15 @@ from inhand_rag.graph import nodes as N
 @lru_cache(maxsize=1)
 def build():
     g = StateGraph(N.State)
-    for name in ("understand", "retrieve", "rerank", "expand", "answer", "rewrite", "verify", "refuse", "out_of_scope"):
+    for name in ("understand", "retrieve", "rerank", "expand", "legal_checks", "answer", "rewrite", "verify", "refuse", "out_of_scope"):
         g.add_node(name, getattr(N, name))
     g.add_edge(START, "understand")
     g.add_conditional_edges("understand", lambda s: "out_of_scope" if s["nguon"] == "ngoai_pham_vi" else "retrieve",
                             ["out_of_scope", "retrieve"])
     g.add_edge("retrieve", "rerank")
     g.add_edge("rerank", "expand")
-    g.add_edge("expand", "answer")
+    g.add_edge("expand", "legal_checks")
+    g.add_edge("legal_checks", "answer")
     g.add_conditional_edges("answer", N.grade, ["verify", "rewrite", "refuse"])
     g.add_edge("rewrite", "retrieve")
     for name in ("verify", "refuse", "out_of_scope"):

@@ -255,6 +255,26 @@ Kiểm cả hai file với dữ liệu thật (tính lại tỷ lệ, thời h�
 .venv\Scripts\python scripts\validate_rules.py data\hoso\KH002 data\bang\bang.sqlite3
 ```
 
+### Kiểm hồ sơ bằng code (kịch bản C)
+
+`src/inhand_rag/rules/legal_checks.py` chạy các quy tắc trên một hồ sơ, không cần LLM:
+
+| Loại | Cách tính | Quy tắc |
+|---|---|---|
+| Ngưỡng tỷ lệ | Số tiền từ SQLite (Excel), chia giá trị HĐMB, so với ngưỡng | R01 cọc ≤ 5%, R02 lần đầu ≤ 30%, R03 trước bàn giao ≤ 70%, R04 trước khi có sổ ≤ 95% |
+| Thời hạn | Số ngày giữa hai mốc trong SQLite | R05 nộp hồ sơ cấp sổ ≤ 50 ngày |
+| Điều khoản bắt buộc | Dò mẫu trong văn bản docx áp dụng | R06, R07, R08 |
+| Theo case | Dò dấu hiệu chưa đạt trong văn bản | R09 |
+| Nhất quán dữ liệu | R11 so số tổng thu nhập giữa các văn bản; R13 so số CCCD đứng sau tên từng người trong mọi văn bản và với dữ liệu khách hàng | R11, R13 |
+
+Nhà hình thành trong tương lai được suy ra từ dữ liệu (ký HĐMB trước ngày bàn giao). Trên KH002, 11/11 quy tắc tự kiểm khớp kết quả mong đợi; R10, R12, R14, R15 chưa kiểm tự động và chỉ nêu nhận xét chuyên gia.
+
+```bat
+.venv\Scripts\python scripts\legal_check.py
+```
+
+Trong pipeline, bước `legal_checks` (sau `expand`) chọn quy tắc theo `tu_khoa` trong câu hỏi, đặt kết quả lên đầu tài liệu (mã `KQ-R03`) kèm đúng khoản luật làm căn cứ. Bước `verify` tự in kết luận của quy tắc ở đầu câu trả lời (Granite chép lại hay sai hoặc viết ngược), phần Granite viết đứng sau dưới mục "Giải thích". Lần đo đầu với bước này (15 câu, không rerank): g01–g04 nêu đúng kết luận và số liệu, g06 nêu "chưa xác định đồng vay", g08 nêu thu nhập lệch 400/500 triệu, g11 nêu 3 dạng số CCCD; trung vị 13,9 s mỗi câu.
+
 ## Cấu trúc
 
 ```
@@ -265,6 +285,8 @@ src/inhand_rag/ingest/luat.py  văn bản luật -> Điều/Khoản (PDF text v�
 src/inhand_rag/index/          BM25 thưa, ghi Qdrant
 src/inhand_rag/retrieve/       hybrid RRF, rerank, mở rộng chunk cha, tra trích dẫn Điều/Khoản
 src/inhand_rag/graph/          đồ thị LangGraph: prompts, nodes, graph (ask)
+src/inhand_rag/rules/          legal_checks: quy tắc pháp lý và nhất quán dữ liệu do code tính
+scripts/legal_check.py       chạy mọi quy tắc trên một hồ sơ
 scripts/build_index.py       dựng collection luat, hoso
 scripts/check_hybrid.py      so BM25 / vector / hybrid / rerank
 scripts/ask.py               hỏi pipeline từ dòng lệnh

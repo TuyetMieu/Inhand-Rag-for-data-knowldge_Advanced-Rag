@@ -8,6 +8,7 @@
 #   nguon        luat | chuyen_gia (nhận xét về KH002, 11/2026) | doi_soat_du_lieu
 #   muc_do       vi_pham (trái luật) | canh_bao (rủi ro nghiệp vụ) | can_bo_sung (thiếu giấy tờ/điều khoản)
 #   kh002        kết quả mong đợi khi chạy trên KH002, dùng để kiểm thử
+#   tu_khoa      từ trong câu hỏi để chọn quy tắc liên quan (so không dấu), dùng trong pipeline hỏi đáp
 #
 # trang_thai căn cứ:
 #   da_doi_chieu_pdf       đã đọc đúng điều, khoản trong file PDF của Dataset Luật
@@ -26,6 +27,7 @@ van_ban:
 quy_tac:
   - id: R01
     ten: Tiền đặt cọc không quá 5% giá bán
+    tu_khoa: ["tiền đặt cọc", "tiền cọc", "mức cọc", "cọc có đúng", "cọc tối đa"]
     loai: nguong_ty_le
     ap_dung:
       nha_hinh_thanh_trong_tuong_lai: true
@@ -43,6 +45,7 @@ quy_tac:
 
   - id: R02
     ten: Lần thanh toán đầu không quá 30% giá trị hợp đồng, kể cả tiền cọc
+    tu_khoa: ["lần đầu", "đợt 1", "đợt đầu", "30%", "tiến độ thanh toán"]
     loai: nguong_ty_le
     ap_dung:
       nha_hinh_thanh_trong_tuong_lai: true
@@ -60,6 +63,7 @@ quy_tac:
 
   - id: R03
     ten: Tổng tiền thu trước bàn giao không quá 70% (50% nếu bên bán có vốn đầu tư nước ngoài)
+    tu_khoa: ["trước bàn giao", "trước khi bàn giao", "tiến độ thanh toán", "70%", "vượt mức"]
     loai: nguong_ty_le
     ap_dung:
       nha_hinh_thanh_trong_tuong_lai: true
@@ -82,6 +86,7 @@ quy_tac:
 
   - id: R04
     ten: Chưa cấp sổ thì không thu quá 95%; phần còn lại thanh toán khi đã cấp sổ cho bên mua
+    tu_khoa: ["sổ hồng", "sổ đỏ", "giấy chứng nhận", "gcn", "95%", "nhận sổ", "cấp sổ"]
     loai: nguong_ty_le
     ap_dung:
       doc_types: [phu_luc_tien_do_thanh_toan, hop_dong_mua_ban]
@@ -99,6 +104,7 @@ quy_tac:
 
   - id: R05
     ten: Chủ đầu tư nộp hồ sơ cấp sổ trong 50 ngày kể từ ngày bàn giao
+    tu_khoa: ["nộp hồ sơ cấp sổ", "hồ sơ cấp sổ", "50 ngày", "đúng hạn", "thời hạn"]
     loai: thoi_han
     ap_dung:
       doc_types: [bien_ban_nghiem_thu_ban_giao_nha, phieu_theo_doi_tiep_nhan_va_tra_ket_qua, don_dang_ky_bien_dong_dat_dai]
@@ -115,6 +121,7 @@ quy_tac:
 
   - id: R06
     ten: Hợp đồng mua bán phải ghi thời hạn chủ đầu tư làm thủ tục cấp sổ
+    tu_khoa: ["thời hạn cấp sổ", "cấp sổ", "thủ tục cấp", "hồ sơ cấp sổ"]
     loai: dieu_khoan_bat_buoc
     ap_dung:
       doc_types: [hop_dong_mua_ban]
@@ -133,6 +140,7 @@ quy_tac:
 
   - id: R07
     ten: Có điều khoản xử lý khoản vay khi chủ đầu tư chậm hoặc không bàn giao
+    tu_khoa: ["trễ hạn", "chậm bàn giao", "không bàn giao", "bàn giao trễ", "khoản vay"]
     loai: dieu_khoan_bat_buoc
     ap_dung:
       case: {vay_ngan_hang: true}
@@ -148,6 +156,7 @@ quy_tac:
 
   - id: R08
     ten: Ghi rõ điều kiện và thời điểm ngân hàng giải ngân đợt cuối gắn với việc cấp sổ
+    tu_khoa: ["giải ngân", "đợt cuối"]
     loai: dieu_khoan_bat_buoc
     ap_dung:
       case: {vay_ngan_hang: true}
@@ -166,6 +175,7 @@ quy_tac:
 
   - id: R09
     ten: Vợ chồng cùng đứng tên mua và có vay thì cả hai phải là người vay, hoặc có văn bản đồng ý của người còn lại
+    tu_khoa: ["người vay", "đồng vay", "ai vay"]
     loai: theo_case
     ap_dung:
       case: {loai_nguoi_mua: vo_chong_dong_so_huu, vay_ngan_hang: true}
@@ -182,6 +192,7 @@ quy_tac:
 
   - id: R10
     ten: Có người đồng vay thì phải có chứng từ thu nhập của từng người
+    tu_khoa: ["chứng từ thu nhập", "thiếu giấy tờ", "hồ sơ vay còn thiếu"]
     loai: theo_case
     ap_dung:
       case: {vay_ngan_hang: true}
@@ -195,6 +206,7 @@ quy_tac:
 
   - id: R11
     ten: Số thu nhập phải thống nhất giữa các văn bản vay
+    tu_khoa: ["thu nhập"]
     loai: nhat_quan_du_lieu
     ap_dung:
       case: {vay_ngan_hang: true}
@@ -207,6 +219,7 @@ quy_tac:
 
   - id: R12
     ten: Mua sau khi kết hôn thì cần trích lục kết hôn hoặc xác nhận tình trạng hôn nhân của UBND
+    tu_khoa: ["hôn nhân", "kết hôn", "đăng ký kết hôn"]
     loai: theo_case
     ap_dung:
       case: {loai_nguoi_mua: vo_chong_dong_so_huu}
@@ -221,6 +234,7 @@ quy_tac:
 
   - id: R13
     ten: Số CCCD của mỗi người phải thống nhất trong toàn bộ hồ sơ và khớp dữ liệu khách hàng
+    tu_khoa: ["cccd", "căn cước", "chứng minh"]
     loai: nhat_quan_du_lieu
     ap_dung:
       doc_types: ["*"]
@@ -232,6 +246,7 @@ quy_tac:
 
   - id: R14
     ten: Một căn chỉ bán cho một khách
+    tu_khoa: ["bán trùng", "một căn", "hai khách"]
     loai: nhat_quan_du_lieu
     ap_dung:
       doc_types: [phieu_xac_nhan_can_khong_ban_trung]
@@ -243,6 +258,7 @@ quy_tac:
 
   - id: R15
     ten: Chủ đầu tư không ủy quyền cho người khác ký hợp đồng đặt cọc, hợp đồng mua bán nhà hình thành trong tương lai
+    tu_khoa: ["ủy quyền", "uỷ quyền", "đại lý ký"]
     loai: theo_case
     ap_dung:
       nha_hinh_thanh_trong_tuong_lai: true

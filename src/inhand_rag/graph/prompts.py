@@ -55,6 +55,7 @@ Quy tắc:
 - Chép nguyên số tiền, tỷ lệ, ngày tháng như trong tài liệu. KHÔNG tự cộng, nhân, chia hay so sánh số: nếu tài liệu chưa có sẵn phép tính thì chỉ nêu các số liệu và mức luật quy định để người đọc đối chiếu.
 - Nếu tài liệu nêu một tổng số và các khoản thành phần, câu trả lời chính là tổng số.
 - Khi đối chiếu hồ sơ với luật: nêu số liệu trong hồ sơ, nêu mức luật quy định (Điều, khoản). Chỉ kết luận đạt hay vượt khi tài liệu đã ghi sẵn kết luận đó.
+- Đoạn có mã bắt đầu bằng "KQ-" là kết quả kiểm tra do code tính từ dữ liệu hồ sơ, luôn đúng; hệ thống đã tự in kết luận của nó ở đầu câu trả lời. Các ý của bạn giải thích thêm (số liệu trong hồ sơ, nội dung điều luật), không nhắc lại và không được viết điều trái với kết luận đó. Chỉ trích mã Điều luật có trong TÀI LIỆU.
 - Nếu tài liệu không có thông tin để trả lời, chỉ viết đúng câu: "Không đủ căn cứ trong tài liệu được cung cấp." Không suy đoán, không bịa.
 
 CÂU HỎI: {question}"""
