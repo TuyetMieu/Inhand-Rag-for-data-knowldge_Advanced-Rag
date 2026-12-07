@@ -1,9 +1,13 @@
 """Gọi LLM chạy local (mặc định IBM Granite 4.2 8B).
 
-Hai cách chạy, chọn bằng LLM_BACKEND:
+Ba cách chạy, chọn bằng LLM_BACKEND:
 - "llamacpp" (mặc định): nạp file GGUF ngay trong tiến trình Python bằng llama-cpp-python, không mở cổng
   mạng nào. File GGUF lấy thẳng từ thư mục model Ollama đã tải (models/), không tải lại.
 - "ollama": gọi máy chủ Ollama qua HTTP 127.0.0.1 như trước (để so sánh).
+- "openai": gọi máy chủ kiểu OpenAI (/v1/chat/completions), mặc định llama-server của llama.cpp ở
+  OPENAI_BASE_URL. Dùng để thử model mới mà llama-cpp-python chưa hỗ trợ, hoặc LLM chạy trên máy khác trong LAN.
+  LLM_EXTRA_PARAMS (JSON) thêm tham số sinh theo model card, ví dụ {"top_p":0.8,"top_k":20};
+  LLM_TEMPLATE_KWARGS (JSON) thêm biến cho mẫu chat, ví dụ {"reasoning_effort":"off"}.
 Cấu hình đọc từ biến môi trường hoặc file .env ở gốc repo.
 """
 from __future__ import annotations
@@ -44,6 +48,27 @@ LLM_NUM_CTX = int(os.environ.get("LLM_NUM_CTX", "6144"))
 # Giữ model trong VRAM lâu hơn mặc định của Ollama, tránh nạp lại giữa buổi demo (chỉ dùng với Ollama).
 LLM_KEEP_ALIVE = os.environ.get("LLM_KEEP_ALIVE", "2h")
 LLM_GPU_LAYERS = int(os.environ.get("LLM_GPU_LAYERS", "-1"))  # -1: đưa toàn bộ lớp lên GPU
+# Backend "openai" (llama-server). Ngữ cảnh do máy chủ quyết định (-c khi chạy llama-server), không phải LLM_NUM_CTX.
+OPENAI_BASE_URL = os.environ.get("OPENAI_BASE_URL", "http://127.0.0.1:8080/v1").rstrip("/")
+LLM_API_KEY = os.environ.get("LLM_API_KEY", "")
+LLM_TIMEOUT = float(os.environ.get("LLM_TIMEOUT", "600"))
+
+
+def _json_env(name: str) -> dict:
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return {}
+    try:
+        value = json.loads(raw)
+    except json.JSONDecodeError as e:
+        raise RuntimeError("%s không phải JSON hợp lệ: %s" % (name, e)) from e
+    if not isinstance(value, dict):
+        raise RuntimeError("%s phải là một object JSON" % name)
+    return value
+
+
+LLM_EXTRA_PARAMS = _json_env("LLM_EXTRA_PARAMS")
+LLM_TEMPLATE_KWARGS = _json_env("LLM_TEMPLATE_KWARGS")
 
 
 class LLMError(RuntimeError):
@@ -226,10 +251,112 @@ def _chat_ollama(messages, model, temperature, think, num_ctx, max_tokens, fmt) 
     )
 
 
+# Máy chủ kiểu OpenAI (llama-server) ---------------------------------------------------------------
+def _openai_open(path: str, payload: dict | None = None, timeout: float = LLM_TIMEOUT):
+    data = json.dumps(payload).encode("utf-8") if payload is not None else None
+    headers = {"Content-Type": "application/json"}
+    if LLM_API_KEY:
+        headers["Authorization"] = "Bearer " + LLM_API_KEY
+    req = urllib.request.Request(OPENAI_BASE_URL + path, data=data, headers=headers,
+                                 method="POST" if data is not None else "GET")
+    try:
+        return urllib.request.urlopen(req, timeout=timeout)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        if "context" in body.lower() and ("exceed" in body.lower() or "too long" in body.lower()):
+            raise LLMError("context size exceeded: %s" % body) from e
+        raise LLMError("Máy chủ LLM trả lỗi %s: %s" % (e.code, body)) from e
+    except urllib.error.URLError as e:
+        raise LLMError("Không kết nối được máy chủ LLM tại %s. Đã chạy llama-server chưa?" % OPENAI_BASE_URL) from e
+
+
+def _openai_json(path: str, payload: dict | None = None, timeout: float = LLM_TIMEOUT) -> dict:
+    with _openai_open(path, payload, timeout) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _split_think(text: str, thinking: str) -> tuple[str, str]:
+    # Phòng khi máy chủ không tách phần suy luận (thiếu --reasoning-format) và trả cả thẻ <think> trong content.
+    if "</think>" in text:
+        head, text = text.split("</think>", 1)
+        thinking = (thinking + "\n" + head.replace("<think>", "")).strip()
+    return text.strip(), thinking.strip()
+
+
+def _chat_openai(messages, model, temperature, think, max_tokens, fmt, on_token) -> LLMResult:
+    payload = {
+        "model": model,
+        "messages": messages,
+        "temperature": temperature,
+        "max_tokens": max_tokens,
+        "stream": on_token is not None,
+        # Granite, Qwen dùng enable_thinking; model khác thêm biến qua LLM_TEMPLATE_KWARGS.
+        "chat_template_kwargs": {"enable_thinking": think, **LLM_TEMPLATE_KWARGS},
+    }
+    payload.update(LLM_EXTRA_PARAMS)
+    if fmt is not None:
+        if isinstance(fmt, dict):
+            payload["response_format"] = {"type": "json_schema",
+                                          "json_schema": {"name": "output", "strict": True, "schema": fmt}}
+        else:
+            payload["response_format"] = {"type": "json_object"}
+    start = time.perf_counter()
+    if on_token is None:
+        out = _openai_json("/chat/completions", payload)
+        choice = (out.get("choices") or [{}])[0]
+        message = choice.get("message", {})
+        # llama-server trả phần suy luận ở reasoning_content, Ollama ở reasoning.
+        text, thinking = _split_think(message.get("content") or "",
+                                      message.get("reasoning_content") or message.get("reasoning") or "")
+        usage = out.get("usage", {})
+        return LLMResult(text=text, thinking=thinking, model=out.get("model", model),
+                         prompt_tokens=usage.get("prompt_tokens", 0), output_tokens=usage.get("completion_tokens", 0),
+                         load_seconds=0.0, total_seconds=time.perf_counter() - start,
+                         done_reason=choice.get("finish_reason") or "")
+
+    payload["stream_options"] = {"include_usage": True}
+    parts, think_parts, reason, usage, served = [], [], "", {}, model
+    with _openai_open("/chat/completions", payload) as resp:
+        for raw in resp:
+            line = raw.decode("utf-8", "replace").strip()
+            if not line.startswith("data:"):
+                continue
+            data = line[5:].strip()
+            if data == "[DONE]":
+                break
+            chunk = json.loads(data)
+            served = chunk.get("model", served)
+            usage = chunk.get("usage") or usage
+            for ch in chunk.get("choices") or []:
+                delta = ch.get("delta") or {}
+                reasoning = delta.get("reasoning_content") or delta.get("reasoning")
+                if reasoning:
+                    think_parts.append(reasoning)
+                if delta.get("content"):
+                    parts.append(delta["content"])
+                    on_token(delta["content"])
+                if ch.get("finish_reason"):
+                    reason = ch["finish_reason"]
+    text, thinking = _split_think("".join(parts), "".join(think_parts))
+    return LLMResult(text=text, thinking=thinking, model=served, prompt_tokens=usage.get("prompt_tokens", 0),
+                     output_tokens=usage.get("completion_tokens", len(parts)), load_seconds=0.0,
+                     total_seconds=time.perf_counter() - start, done_reason=reason)
+
+
 # API chung ----------------------------------------------------------------------------------------
 def server_version() -> str:
     if LLM_BACKEND == "llamacpp":
         return "llama-cpp-python " + _import_llama().__version__
+    if LLM_BACKEND == "openai":
+        # Riêng llama-server: /props nằm ở gốc máy chủ, ngoài /v1, và có số build.
+        root = OPENAI_BASE_URL[:-3] if OPENAI_BASE_URL.endswith("/v1") else OPENAI_BASE_URL
+        try:
+            with urllib.request.urlopen(root + "/props", timeout=5) as resp:
+                props = json.loads(resp.read().decode("utf-8"))
+            return "llama-server %s" % props.get("build_info", "?")
+        except (urllib.error.URLError, ValueError):
+            _openai_json("/models", timeout=5)  # báo lỗi kết nối rõ ràng nếu máy chủ không chạy
+            return "máy chủ OpenAI-compatible tại " + OPENAI_BASE_URL
     return _request("/api/version", timeout=5)["version"]
 
 
@@ -237,19 +364,28 @@ def loaded_models() -> list[dict]:
     """Model đang nằm trong bộ nhớ: name, size, size_vram (byte), context_length."""
     if LLM_BACKEND == "llamacpp":
         return [_local.info] if _local.info else []
+    if LLM_BACKEND == "openai":
+        # llama-server không báo VRAM; dùng nvidia-smi để đo. Chỉ trả tên model máy chủ đang phục vụ.
+        return [{"name": m.get("id", "")} for m in _openai_json("/models", timeout=10).get("data", [])]
     return _request("/api/ps", timeout=5).get("models", [])
 
 
 def warm_up(model: str = LLM_MODEL) -> dict:
     """Nạp model vào VRAM trước khi nạp model khác lên GPU; trả về thông tin nạp (size, size_vram)."""
     chat([{"role": "user", "content": "ok"}], model=model, max_tokens=1)
-    return next((m for m in loaded_models() if m["name"] == model), {})
+    models = loaded_models()
+    if LLM_BACKEND == "openai":
+        # llama-server phục vụ đúng một model, tên của nó là đường dẫn file hoặc --alias, không trùng LLM_MODEL.
+        return {"name": model, "server_model": models[0]["name"] if models else ""}
+    return next((m for m in models if m["name"] == model), {})
 
 
 def installed_models() -> list[str]:
     if LLM_BACKEND == "llamacpp":
         root = MODELS_DIR / "manifests" / "registry.ollama.ai" / "library"
         return ["%s:%s" % (p.parent.name, p.name) for p in root.glob("*/*")] if root.is_dir() else []
+    if LLM_BACKEND == "openai":
+        return [m["name"] for m in loaded_models()]
     return [m["name"] for m in _request("/api/tags", timeout=10).get("models", [])]
 
 
@@ -275,6 +411,8 @@ def chat(
         max_tokens = 4096 if think else 1024
     if LLM_BACKEND == "llamacpp":
         return _chat_local(messages, model, temperature, think, max_tokens, fmt, on_token)
+    if LLM_BACKEND == "openai":
+        return _chat_openai(messages, model, temperature, think, max_tokens, fmt, on_token)
     return _chat_ollama(messages, model, temperature, think, num_ctx, max_tokens, fmt)
 
 

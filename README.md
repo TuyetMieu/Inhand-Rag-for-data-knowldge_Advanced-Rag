@@ -66,6 +66,27 @@ python scripts\eval_llm_vi.py
 - `eval_llm_vi.py`: 10 câu hỏi tiếng Việt trên đoạn trích hồ sơ KH002; đạt khi từ 8/10. Thêm `--think` để bật chế độ suy luận (chậm hơn khoảng 10 lần, không chính xác hơn). Kết quả lưu ở `eval\results\`.
 - Kết quả trên RTX 5070 Laptop 8 GB: 9/10 khi tắt suy luận, khoảng 38 token/s, chiếm 6,1 GB VRAM.
 
+### Thử model mới qua llama-server
+
+llama-cpp-python thường hỗ trợ kiến trúc model mới chậm hơn llama.cpp gốc. Để thử model mới, chạy `llama-server` (bản phát hành của llama.cpp: `win-cuda-13.5` cho RTX 50xx, `win-cuda-12.4` hoặc `win-vulkan` cho GTX 10xx) rồi trỏ pipeline vào nó:
+
+```bat
+set LLM_BACKEND=openai
+```
+```bat
+set OPENAI_BASE_URL=http://127.0.0.1:8080/v1
+```
+```bat
+.venv\Scripts\python scripts\bench_model.py --label granite-switch-4.1-8b --quant Q4_K_S
+```
+
+- `LLM_EXTRA_PARAMS` (JSON): tham số sinh theo model card, ví dụ `{"top_p":0.8,"top_k":20}`. Với Ollama (`OPENAI_BASE_URL=http://127.0.0.1:11434/v1`) phải thêm `{"reasoning_effort":"none"}` để tắt suy luận, vì Ollama bỏ qua `chat_template_kwargs`.
+- `LLM_TEMPLATE_KWARGS` (JSON): biến thêm cho mẫu chat, ví dụ `{"reasoning_effort":"off"}` với Qwen4.
+- Ngữ cảnh do máy chủ quyết định (`-c` của llama-server, `OLLAMA_CONTEXT_LENGTH` của Ollama), không phải `LLM_NUM_CTX`.
+- `bench_model.py` chạy các bước đo tự động của quy trình thử model: mẫu chat, 20 lần JSON theo schema `understand`, bài thử tiếng Việt 10 câu, prompt ~4.500 token kèm VRAM đỉnh. Kết quả ở `eval\results\models\`.
+- Đo 06/12/2026, Granite 4.2 8B qua Ollama 0.40.16 ở ngữ cảnh 8192: JSON 20/20, tiếng Việt 10/10, prompt 4.547 token + 300 token ra trong 8,7 s, VRAM đỉnh 7,4 GB (gồm ~1,4 GB của Windows).
+- Tài liệu KH002 dày số liệu chỉ khoảng 1,46 ký tự/token (9.000 ký tự thành 6.162 token). Với `MAX_CONTEXT_CHARS=9000` và ngữ cảnh 6144, bước answer có thể tràn ngữ cảnh khi gặp loại tài liệu này.
+
 ## Dữ liệu hồ sơ
 
 Bộ chuẩn KH002 nằm ở `data\hoso\KH002\` (không lên git), dựng từ file zip đã qua chuyên gia sửa:
