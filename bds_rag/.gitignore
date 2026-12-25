@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/qdrant_storage/
+data/*.sqlite
+data/converted/*
+!data/converted/.gitkeep
+data/pg/
+.cache/
+data/cache_text_*.json
+data/text/
+data/ocr_bench/
+data/clean/
+data/ocr/
+data/duyet_ocr.sqlite

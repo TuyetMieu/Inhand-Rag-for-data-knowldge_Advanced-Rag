@@ -1,0 +1,9449 @@
+{
+ "phieu_thong_tin": {
+  "ten": "Phiếu thông tin khách hàng",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/1. Hồ sơ khách hàng/1.phiếu thông tin khác hàng/01-Phiếu thông tin khách hàng.docx",
+  "sha256": "c9a0f1d5e64df43295e38258f9bd1cf394f7b455b0f29ec7112e809c3ba0f49d",
+  "canh_bao": [
+   "Mẫu in sẵn tên dự án THE ARENA; khi điền, app thay bằng tên dự án của khách.",
+   "Đoạn 16 lặp lại Sinh ngày của người đồng sở hữu."
+  ],
+  "o": [
+   {
+    "doan": 2,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày"
+   },
+   {
+    "doan": 2,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 2,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Ký hiệu sản phẩm:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "mua.ngay_sinh",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "Số CMND:"
+   },
+   {
+    "doan": 9,
+    "o": 2,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 9,
+    "o": 3,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "Địa chỉ liên hệ:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "mua.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "dsh.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 15,
+    "o": 2,
+    "khoa": "dsh.ngay_sinh",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "dsh.ngay_sinh",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "dsh.cccd",
+    "nhan": "Số CMND:"
+   },
+   {
+    "doan": 17,
+    "o": 2,
+    "khoa": "dsh.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 17,
+    "o": 3,
+    "khoa": "dsh.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "dsh.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "dsh.dia_chi_lh",
+    "nhan": "Địa chỉ liên hệ:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "dsh.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "dsh.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□"
+   }
+  ]
+ },
+ "giu_cho": {
+  "ten": "Thỏa thuận giữ chỗ",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/4. Hồ sơ giữ chỗ/Phiếu đề nghị giữ chỗ hoặc Thỏa thuận giữ chỗ/thoả thuận giữ chỗ.docx",
+  "sha256": "05aa689b6f500ef5c152b979ee00c527860b03677ab3d12b3a7f8f8d8f0606c4",
+  "canh_bao": [
+   "Số văn bản có đuôi in sẵn /TTGC-; số trong CSDL đã đầy đủ (dạng GC-001/2025/HP), khi điền, app bỏ đuôi in sẵn."
+  ],
+  "o": [
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "hd.so_gc",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 5,
+    "o": 2,
+    "khoa": "lap.y",
+    "nhan": "/TTGC-"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 6,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Tên đơn vị:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "ban.mst",
+    "nhan": "Mã số doanh nghiệp:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ trụ sở:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Người đại diện:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "ban.can_cu",
+    "nhan": "Căn cứ đại diện/ủy quyền:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "ban.lien_he",
+    "nhan": "Điện thoại/Email:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên/Tên tổ chức:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Hộ chiếu/Mã số DN:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "mua.cap",
+    "nhan": "Ngày cấp/Nơi cấp:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú/Trụ sở:"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "Địa chỉ liên hệ:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "mua.lien_he",
+    "nhan": "Điện thoại/Email:"
+   },
+   {
+    "doan": 37,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "  □ Liền kề   □ Biệt thự   □ Shophouse   □ Đất nền   □ Khác:"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "sp.vi_tri",
+    "nhan": "Vị trí/Phân khu/Tòa:"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Đất:"
+   },
+   {
+    "doan": 45,
+    "o": 2,
+    "khoa": "sp.dt_san",
+    "nhan": "m²   |   Xây dựng:"
+   },
+   {
+    "doan": 45,
+    "o": 3,
+    "khoa": "sp.dt_tt",
+    "nhan": "m²   |   Thông thủy:"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "sp.gia_goc",
+    "nhan": "Giá bán dự kiến:"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "gc.tien",
+    "nhan": "1. Số tiền giữ chỗ:"
+   },
+   {
+    "doan": 49,
+    "o": 2,
+    "khoa": "gc.tien_chu",
+    "nhan": "VNĐ (Bằng chữ:"
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "gc.han_nop",
+    "nhan": "2. Bên B thanh toán khoản tiền trên trong vòng"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "gc.tu.d",
+    "nhan": "3. Thời hạn giữ chỗ: từ"
+   },
+   {
+    "doan": 51,
+    "o": 2,
+    "khoa": "gc.tu.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 51,
+    "o": 3,
+    "khoa": "gc.tu.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 51,
+    "o": 4,
+    "khoa": "gc.den.d",
+    "nhan": "đến hết"
+   },
+   {
+    "doan": 51,
+    "o": 5,
+    "khoa": "gc.den.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 51,
+    "o": 6,
+    "khoa": "gc.den.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "nh toán: □ Chuyển khoản   □ Tiền mặt nếu được phép   □ Khác:"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "gc.dk_hoan",
+    "nhan": "ợc xác định theo chính sách và điều kiện cụ thể ghi tại đây:"
+   },
+   {
+    "doan": 83,
+    "o": 1,
+    "khoa": "hd.so_ban",
+    "nhan": "Thỏa thuận được lập thành"
+   },
+   {
+    "doan": 83,
+    "o": 2,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản có nội dung và giá trị như nhau; mỗi bên giữ"
+   }
+  ]
+ },
+ "kiem_tra_trung": {
+  "ten": "Phiếu xác nhận căn không bị bán trùng",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/2. Hồ sơ căn nhà hoặc căn hộ/Phiếu xác nhận căn không bị bán trùng/03-Phiếu xác nhận căn không bị bán trùng.docx",
+  "sha256": "bbe2e07a0673f1c5ec1ad2e11e9f6853ab2cb3e009b135e66c9e9d1ebd6a457b",
+  "canh_bao": [
+   "Chọn bản 03 (phiếu nội bộ, dùng trước khi đặt cọc). Bản 01 là giấy xác nhận giữa hai bên; bản 02 in sẵn UBND phường Thới Hòa, Bình Dương."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "ĐƠN VỊ/CHỦ ĐẦU TƯ:"
+   },
+   {
+    "doan": 2,
+    "o": 1,
+    "khoa": "nv.bo_phan",
+    "nhan": "Bộ phận:"
+   },
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số phiếu:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "sp.phan_khu",
+    "nhan": "Phân khu/Tòa/Block:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô/Mã sản phẩm:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "  □ Biệt thự   □ Liền kề   □ Shophouse   □ Đất nền   □ Khác:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích:"
+   },
+   {
+    "doan": 16,
+    "o": 2,
+    "khoa": "sp.vi_tri",
+    "nhan": "m²      Vị trí/Tầng:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "sp.gia_goc",
+    "nhan": "Giá bán dự kiến:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt  □ Không đạt"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt  □ Không đạt"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt  □ Không đạt"
+   },
+   {
+    "doan": 44,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt  □ Không đạt"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt  □ Không đạt"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt  □ Không đạt"
+   },
+   {
+    "doan": 57,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Khách hàng đang dự kiến giao dịch:"
+   },
+   {
+    "doan": 59,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng/Mã giao dịch:"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "hd.so_gc",
+    "nhan": "Phiếu giữ chỗ/booking số:"
+   },
+   {
+    "doan": 61,
+    "o": 2,
+    "khoa": "gc.tu.d",
+    "nhan": "Ngày:"
+   },
+   {
+    "doan": 61,
+    "o": 3,
+    "khoa": "gc.tu.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 61,
+    "o": 4,
+    "khoa": "gc.tu.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Phiếu xác nhận giao dịch số:"
+   },
+   {
+    "doan": 63,
+    "o": 2,
+    "khoa": "nv.ngay.d",
+    "nhan": "Ngày:"
+   },
+   {
+    "doan": 63,
+    "o": 3,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 63,
+    "o": 4,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "hd.so_dc",
+    "nhan": "Hợp đồng/Thỏa thuận (nếu có):"
+   },
+   {
+    "doan": 74,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung cần xử lý (nếu có):"
+   }
+  ]
+ },
+ "dat_coc": {
+  "ten": "Hợp đồng đặt cọc",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/5. Hồ sơ đặt cọc/03-hợp đồng đặt cọc.docx",
+  "sha256": "a48ab7f7baab268068b2adf40e575621e8af491442187a5704571083400ea133",
+  "canh_bao": [
+   "Mẫu in sẵn đặt cọc “bằng tiền mặt” và bên bán chịu mọi khoản thuế; hai bên thỏa thuận khác thì sửa trong file Word trước khi ký."
+  ],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "lap.yy",
+    "nhan": "năm 20"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ".  tại"
+   },
+   {
+    "doan": 4,
+    "o": 5,
+    "khoa": "khac",
+    "nhan": "."
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Ông (Bà):"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ngay_sinh",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CMND/CCCD số:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "mua.ngay_cap",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 8,
+    "o": 3,
+    "khoa": "mua.noi_cap",
+    "nhan": "tại"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Ông:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "ban.dd_ngay_sinh",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.dd_cccd",
+    "nhan": "CMND/CCCD số:"
+   },
+   {
+    "doan": 13,
+    "o": 2,
+    "khoa": "ban.dd_ngay_cap",
+    "nhan": ".cấp ngày"
+   },
+   {
+    "doan": 13,
+    "o": 3,
+    "khoa": "ban.dd_noi_cap",
+    "nhan": "tại"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "ban2.ho_ten",
+    "nhan": "Bà:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "ban2.ngay_sinh",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "ban2.cccd",
+    "nhan": "CMND/CCCD số:"
+   },
+   {
+    "doan": 17,
+    "o": 2,
+    "khoa": "ban2.ngay_cap",
+    "nhan": ".cấp ngày"
+   },
+   {
+    "doan": 17,
+    "o": 3,
+    "khoa": "ban2.noi_cap",
+    "nhan": "tại"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "ban2.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "1.Ông(Bà):"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "CMND/CCCD số:"
+   },
+   {
+    "doan": 22,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 22,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "tại"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "2.Ông(Bà):"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Sinh ngày:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "CMND/CCCD số:"
+   },
+   {
+    "doan": 26,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 26,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "tại"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Bên A đặt cọc cho bên B bằng tiền mặt với số tiền là:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "dc.tien_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "dc.thoi_han",
+    "nhan": "Thời hạn đặt cọc là:"
+   },
+   {
+    "doan": 33,
+    "o": 2,
+    "khoa": "lap.d",
+    "nhan": ".…, kể từ ngày"
+   },
+   {
+    "doan": 33,
+    "o": 3,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "sp.mo_ta",
+    "nhan": "1.Bằng việc đặt cọc này Bên A cam kết mua đất của bên B tại"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "sp.mo_ta",
+    "nhan": " nào liên quan đến mảnh đất mà bên B giao bán cho bên A tại:"
+   },
+   {
+    "doan": 36,
+    "o": 2,
+    "khoa": "sp.dt_gia",
+    "nhan": "với diện tích là"
+   },
+   {
+    "doan": 37,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "giá bán là"
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "hd.hieu_luc",
+    "nhan": "3. Hợp đồng có hiệu lực từ:"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "hd.so_trang",
+    "nhan": "Hợp đồng Đặt Cọc bao gồm"
+   },
+   {
+    "doan": 65,
+    "o": 2,
+    "khoa": "hd.so_ban",
+    "nhan": ". trang được chia làm"
+   },
+   {
+    "doan": 65,
+    "o": 3,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản có giá trị pháp lý như nhau, mỗi bên giữ"
+   }
+  ]
+ },
+ "giao_nhan_tien": {
+  "ten": "Giấy giao nhận tiền",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/6. Chứng từ nhận tiền/Phiếu xác nhận đã nhận đủ tiền đặt cọc/02-Phiếu xác nhận đã nhận đủ tiền đặt cọc..docx",
+  "sha256": "73a4799b08f0fd5197dd9d95ad87abda1646213c0ced64c1977354399c4e5a67",
+  "canh_bao": [
+   "Mẫu ghi căn cứ là hợp đồng đặt cọc; nếu trả tiền theo hợp đồng mua bán thì sửa số và tên hợp đồng ở đoạn này."
+  ],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": "tại"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "BÊN GIAO TIỀN (gọi tắt là: BÊN A): Ông/bà:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "Số CMND:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "mua.noi_cap",
+    "nhan": ".Nơi cấp:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "BÊN NHẬN TIỀN (gọi tắt là: BÊN B): Ông (Bà):"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "ban.dd_cccd",
+    "nhan": "Số CMND:"
+   },
+   {
+    "doan": 11,
+    "o": 2,
+    "khoa": "ban.dd_ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 11,
+    "o": 3,
+    "khoa": "ban.dd_noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "hd.so_dc",
+    "nhan": " thỏa thuận về việc mua bán nhà đất theo Hợp đồng đặt cọc số"
+   },
+   {
+    "doan": 15,
+    "o": 2,
+    "khoa": "dc.ngay",
+    "nhan": ". được lập vào ngày"
+   },
+   {
+    "doan": 15,
+    "o": 3,
+    "khoa": "khac",
+    "nhan": "tại"
+   },
+   {
+    "doan": 15,
+    "o": 4,
+    "khoa": "mua.ho_ten",
+    "nhan": ", bằng Giấy biện nhận tiền này xác nhận ông:"
+   },
+   {
+    "doan": 15,
+    "o": 5,
+    "khoa": "tra.tien",
+    "nhan": "đã  bàn giao số tiền là"
+   },
+   {
+    "doan": 15,
+    "o": 6,
+    "khoa": "ban.dai_dien",
+    "nhan": "cho bà"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "dia_diem",
+    "nhan": "n nào vi phạm sẽ hoàn toàn chịu trách nhiệm trước pháp luật."
+   },
+   {
+    "doan": 17,
+    "o": 2,
+    "khoa": "lap.d",
+    "nhan": "., ngày"
+   },
+   {
+    "doan": 17,
+    "o": 3,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 17,
+    "o": 4,
+    "khoa": "lap.y",
+    "nhan": ".….năm"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tên tôi là:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số CMND:"
+   },
+   {
+    "doan": 22,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": ".Ngày cấp:"
+   },
+   {
+    "doan": 22,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "tra.tien",
+    "nhan": "oàn toàn tự nguyện thỏa thuận và đã bàn giao đầy đủ số tiền:"
+   },
+   {
+    "doan": 26,
+    "o": 2,
+    "khoa": "tra.tien_chu",
+    "nhan": "(Viết bằng chữ:"
+   }
+  ]
+ },
+ "phieu_thu": {
+  "ten": "Giấy biên nhận tiền đặt cọc",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/6. Chứng từ nhận tiền/Phiếu thu tiền đặt cọ/Phiếu thu tiền đặt cọc.docx",
+  "sha256": "89787ef0cbd2517485f61efae3d3048f485c080d2f0ca74afd305c298f6ba038",
+  "canh_bao": [
+   "Năm 2026 in sẵn ở ngày lập và thời hạn đặt cọc; khi điền, app thay theo ngày thật.",
+   "Mẫu viết cho hai cá nhân; bên nhận cọc là công ty nên phần Bên B ghi người đại diện."
+  ],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "dia_diem",
+    "nhan": "năm 2026, tại"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ngay_sinh",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "Số CCCD/CC/Hộ chiếu:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 8,
+    "o": 3,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.dd_ngay_sinh",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "ban.dd_cccd",
+    "nhan": "Số CCCD/CC/Hộ chiếu:"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "ban.dd_ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 14,
+    "o": 3,
+    "khoa": "ban.dd_noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "huong_dan",
+    "nhan": "Mục đích đặt cọc: (Ví dụ: mua bán nhà/đất/xe/thuê nhà/"
+   },
+   {
+    "doan": 18,
+    "o": 2,
+    "khoa": "dc.muc_dich",
+    "nhan": ")"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "sp.vi_tri",
+    "nhan": "Thông tin tài sản giao dịch:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Số tiền:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "dc.tien_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "dc.gio_nop",
+    "nhan": "Thời điểm giao nhận:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "dc.ngay.d",
+    "nhan": "Từ ngày:"
+   },
+   {
+    "doan": 26,
+    "o": 2,
+    "khoa": "dc.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 26,
+    "o": 3,
+    "khoa": "dc.den.d",
+    "nhan": "/2026 đến ngày:"
+   },
+   {
+    "doan": 26,
+    "o": 4,
+    "khoa": "dc.den.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 37,
+    "o": 1,
+    "khoa": "hd.so_ban",
+    "nhan": "Giấy biên nhận này được lập thành"
+   },
+   {
+    "doan": 37,
+    "o": 2,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản, mỗi bên giữ"
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "BÊN ĐẶT CỌC (A)(Ký, ghi rõ họ tên)"
+   },
+   {
+    "doan": 44,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "BÊN NHẬN ĐẶT CỌC (B)(Ký, ghi rõ họ tên)"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "NGƯỜI LÀM CHỨNG (nếu có)(Ký, ghi rõ họ tên)"
+   }
+  ]
+ },
+ "da_nhan_coc": {
+  "ten": "Phiếu xác nhận đã nhận đủ tiền đặt cọc",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/6. Chứng từ nhận tiền/Phiếu xác nhận đã nhận đủ tiền đặt cọc/01-Phiếu xác nhận đã nhận đủ tiền đặt cọc..docx",
+  "sha256": "f0fe64c53faf11fff26f284acadf4d61240905e1c026ebd2a1e652a8f527e5f1",
+  "canh_bao": [
+   "Chọn bản 01. Bản 03 là giấy đặt cọc mua cổ phiếu, không dùng cho mua nhà."
+  ],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "nv.thu_tien",
+    "nhan": "Tên tôi là:"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Đơn vị công tác:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Có nhận của ông bà:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "Số CMND:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Số tiền:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "dc.tien_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "dc.ly_do",
+    "nhan": "Về việc:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "dia_diem",
+    "nhan": ""
+   },
+   {
+    "doan": 12,
+    "o": 2,
+    "khoa": "lap.d",
+    "nhan": ", ngày"
+   },
+   {
+    "doan": 12,
+    "o": 3,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 12,
+    "o": 4,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   }
+  ]
+ },
+ "uy_quyen": {
+  "ten": "Giấy ủy quyền",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/1. Hồ sơ khách hàng/5.văn bản uỷ quyền/03-văn bản uỷ quyền.docx",
+  "sha256": "fc58a0987e2f543882c7b59ab2a8b463470141cc3017935f04816608c77895c6",
+  "canh_bao": [
+   "Chọn bản 03. Bản 01 là giấy của sinh viên gửi nhà trường, bản 02 là giấy nhận chế độ BHXH.",
+   "Phạm vi in sẵn trong mẫu là của bên bán. App đã đổi mục 2 sang việc của bên mua (nhận chuyển nhượng, trả tiền cho bên bán); hãy đọc lại mục này trước khi ký.",
+   "Ủy quyền mua bán nhà đất nên ký tại phòng công chứng; mẫu ghi giấy có hiệu lực từ ngày được công chứng, chứng thực."
+  ],
+  "o": [
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 3,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 3,
+    "o": 3,
+    "khoa": "dia_diem",
+    "nhan": "năm 2026, tại"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "mua.ngay_sinh",
+    "nhan": "Ngày, tháng, năm sinh:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "Số CCCD/CMND/Hộ chiếu:"
+   },
+   {
+    "doan": 7,
+    "o": 2,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 7,
+    "o": 3,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "uq.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "uq.ngay_sinh",
+    "nhan": "Ngày, tháng, năm sinh:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "uq.cccd",
+    "nhan": "Số CCCD/CC/Hộ chiếu:"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "uq.ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 14,
+    "o": 3,
+    "khoa": "uq.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "uq.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "uq.dia_chi_lh",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "uq.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "gcn.thua",
+    "nhan": "Thửa đất số:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "gcn.to",
+    "nhan": "Tờ bản đồ số:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "Địa chỉ thửa đất:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "gcn.hinh_thuc",
+    "nhan": "Hình thức sử dụng:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "gcn.so",
+    "nhan": "Giấy chứng nhận quyền sử dụng đất số:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "gcn.vao_so",
+    "nhan": "Số vào sổ cấp GCN:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "gcn.co_quan",
+    "nhan": "Cơ quan cấp:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "gcn.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "uq.tu.d",
+    "nhan": "Thời hạn ủy quyền kể từ ngày"
+   },
+   {
+    "doan": 40,
+    "o": 2,
+    "khoa": "uq.tu.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 40,
+    "o": 3,
+    "khoa": "uq.den.d",
+    "nhan": "/2026 đến ngày"
+   },
+   {
+    "doan": 40,
+    "o": 4,
+    "khoa": "uq.den.m",
+    "nhan": "/"
+   }
+  ]
+ },
+ "uq_ban": {
+  "ten": "Giấy ủy quyền của bên bán",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/1. Hồ sơ khách hàng/5.văn bản uỷ quyền/03-văn bản uỷ quyền.docx",
+  "sha256": "fc58a0987e2f543882c7b59ab2a8b463470141cc3017935f04816608c77895c6",
+  "canh_bao": [
+   "Mẫu cho người được ủy quyền cả việc nhận tiền; chủ nhà không muốn vậy thì bỏ dòng “Nhận tiền chuyển nhượng”.",
+   "Nhà là tài sản chung thì mọi người đứng tên, gồm cả vợ hoặc chồng, đều phải ký; nên ký tại phòng công chứng."
+  ],
+  "o": [
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 3,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 3,
+    "o": 3,
+    "khoa": "dia_diem",
+    "nhan": "năm 2026, tại"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "ban.dd_ngay_sinh",
+    "nhan": "Ngày, tháng, năm sinh:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "ban.dd_cccd",
+    "nhan": "Số CCCD/CMND/Hộ chiếu:"
+   },
+   {
+    "doan": 7,
+    "o": 2,
+    "khoa": "ban.dd_ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 7,
+    "o": 3,
+    "khoa": "ban.dd_noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "uq.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "uq.ngay_sinh",
+    "nhan": "Ngày, tháng, năm sinh:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "uq.cccd",
+    "nhan": "Số CCCD/CC/Hộ chiếu:"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "uq.ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 14,
+    "o": 3,
+    "khoa": "uq.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "uq.dia_chi",
+    "nhan": "Hộ khẩu thường trú:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "uq.dia_chi_lh",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "uq.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "gcn.thua",
+    "nhan": "Thửa đất số:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "gcn.to",
+    "nhan": "Tờ bản đồ số:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "Địa chỉ thửa đất:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "gcn.hinh_thuc",
+    "nhan": "Hình thức sử dụng:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "gcn.so",
+    "nhan": "Giấy chứng nhận quyền sử dụng đất số:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "gcn.vao_so",
+    "nhan": "Số vào sổ cấp GCN:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "gcn.co_quan",
+    "nhan": "Cơ quan cấp:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "gcn.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "uq.tu.d",
+    "nhan": "Thời hạn ủy quyền kể từ ngày"
+   },
+   {
+    "doan": 40,
+    "o": 2,
+    "khoa": "uq.tu.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 40,
+    "o": 3,
+    "khoa": "uq.den.d",
+    "nhan": "/2026 đến ngày"
+   },
+   {
+    "doan": 40,
+    "o": 4,
+    "khoa": "uq.den.m",
+    "nhan": "/"
+   }
+  ]
+ },
+ "phieu_tu_van": {
+  "ten": "Phiếu tư vấn sản phẩm",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/Hồ sơ bổ sung khi mua qua môi giới/Phiếu tư vấn sản phẩm/01-Phiếu tư vấn sản phẩm..docx",
+  "sha256": "7b93aa59aefae9bbde7ec7d1c9a898866986a9121fb0c04163613395cea615ab",
+  "canh_bao": [
+   "Các ô vuông (kênh tư vấn, nội dung, bước tiếp theo) nhân viên đánh dấu khi gặp khách."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "mg.ten",
+    "nhan": "ĐẠI LÝ/ĐƠN VỊ MÔI GIỚI"
+   },
+   {
+    "doan": 2,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 2,
+    "o": 2,
+    "khoa": "so_giay",
+    "nhan": "/PTV-"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày tư vấn:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 4,
+    "khoa": "nv.ghi",
+    "nhan": "Giờ:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã nguồn khách:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Điện thoại:"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "mua.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Để ở   □ Đầu tư   □ Cho thuê   □ Kinh doanh   □ Khác:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "nv.ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã NV/Đại lý:"
+   },
+   {
+    "doan": 21,
+    "o": 2,
+    "khoa": "nv.sdt",
+    "nhan": "Điện thoại:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "xem1.du_an",
+    "nhan": "1"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "xem1.ma",
+    "nhan": "................"
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "xem1.loai",
+    "nhan": "................"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "xem1.dt",
+    "nhan": "................"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "xem1.gia",
+    "nhan": "...... m²"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "xem1.tt",
+    "nhan": "................"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "xem2.du_an",
+    "nhan": "2"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "xem2.ma",
+    "nhan": "................"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "xem2.loai",
+    "nhan": "................"
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "xem2.dt",
+    "nhan": "................"
+   },
+   {
+    "doan": 42,
+    "o": 1,
+    "khoa": "xem2.gia",
+    "nhan": "...... m²"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "xem2.tt",
+    "nhan": "................"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "xem3.du_an",
+    "nhan": "3"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "xem3.ma",
+    "nhan": "................"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "xem3.loai",
+    "nhan": "................"
+   },
+   {
+    "doan": 48,
+    "o": 1,
+    "khoa": "xem3.dt",
+    "nhan": "................"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "xem3.gia",
+    "nhan": "...... m²"
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "xem3.tt",
+    "nhan": "................"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "xem4.du_an",
+    "nhan": "4"
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "xem4.ma",
+    "nhan": "................"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "xem4.loai",
+    "nhan": "................"
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "xem4.dt",
+    "nhan": "................"
+   },
+   {
+    "doan": 56,
+    "o": 1,
+    "khoa": "xem4.gia",
+    "nhan": "...... m²"
+   },
+   {
+    "doan": 57,
+    "o": 1,
+    "khoa": "xem4.tt",
+    "nhan": "................"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "    □ Thuế/phí     □ Khả năng khai thác/cho thuê     □ Khác:"
+   },
+   {
+    "doan": 62,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung/ghi chú tư vấn:"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "kh.ngan_sach",
+    "nhan": "Ngân sách dự kiến:"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "kh.uu_tien",
+    "nhan": "Sản phẩm ưu tiên:"
+   }
+  ]
+ },
+ "dan_khach": {
+  "ten": "Biên bản dẫn khách xem nhà",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/Hồ sơ bổ sung khi mua qua môi giới/Biên bản dẫn khách xem nhà/01-Biên bản dẫn khách xem nhà.docx",
+  "sha256": "1835dfb4d8a40d88a1b30193e0d2a093680844bedf30903db17a4c9941b6e4fb",
+  "canh_bao": [
+   "Khách ký ngay sau buổi xem để xác nhận ai là người dẫn khách."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "mg.ten",
+    "nhan": "ĐẠI LÝ/ĐƠN VỊ MÔI GIỚI"
+   },
+   {
+    "doan": 2,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "xem.ngay.d",
+    "nhan": "Ngày xem:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "xem.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "xem.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giờ xem:"
+   },
+   {
+    "doan": 7,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "giờ"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã nguồn khách:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Hộ chiếu:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "mua.lien_he",
+    "nhan": "Điện thoại/Email:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "nv.ten",
+    "nhan": "Họ và tên nhân viên:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "nv.sdt",
+    "nhan": "Mã nhân viên/SĐT:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "mg.ten",
+    "nhan": "Tên đại lý/đơn vị:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giấy giới thiệu số:"
+   },
+   {
+    "doan": 27,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "ngày"
+   },
+   {
+    "doan": 27,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 27,
+    "o": 4,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "xem1.du_an",
+    "nhan": "1"
+   },
+   {
+    "doan": 37,
+    "o": 1,
+    "khoa": "xem1.ma",
+    "nhan": "........................"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "xem1.loai",
+    "nhan": "........................"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "xem1.dt",
+    "nhan": "........................"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "xem1.gc",
+    "nhan": "........ m²"
+   },
+   {
+    "doan": 42,
+    "o": 1,
+    "khoa": "xem2.du_an",
+    "nhan": "2"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "xem2.ma",
+    "nhan": "........................"
+   },
+   {
+    "doan": 44,
+    "o": 1,
+    "khoa": "xem2.loai",
+    "nhan": "........................"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "xem2.dt",
+    "nhan": "........................"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "xem2.gc",
+    "nhan": "........ m²"
+   },
+   {
+    "doan": 48,
+    "o": 1,
+    "khoa": "xem3.du_an",
+    "nhan": "3"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "xem3.ma",
+    "nhan": "........................"
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "xem3.loai",
+    "nhan": "........................"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "xem3.dt",
+    "nhan": "........................"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "xem3.gc",
+    "nhan": "........ m²"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Địa điểm gặp khách:"
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "trực tiếp   □ Nhà mẫu   □ Sa bàn   □ Khu vực dự án   □ Khác:"
+   },
+   {
+    "doan": 57,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi nhận nhu cầu/ý kiến khách hàng:"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "kh.uu_tien",
+    "nhan": "Sản phẩm ưu tiên:"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Lịch liên hệ tiếp theo:"
+   },
+   {
+    "doan": 66,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 66,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 66,
+    "o": 4,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung:"
+   }
+  ]
+ },
+ "xac_nhan_vc": {
+  "ten": "Văn bản xác nhận của vợ/chồng",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/Hồ sơ bổ sung theo từng loại người mua/CH-004-Người đã kết hôn mua bằng tài sản riêng/Văn bản xác nhận của người còn lại/01-Văn bản xác nhận của người còn lại.docx",
+  "sha256": "56e5d68487552b96d4e41d7a56d3d28b01d0dc14f4df313fc9c1e5fc3b1e9e40",
+  "canh_bao": [
+   "Mẫu dùng khi người mua dùng tài sản riêng và đứng tên một mình. Nhà mua bằng tài sản chung thì không dùng mẫu này."
+  ],
+  "o": [
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 5,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 5,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 5,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "vc.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "vc.sinh_ngay",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 10,
+    "o": 2,
+    "khoa": "vc.sinh_thang",
+    "nhan": "/"
+   },
+   {
+    "doan": 10,
+    "o": 3,
+    "khoa": "vc.nam_sinh",
+    "nhan": "/"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "vc.cccd",
+    "nhan": "CCCD/Hộ chiếu số:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "vc.cap",
+    "nhan": "Ngày cấp/Nơi cấp:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "vc.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "vc.dia_chi_lh",
+    "nhan": "Chỗ ở hiện tại:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "vc.lien_he",
+    "nhan": "Điện thoại/Email:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "mua.sinh_ngay",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 25,
+    "o": 2,
+    "khoa": "mua.sinh_thang",
+    "nhan": "/"
+   },
+   {
+    "doan": 25,
+    "o": 3,
+    "khoa": "mua.nam_sinh",
+    "nhan": "/"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Hộ chiếu số:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giấy chứng nhận kết hôn số:"
+   },
+   {
+    "doan": 31,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày đăng ký:"
+   },
+   {
+    "doan": 31,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 31,
+    "o": 4,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án/Bất động sản:"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã sản phẩm/Mã căn/Mã lô:"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "Địa chỉ/Vị trí:"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Bên bán/Chủ đầu tư:"
+   },
+   {
+    "doan": 42,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá trị giao dịch dự kiến:"
+   },
+   {
+    "doan": 44,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Số"
+   },
+   {
+    "doan": 44,
+    "o": 2,
+    "khoa": "hd.ngay.d",
+    "nhan": "ngày"
+   },
+   {
+    "doan": 44,
+    "o": 3,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 44,
+    "o": 4,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Tài liệu khác:"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Người đứng tên duy nhất:"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Người nhận thông báo:"
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Người nhận bàn giao/hồ sơ:"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Ghi chú khác:"
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": " nhận của công chứng/chứng thực (nếu hồ sơ thực tế yêu cầu):"
+   }
+  ]
+ },
+ "xac_nhan_tien": {
+  "ten": "Giấy xác nhận tiền",
+  "duong_dan": "Giai đoạn 3-Thanh toán theo tiến độ/hồ sơ của từng đợt thanh toán/giấy xác nhận tiền.docx",
+  "sha256": "e57a03f4882adceabcb16eb41f98d6b1d530723fae66e6be76f6013406d1807f",
+  "canh_bao": [
+   "Phần giao dịch ghi Có do kế toán chép từ sao kê ngân hàng, app không tự điền."
+  ],
+  "o": [
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "ban.tk_ten",
+    "nhan": "Tên chủ tài khoản:"
+   },
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "ban.tk",
+    "nhan": "Số tài khoản:"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "ban.nh",
+    "nhan": "Ngân hàng:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "ban.nh_cn",
+    "nhan": "Chi nhánh:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã tài khoản nội bộ/ERP (nếu có):"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày giao dịch:"
+   },
+   {
+    "doan": 10,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 10,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giờ giao dịch:"
+   },
+   {
+    "doan": 11,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "giờ"
+   },
+   {
+    "doan": 11,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "phút"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày hạch toán/Ngày giá trị:"
+   },
+   {
+    "doan": 12,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 12,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã giao dịch/Transaction Reference:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": " □ Chuyển khoản liên ngân hàng   □ Nội bộ   □ Quầy   □ Khác:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tên người chuyển tiền:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tài khoản người chuyển:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngân hàng người chuyển:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tiền ghi Có:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung chuyển khoản:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số dư sau giao dịch (nếu trích sao kê):"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Tên khách hàng:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Mã giao dịch/Hợp đồng:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "tb.dot",
+    "nhan": "Đợt thanh toán: Đợt"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "tb.tien",
+    "nhan": "Số tiền phải nộp theo thông báo:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tiền thực nhận theo giao dịch ghi Có:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chênh lệch:"
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú đối chiếu:"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Tài liệu khác:"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__:__:__"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "________"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": ""
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 56,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__:__:__"
+   },
+   {
+    "doan": 59,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "________"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": ""
+   },
+   {
+    "doan": 62,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__:__:__"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "________"
+   },
+   {
+    "doan": 68,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": ""
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__:__:__"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "________"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": ""
+   },
+   {
+    "doan": 76,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 77,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 79,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__:__:__"
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "________"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": ""
+   },
+   {
+    "doan": 83,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày/Giờ:"
+   },
+   {
+    "doan": 86,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 87,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tiền ghi Có:"
+   },
+   {
+    "doan": 88,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Diễn giải/Nội dung:"
+   },
+   {
+    "doan": 89,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số dư sau giao dịch:"
+   },
+   {
+    "doan": 93,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ ĐÃ GHI NHẬN MỘT PHẦN - CÒN THIẾU SỐ TIỀN:"
+   },
+   {
+    "doan": 96,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày xác nhận:"
+   },
+   {
+    "doan": 96,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 96,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 97,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tiền được ghi nhận:"
+   },
+   {
+    "doan": 98,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày hạch toán công nợ:"
+   },
+   {
+    "doan": 98,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 98,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 99,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã chứng từ kế toán/ERP:"
+   },
+   {
+    "doan": 100,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ý kiến khác:"
+   }
+  ]
+ },
+ "bg_thiet_bi": {
+  "ten": "Biên bản bàn giao nhà và trang thiết bị",
+  "duong_dan": "Giai đoạn 4- Giai đoạn bàn giao/Giấy tờ dùng chung cho cả căn hộ và nhà thấp tầng/Thông báo bàn giao nhà/04-Thông báo bàn giao nhà.docx",
+  "sha256": "25b45f7965ab2f252be26e407cf0b059d504c4e355ef6d5fad85402d9ba7c4d1",
+  "canh_bao": [
+   "Số lượng và tình trạng từng món đồ, chỉ số điện nước hai bên ghi tại chỗ."
+  ],
+  "o": [
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 3,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 3,
+    "o": 3,
+    "khoa": "dia_diem",
+    "nhan": "năm 2026, tại"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "ban.dd_ngay_sinh",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "ban.dd_cccd",
+    "nhan": "CCCD/CC số:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.dd_ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "ban.dd_noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "mua.ngay_sinh",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/CC số:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Cấp ngày:"
+   },
+   {
+    "doan": 15,
+    "o": 2,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "Địa chỉ nhà:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích đất:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "sp.dt_san",
+    "nhan": "Diện tích sử dụng:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "sp.so_tang",
+    "nhan": "Số tầng:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tình trạng nhà tại thời điểm bàn giao:"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Công tơ điện:"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Công tơ nước:"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "bg.ngay.d",
+    "nhan": "n bộ nhà và các trang thiết bị nêu trên cho Bên B kể từ ngày"
+   },
+   {
+    "doan": 72,
+    "o": 2,
+    "khoa": "bg.ngay.m",
+    "nhan": "tháng"
+   }
+  ]
+ },
+ "hdmb": {
+  "ten": "Hợp đồng mua bán",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/giấy tờ chung/15.Hợp đồng mua bán/01-Hợp đồng mua bán..docx",
+  "sha256": "5e799de06f01bda206ce66ab26d4728c995e3ab6e8d0aab0b75479d34f5e0969",
+  "canh_bao": [
+   "Bảng tiến độ chỉ có 4 dòng, trong khi lịch thanh toán trong CSDL có 5 đợt; khi điền, app tự thêm dòng đợt 5.",
+   "Số văn bản có đuôi in sẵn /HĐMB-BĐS; khi điền, app bỏ đuôi này vì số trong CSDL đã đầy đủ."
+  ],
+  "o": [
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 6,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Tên tổ chức/cá nhân:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.mst",
+    "nhan": "Mã số doanh nghiệp/CCCD:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.mst_ngay",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 10,
+    "o": 2,
+    "khoa": "ban.mst_noi",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ trụ sở/thường trú:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "Điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 2,
+    "khoa": "ban.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Người đại diện (nếu là tổ chức):"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "ban.can_cu",
+    "nhan": "Căn cứ đại diện/ủy quyền:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "ban.tk",
+    "nhan": "Tài khoản nhận tiền:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "ban.nh",
+    "nhan": "Ngân hàng:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Ông/Bà:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "mua.ngay_sinh",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 19,
+    "o": 2,
+    "khoa": "mua.gioi_tinh",
+    "nhan": "Giới tính:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Hộ chiếu số:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 21,
+    "o": 2,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "Nơi ở hiện tại:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Điện thoại:"
+   },
+   {
+    "doan": 24,
+    "o": 2,
+    "khoa": "mua.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "mua.hon_nhan",
+    "nhan": "Tình trạng hôn nhân:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "vc.ho_ten",
+    "nhan": "Người đồng sở hữu/vợ/chồng (nếu có):"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án/khu đô thị:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã sản phẩm/căn/lô:"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "sp.loai",
+    "nhan": "Loại bất động sản:"
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "gcn.thua",
+    "nhan": "Thửa đất số:"
+   },
+   {
+    "doan": 33,
+    "o": 2,
+    "khoa": "gcn.to",
+    "nhan": "Tờ bản đồ số:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "Địa chỉ bất động sản:"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích đất:"
+   },
+   {
+    "doan": 35,
+    "o": 2,
+    "khoa": "sp.dt_san",
+    "nhan": "m²     Diện tích xây dựng/sàn (nếu có):"
+   },
+   {
+    "doan": 35,
+    "o": 3,
+    "khoa": "khac",
+    "nhan": "m²"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "gcn.muc_dich",
+    "nhan": "Mục đích sử dụng:"
+   },
+   {
+    "doan": 37,
+    "o": 1,
+    "khoa": "gcn.thoi_han",
+    "nhan": "Thời hạn sử dụng:"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "gcn.nguon_goc",
+    "nhan": "Nguồn gốc sử dụng:"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "gcn.so",
+    "nhan": "Giấy chứng nhận số:"
+   },
+   {
+    "doan": 39,
+    "o": 2,
+    "khoa": "gcn.vao_so",
+    "nhan": "Số vào sổ:"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "gcn.co_quan",
+    "nhan": "Cơ quan cấp:"
+   },
+   {
+    "doan": 40,
+    "o": 2,
+    "khoa": "gcn.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 42,
+    "o": 1,
+    "khoa": "sp.tai_san_kem",
+    "nhan": "ền với đất và các trang thiết bị bàn giao kèm theo (nếu có):"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "sp.tai_san_kem",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "2.1. Giá bán/chuyển nhượng:"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "hd.gia_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "hd.uu_dai",
+    "nhan": "2.2. Chiết khấu/ưu đãi được áp dụng (nếu có):"
+   },
+   {
+    "doan": 48,
+    "o": 1,
+    "khoa": "hd.gia_sau",
+    "nhan": "2.3. Giá trị thanh toán sau ưu đãi:"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Chuyển khoản  ☐ Tiền mặt  ☐ Vay ngân hàng  ☐ Hình thức khác:"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "tt1.moc",
+    "nhan": "1"
+   },
+   {
+    "doan": 59,
+    "o": 1,
+    "khoa": "tt1.tl",
+    "nhan": "................................"
+   },
+   {
+    "doan": 60,
+    "o": 1,
+    "khoa": "tt1.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "tt1.gc",
+    "nhan": "................................"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "tt2.moc",
+    "nhan": "2"
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "tt2.tl",
+    "nhan": "................................"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "tt2.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "tt2.gc",
+    "nhan": "................................"
+   },
+   {
+    "doan": 68,
+    "o": 1,
+    "khoa": "tt3.moc",
+    "nhan": "3"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "tt3.tl",
+    "nhan": "................................"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "tt3.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 71,
+    "o": 1,
+    "khoa": "tt3.gc",
+    "nhan": "................................"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "tt4.moc",
+    "nhan": "4"
+   },
+   {
+    "doan": 74,
+    "o": 1,
+    "khoa": "tt4.tl",
+    "nhan": "................................"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "tt4.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 76,
+    "o": 1,
+    "khoa": "tt4.gc",
+    "nhan": "................................"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "ban.tk",
+    "nhan": "Tài khoản nhận tiền của Bên A:"
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "4.1. Số tiền đặt cọc đã nhận:"
+   },
+   {
+    "doan": 81,
+    "o": 1,
+    "khoa": "hd.so_dc",
+    "nhan": "Theo Hợp đồng đặt cọc/Giấy biên nhận số:"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "dc.ngay",
+    "nhan": "Ngày:"
+   },
+   {
+    "doan": 82,
+    "o": 2,
+    "khoa": "tt.khac",
+    "nhan": "Số tiền đã thanh toán khác (nếu có):"
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "bg.ngay",
+    "nhan": "5.1. Thời gian dự kiến bàn giao:"
+   },
+   {
+    "doan": 86,
+    "o": 1,
+    "khoa": "bg.dia_diem",
+    "nhan": "5.2. Địa điểm bàn giao:"
+   },
+   {
+    "doan": 94,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "- Các tài liệu khác:"
+   },
+   {
+    "doan": 110,
+    "o": 1,
+    "khoa": "hd.dieu_khoan",
+    "nhan": "Bên A chịu:"
+   },
+   {
+    "doan": 111,
+    "o": 1,
+    "khoa": "hd.dieu_khoan",
+    "nhan": "Bên B chịu:"
+   },
+   {
+    "doan": 112,
+    "o": 1,
+    "khoa": "hd.dieu_khoan",
+    "nhan": "Các khoản khác:"
+   },
+   {
+    "doan": 115,
+    "o": 1,
+    "khoa": "hd.dieu_khoan",
+    "nhan": "10.2. Mức phạt vi phạm (nếu có):"
+   },
+   {
+    "doan": 116,
+    "o": 1,
+    "khoa": "hd.dieu_khoan",
+    "nhan": "10.3. Cách xác định bồi thường thiệt hại:"
+   },
+   {
+    "doan": 126,
+    "o": 1,
+    "khoa": "hd.dieu_khoan",
+    "nhan": "Cơ quan/tòa án/trọng tài được lựa chọn (nếu có):"
+   },
+   {
+    "doan": 128,
+    "o": 1,
+    "khoa": "hd.hieu_luc",
+    "nhan": "13.1. Hợp đồng có hiệu lực kể từ"
+   },
+   {
+    "doan": 130,
+    "o": 1,
+    "khoa": "hd.so_trang",
+    "nhan": "13.3. Hợp đồng gồm"
+   },
+   {
+    "doan": 130,
+    "o": 2,
+    "khoa": "hd.so_ban",
+    "nhan": "trang, được lập thành"
+   },
+   {
+    "doan": 130,
+    "o": 3,
+    "khoa": "hd.so_ban_a",
+    "nhan": "bản có giá trị như nhau; Bên A giữ"
+   },
+   {
+    "doan": 130,
+    "o": 4,
+    "khoa": "hd.so_ban_b",
+    "nhan": "bản, Bên B giữ"
+   },
+   {
+    "doan": 137,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "- Các phụ lục/tài liệu khác:"
+   }
+  ]
+ },
+ "pl_san_pham": {
+  "ten": "Phụ lục thông tin sản phẩm",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/giấy tờ chung/16.Phụ lục thông tin sản phẩm/01-Phụ lục thông tin sản phẩm..docx",
+  "sha256": "03eef3d2723e9619bd597e6a86b217e97f5b951b6c0766b395df2d7cc62923c0",
+  "canh_bao": [],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "(Kèm theo Hợp đồng mua bán/chuyển nhượng số:"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "hd.ngay.d",
+    "nhan": "ngày"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "hd.ma_pl",
+    "nhan": "Mã phụ lục:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày lập:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Chủ đầu tư/Đơn vị bán:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "sp.dia_chi_da",
+    "nhan": "Địa chỉ dự án:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "sp.phan_khu",
+    "nhan": "Phân khu/Khu/Tòa/Block:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "  □ Biệt thự   □ Liền kề   □ Shophouse   □ Đất nền   □ Khác:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã sản phẩm/Mã căn/Mã lô:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "sp.loai",
+    "nhan": "Tên/Loại sản phẩm:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "sp.toa",
+    "nhan": "Tòa/Block:"
+   },
+   {
+    "doan": 26,
+    "o": 2,
+    "khoa": "sp.tang",
+    "nhan": "Tầng:"
+   },
+   {
+    "doan": 26,
+    "o": 3,
+    "khoa": "sp.so_can",
+    "nhan": "Số căn/Lô:"
+   },
+   {
+    "doan": 26,
+    "o": 4,
+    "khoa": "sp.phan_khu",
+    "nhan": "Khu:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "sp.huong",
+    "nhan": "Hướng cửa/chính:"
+   },
+   {
+    "doan": 28,
+    "o": 2,
+    "khoa": "sp.huong_bc",
+    "nhan": "Hướng ban công/sân vườn:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "thiện cơ bản   □ Hoàn thiện đầy đủ   □ Đã bàn giao   □ Khác:"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích đất"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Riêng  □ Chung"
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "sp.dt_nen",
+    "nhan": "Diện tích xây dựng"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Riêng  □ Chung"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................"
+   },
+   {
+    "doan": 48,
+    "o": 1,
+    "khoa": "sp.dt_san",
+    "nhan": "Diện tích sàn xây dựng"
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Riêng  □ Chung"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................"
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "sp.dt_tt",
+    "nhan": "Diện tích sử dụng/thông thủy"
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Riêng  □ Chung"
+   },
+   {
+    "doan": 56,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "sp.dt_vuon",
+    "nhan": "Diện tích sân/vườn (nếu có)"
+   },
+   {
+    "doan": 60,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Riêng  □ Chung"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "sp.so_tang",
+    "nhan": "Số tầng/Số phòng:"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "sp.ket_cau",
+    "nhan": "Kết cấu/Cấp công trình:"
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "sp.tcbg",
+    "nhan": "Tiêu chuẩn bàn giao:"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "sp.noi_that",
+    "nhan": "Nội thất/trang thiết bị đi kèm:"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "gcn.so",
+    "nhan": "Giấy chứng nhận/GCN số:"
+   },
+   {
+    "doan": 74,
+    "o": 1,
+    "khoa": "gcn.vao_so",
+    "nhan": "Số vào sổ cấp GCN:"
+   },
+   {
+    "doan": 76,
+    "o": 1,
+    "khoa": "gcn.co_quan",
+    "nhan": "Cơ quan cấp:"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "gcn.ngay_cap.d",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 78,
+    "o": 2,
+    "khoa": "gcn.ngay_cap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 78,
+    "o": 3,
+    "khoa": "gcn.ngay_cap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "gcn.thua",
+    "nhan": "Thửa đất số:"
+   },
+   {
+    "doan": 80,
+    "o": 2,
+    "khoa": "gcn.to",
+    "nhan": "Tờ bản đồ số:"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "gcn.muc_dich",
+    "nhan": "Mục đích sử dụng:"
+   },
+   {
+    "doan": 84,
+    "o": 1,
+    "khoa": "gcn.thoi_han",
+    "nhan": "Thời hạn sử dụng:"
+   },
+   {
+    "doan": 86,
+    "o": 1,
+    "khoa": "gcn.nguon_goc",
+    "nhan": "Nguồn gốc sử dụng:"
+   },
+   {
+    "doan": 88,
+    "o": 1,
+    "khoa": "gcn.han_che",
+    "nhan": "Hạn chế quyền/ghi chú pháp lý:"
+   },
+   {
+    "doan": 95,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giá niêm yết/giá bán cơ sở"
+   },
+   {
+    "doan": 96,
+    "o": 1,
+    "khoa": "sp.gia_goc",
+    "nhan": "................"
+   },
+   {
+    "doan": 97,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 99,
+    "o": 1,
+    "khoa": "ud1.tl",
+    "nhan": "Chiết khấu/ưu đãi 1"
+   },
+   {
+    "doan": 100,
+    "o": 1,
+    "khoa": "ud1.tien",
+    "nhan": "................ %"
+   },
+   {
+    "doan": 101,
+    "o": 1,
+    "khoa": "ud1.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 103,
+    "o": 1,
+    "khoa": "ud2.tl",
+    "nhan": "Chiết khấu/ưu đãi 2"
+   },
+   {
+    "doan": 104,
+    "o": 1,
+    "khoa": "ud2.tien",
+    "nhan": "................ %"
+   },
+   {
+    "doan": 105,
+    "o": 1,
+    "khoa": "ud2.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 107,
+    "o": 1,
+    "khoa": "ud3.tl",
+    "nhan": "Ưu đãi khác"
+   },
+   {
+    "doan": 108,
+    "o": 1,
+    "khoa": "ud3.tien",
+    "nhan": "................"
+   },
+   {
+    "doan": 109,
+    "o": 1,
+    "khoa": "ud3.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 112,
+    "o": 1,
+    "khoa": "hd.gia_sau",
+    "nhan": "-"
+   },
+   {
+    "doan": 113,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 115,
+    "o": 1,
+    "khoa": "sp.vat_tl",
+    "nhan": "Thuế/VAT (nếu có)"
+   },
+   {
+    "doan": 116,
+    "o": 1,
+    "khoa": "sp.vat",
+    "nhan": "................ %"
+   },
+   {
+    "doan": 117,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 119,
+    "o": 1,
+    "khoa": "sp.kpbt_tl",
+    "nhan": "Phí bảo trì/phí khác (nếu có)"
+   },
+   {
+    "doan": 120,
+    "o": 1,
+    "khoa": "sp.kpbt",
+    "nhan": "................"
+   },
+   {
+    "doan": 121,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 124,
+    "o": 1,
+    "khoa": "hd.gia_cuoi",
+    "nhan": "-"
+   },
+   {
+    "doan": 125,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 133,
+    "o": 1,
+    "khoa": "tt1.moc",
+    "nhan": "1"
+   },
+   {
+    "doan": 134,
+    "o": 1,
+    "khoa": "tt1.tl",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 135,
+    "o": 1,
+    "khoa": "tt1.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 136,
+    "o": 1,
+    "khoa": "tt1.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 138,
+    "o": 1,
+    "khoa": "tt2.moc",
+    "nhan": "2"
+   },
+   {
+    "doan": 139,
+    "o": 1,
+    "khoa": "tt2.tl",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 140,
+    "o": 1,
+    "khoa": "tt2.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 141,
+    "o": 1,
+    "khoa": "tt2.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 143,
+    "o": 1,
+    "khoa": "tt3.moc",
+    "nhan": "3"
+   },
+   {
+    "doan": 144,
+    "o": 1,
+    "khoa": "tt3.tl",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 145,
+    "o": 1,
+    "khoa": "tt3.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 146,
+    "o": 1,
+    "khoa": "tt3.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 148,
+    "o": 1,
+    "khoa": "tt4.moc",
+    "nhan": "4"
+   },
+   {
+    "doan": 149,
+    "o": 1,
+    "khoa": "tt4.tl",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 150,
+    "o": 1,
+    "khoa": "tt4.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 151,
+    "o": 1,
+    "khoa": "tt4.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 153,
+    "o": 1,
+    "khoa": "tt5.moc",
+    "nhan": "5"
+   },
+   {
+    "doan": 154,
+    "o": 1,
+    "khoa": "tt5.tl",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 155,
+    "o": 1,
+    "khoa": "tt5.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 156,
+    "o": 1,
+    "khoa": "tt5.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 158,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Khoản đặt cọc đã nộp:"
+   },
+   {
+    "doan": 160,
+    "o": 1,
+    "khoa": "vay.tu_co",
+    "nhan": "Nguồn vốn tự có:"
+   },
+   {
+    "doan": 162,
+    "o": 1,
+    "khoa": "vay.tien",
+    "nhan": "Khoản vay ngân hàng (nếu có):"
+   },
+   {
+    "doan": 164,
+    "o": 1,
+    "khoa": "vay.nh",
+    "nhan": "Ngân hàng tài trợ:"
+   },
+   {
+    "doan": 167,
+    "o": 1,
+    "khoa": "bg.ngay",
+    "nhan": "Dự kiến/thời hạn bàn giao:"
+   },
+   {
+    "doan": 169,
+    "o": 1,
+    "khoa": "bg.dieu_kien",
+    "nhan": "Điều kiện bàn giao:"
+   },
+   {
+    "doan": 171,
+    "o": 1,
+    "khoa": "sp.do_xe",
+    "nhan": "Chỗ để xe/ô đỗ xe (nếu có):"
+   },
+   {
+    "doan": 173,
+    "o": 1,
+    "khoa": "sp.rieng",
+    "nhan": "Sân vườn/sân thượng/phần sử dụng riêng:"
+   },
+   {
+    "doan": 175,
+    "o": 1,
+    "khoa": "sp.chung",
+    "nhan": "Phần sở hữu/sử dụng chung:"
+   },
+   {
+    "doan": 177,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú đặc biệt:"
+   },
+   {
+    "doan": 185,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Tài liệu khác:"
+   },
+   {
+    "doan": 187,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Phụ lục này là bộ phận kèm theo và được đọc cùng Hợp đồng số"
+   }
+  ]
+ },
+ "pl_gia_ban": {
+  "ten": "Phụ lục giá bán",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/giấy tờ chung/17.Phụ lục giá bán/01-Phụ lục giá bán..docx",
+  "sha256": "76eb6a9e000bd4552562c1113ee89cb6a284f50daac8455d7cc1001bae3b1e4c",
+  "canh_bao": [],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "(Kèm theo Hợp đồng mua bán/chuyển nhượng số:"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "hd.ngay.d",
+    "nhan": "ngày"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "hd.ma_pl",
+    "nhan": "Mã phụ lục:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày lập:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Chủ đầu tư/Đơn vị bán:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã sản phẩm/Mã căn/Mã lô:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "  □ Biệt thự   □ Liền kề   □ Shophouse   □ Đất nền   □ Khác:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "sp.toa",
+    "nhan": "Tòa/Block:"
+   },
+   {
+    "doan": 19,
+    "o": 2,
+    "khoa": "sp.tang",
+    "nhan": "Tầng/Khu:"
+   },
+   {
+    "doan": 19,
+    "o": 3,
+    "khoa": "sp.so_can",
+    "nhan": "Số căn/Lô:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "sp.dt_gia",
+    "nhan": "Diện tích tính giá:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "sp.don_gia",
+    "nhan": "VNĐ/m²"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "sp.gia_goc",
+    "nhan": "VNĐ"
+   },
+   {
+    "doan": 37,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "sp.gia_dat",
+    "nhan": "VNĐ"
+   },
+   {
+    "doan": 42,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "sp.gia_xd",
+    "nhan": "VNĐ"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "sp.vat_tl",
+    "nhan": "VAT/Thuế áp dụng (nếu có)"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "sp.vat",
+    "nhan": "........ %"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "sp.kpbt_tl",
+    "nhan": "Phí bảo trì (nếu có)"
+   },
+   {
+    "doan": 56,
+    "o": 1,
+    "khoa": "sp.kpbt",
+    "nhan": "........ %"
+   },
+   {
+    "doan": 57,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "hd.phap_khac",
+    "nhan": "VNĐ"
+   },
+   {
+    "doan": 62,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................."
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "ud1.ten",
+    "nhan": "1"
+   },
+   {
+    "doan": 71,
+    "o": 1,
+    "khoa": "ud1.tl",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "ud1.tien",
+    "nhan": "........ %"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "ud1.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "ud2.ten",
+    "nhan": "2"
+   },
+   {
+    "doan": 76,
+    "o": 1,
+    "khoa": "ud2.tl",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 77,
+    "o": 1,
+    "khoa": "ud2.tien",
+    "nhan": "........ %"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "ud2.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "ud3.ten",
+    "nhan": "3"
+   },
+   {
+    "doan": 81,
+    "o": 1,
+    "khoa": "ud3.tl",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "ud3.tien",
+    "nhan": "........ %"
+   },
+   {
+    "doan": 83,
+    "o": 1,
+    "khoa": "ud3.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "ud4.ten",
+    "nhan": "4"
+   },
+   {
+    "doan": 86,
+    "o": 1,
+    "khoa": "ud4.tl",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 87,
+    "o": 1,
+    "khoa": "ud4.tien",
+    "nhan": "........ %"
+   },
+   {
+    "doan": 88,
+    "o": 1,
+    "khoa": "ud4.dk",
+    "nhan": "................................."
+   },
+   {
+    "doan": 92,
+    "o": 1,
+    "khoa": "sp.gia_goc",
+    "nhan": "Giá bán cơ sở/giá niêm yết:"
+   },
+   {
+    "doan": 94,
+    "o": 1,
+    "khoa": "hd.uu_dai_tien",
+    "nhan": "Tổng giá trị chiết khấu/ưu đãi:"
+   },
+   {
+    "doan": 96,
+    "o": 1,
+    "khoa": "hd.gia_sau",
+    "nhan": "Giá bán sau chiết khấu:"
+   },
+   {
+    "doan": 98,
+    "o": 1,
+    "khoa": "sp.thue_phi",
+    "nhan": "Thuế/VAT/phí bổ sung (nếu có):"
+   },
+   {
+    "doan": 100,
+    "o": 1,
+    "khoa": "hd.gia_cuoi",
+    "nhan": "TỔNG GIÁ TRỊ THANH TOÁN:"
+   },
+   {
+    "doan": 102,
+    "o": 1,
+    "khoa": "hd.gia_cuoi_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 105,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Tiền đặt cọc đã nộp:"
+   },
+   {
+    "doan": 107,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Số tiền đã thanh toán trước phụ lục:"
+   },
+   {
+    "doan": 109,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "Số tiền còn phải thanh toán:"
+   },
+   {
+    "doan": 113,
+    "o": 1,
+    "khoa": "vay.nh",
+    "nhan": "Ngân hàng tài trợ (nếu có):"
+   },
+   {
+    "doan": 115,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Chuyển khoản   □ Tiền mặt   □ Khác:"
+   },
+   {
+    "doan": 123,
+    "o": 1,
+    "khoa": "tt1.moc",
+    "nhan": "1"
+   },
+   {
+    "doan": 124,
+    "o": 1,
+    "khoa": "tt1.tl",
+    "nhan": "........................................"
+   },
+   {
+    "doan": 125,
+    "o": 1,
+    "khoa": "tt1.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 126,
+    "o": 1,
+    "khoa": "tt1.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 128,
+    "o": 1,
+    "khoa": "tt2.moc",
+    "nhan": "2"
+   },
+   {
+    "doan": 129,
+    "o": 1,
+    "khoa": "tt2.tl",
+    "nhan": "........................................"
+   },
+   {
+    "doan": 130,
+    "o": 1,
+    "khoa": "tt2.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 131,
+    "o": 1,
+    "khoa": "tt2.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 133,
+    "o": 1,
+    "khoa": "tt3.moc",
+    "nhan": "3"
+   },
+   {
+    "doan": 134,
+    "o": 1,
+    "khoa": "tt3.tl",
+    "nhan": "........................................"
+   },
+   {
+    "doan": 135,
+    "o": 1,
+    "khoa": "tt3.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 136,
+    "o": 1,
+    "khoa": "tt3.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 138,
+    "o": 1,
+    "khoa": "tt4.moc",
+    "nhan": "4"
+   },
+   {
+    "doan": 139,
+    "o": 1,
+    "khoa": "tt4.tl",
+    "nhan": "........................................"
+   },
+   {
+    "doan": 140,
+    "o": 1,
+    "khoa": "tt4.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 141,
+    "o": 1,
+    "khoa": "tt4.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 143,
+    "o": 1,
+    "khoa": "tt5.moc",
+    "nhan": "5"
+   },
+   {
+    "doan": 144,
+    "o": 1,
+    "khoa": "tt5.tl",
+    "nhan": "........................................"
+   },
+   {
+    "doan": 145,
+    "o": 1,
+    "khoa": "tt5.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 146,
+    "o": 1,
+    "khoa": "tt5.gc",
+    "nhan": "................................."
+   },
+   {
+    "doan": 151,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "4. Phụ lục này là bộ phận kèm theo Hợp đồng số"
+   }
+  ]
+ },
+ "pl_tien_do": {
+  "ten": "Phụ lục tiến độ thanh toán",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/giấy tờ chung/18.Phụ lục tiến độ thanh toán/01-Phụ lục tiến độ thanh toán.docx",
+  "sha256": "1636d5baebdd3a14513bb9a1913bfd931fbbb731ee9b40ebd766c4fea9e63ea8",
+  "canh_bao": [],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "(Kèm theo Hợp đồng mua bán/chuyển nhượng số:"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "hd.ngay.d",
+    "nhan": "ngày"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "hd.ma_pl",
+    "nhan": "Mã phụ lục:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày lập:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên/Tên khách hàng:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Mã số doanh nghiệp:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã sản phẩm/Mã căn/Mã lô:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "  □ Biệt thự   □ Liền kề   □ Shophouse   □ Đất nền   □ Khác:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá bán/giá trị hợp đồng:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá trị hợp đồng:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Tiền đặt cọc đã nộp:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "hd.uu_dai_tien",
+    "nhan": "Tổng ưu đãi/chiết khấu:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "sp.thue_phi",
+    "nhan": "Thuế/VAT/phí áp dụng:"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "hd.gia_cuoi",
+    "nhan": "TỔNG GIÁ TRỊ PHẢI THANH TOÁN:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Số tiền đã thanh toán:"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "Số tiền còn phải thanh toán:"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "tt1.moc",
+    "nhan": "1"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "tt1.tl",
+    "nhan": "...................................."
+   },
+   {
+    "doan": 48,
+    "o": 1,
+    "khoa": "tt1.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "tt1.da",
+    "nhan": "...................."
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "tt1.con",
+    "nhan": "...................."
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "tt1.gc",
+    "nhan": "...................."
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "tt2.moc",
+    "nhan": "2"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "tt2.tl",
+    "nhan": "...................................."
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "tt2.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 56,
+    "o": 1,
+    "khoa": "tt2.da",
+    "nhan": "...................."
+   },
+   {
+    "doan": 57,
+    "o": 1,
+    "khoa": "tt2.con",
+    "nhan": "...................."
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "tt2.gc",
+    "nhan": "...................."
+   },
+   {
+    "doan": 60,
+    "o": 1,
+    "khoa": "tt3.moc",
+    "nhan": "3"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "tt3.tl",
+    "nhan": "...................................."
+   },
+   {
+    "doan": 62,
+    "o": 1,
+    "khoa": "tt3.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "tt3.da",
+    "nhan": "...................."
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "tt3.con",
+    "nhan": "...................."
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "tt3.gc",
+    "nhan": "...................."
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "tt4.moc",
+    "nhan": "4"
+   },
+   {
+    "doan": 68,
+    "o": 1,
+    "khoa": "tt4.tl",
+    "nhan": "...................................."
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "tt4.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "tt4.da",
+    "nhan": "...................."
+   },
+   {
+    "doan": 71,
+    "o": 1,
+    "khoa": "tt4.con",
+    "nhan": "...................."
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "tt4.gc",
+    "nhan": "...................."
+   },
+   {
+    "doan": 74,
+    "o": 1,
+    "khoa": "tt5.moc",
+    "nhan": "5"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "tt5.tl",
+    "nhan": "...................................."
+   },
+   {
+    "doan": 76,
+    "o": 1,
+    "khoa": "tt5.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 77,
+    "o": 1,
+    "khoa": "tt5.da",
+    "nhan": "...................."
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "tt5.con",
+    "nhan": "...................."
+   },
+   {
+    "doan": 79,
+    "o": 1,
+    "khoa": "tt5.gc",
+    "nhan": "...................."
+   },
+   {
+    "doan": 81,
+    "o": 1,
+    "khoa": "tt6.moc",
+    "nhan": "6"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "tt6.tl",
+    "nhan": "...................................."
+   },
+   {
+    "doan": 83,
+    "o": 1,
+    "khoa": "tt6.tien",
+    "nhan": "........"
+   },
+   {
+    "doan": 84,
+    "o": 1,
+    "khoa": "tt6.da",
+    "nhan": "...................."
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "tt6.con",
+    "nhan": "...................."
+   },
+   {
+    "doan": 86,
+    "o": 1,
+    "khoa": "tt6.gc",
+    "nhan": "...................."
+   },
+   {
+    "doan": 90,
+    "o": 1,
+    "khoa": "tt.tong",
+    "nhan": "100"
+   },
+   {
+    "doan": 91,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "...................."
+   },
+   {
+    "doan": 92,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "...................."
+   },
+   {
+    "doan": 97,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Chuyển khoản   □ Tiền mặt   □ Khác:"
+   },
+   {
+    "doan": 99,
+    "o": 1,
+    "khoa": "ban.tk",
+    "nhan": "Tài khoản bên nhận:"
+   },
+   {
+    "doan": 101,
+    "o": 1,
+    "khoa": "ban.nh",
+    "nhan": "Ngân hàng bên nhận:"
+   },
+   {
+    "doan": 105,
+    "o": 1,
+    "khoa": "vay.nh",
+    "nhan": "Ngân hàng tài trợ (nếu có):"
+   },
+   {
+    "doan": 107,
+    "o": 1,
+    "khoa": "vay.tien",
+    "nhan": "Khoản vay dự kiến/được duyệt:"
+   },
+   {
+    "doan": 114,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "1"
+   },
+   {
+    "doan": 115,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 118,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "2"
+   },
+   {
+    "doan": 119,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 122,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "3"
+   },
+   {
+    "doan": 123,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 126,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "4"
+   },
+   {
+    "doan": 127,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 137,
+    "o": 1,
+    "khoa": "hd.so_dc",
+    "nhan": "Hợp đồng đặt cọc"
+   },
+   {
+    "doan": 138,
+    "o": 1,
+    "khoa": "dc.ngay.d",
+    "nhan": "...................."
+   },
+   {
+    "doan": 138,
+    "o": 2,
+    "khoa": "dc.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 138,
+    "o": 3,
+    "khoa": "dc.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 139,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "....../....../........"
+   },
+   {
+    "doan": 142,
+    "o": 1,
+    "khoa": "nv.chung_tu",
+    "nhan": "Giấy biên nhận tiền đặt cọc"
+   },
+   {
+    "doan": 143,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "...................."
+   },
+   {
+    "doan": 143,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 143,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 144,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "....../....../........"
+   },
+   {
+    "doan": 147,
+    "o": 1,
+    "khoa": "nv.chung_tu",
+    "nhan": "Ủy nhiệm chi/Chứng từ chuyển khoản"
+   },
+   {
+    "doan": 148,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "...................."
+   },
+   {
+    "doan": 148,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 148,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 149,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "....../....../........"
+   },
+   {
+    "doan": 152,
+    "o": 1,
+    "khoa": "nv.chung_tu",
+    "nhan": "Phiếu thu"
+   },
+   {
+    "doan": 153,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "...................."
+   },
+   {
+    "doan": 153,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 153,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 154,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "....../....../........"
+   },
+   {
+    "doan": 157,
+    "o": 1,
+    "khoa": "nv.chung_tu",
+    "nhan": "Khế ước nhận nợ/Giải ngân"
+   },
+   {
+    "doan": 158,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "...................."
+   },
+   {
+    "doan": 158,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 158,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 159,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "....../....../........"
+   },
+   {
+    "doan": 166,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "Ngày đối soát gần nhất:"
+   },
+   {
+    "doan": 166,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 166,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 168,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Tổng số tiền đã thu:"
+   },
+   {
+    "doan": 170,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "Tổng số tiền còn phải thu:"
+   },
+   {
+    "doan": 174,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung cần theo dõi:"
+   },
+   {
+    "doan": 176,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "1. Phụ lục này là bộ phận kèm theo Hợp đồng số"
+   }
+  ]
+ },
+ "thong_bao_thanh_toan": {
+  "ten": "Thông báo thanh toán",
+  "duong_dan": "Giai đoạn 3-Thanh toán theo tiến độ/hồ sơ của từng đợt thanh toán/thông báo thanh toán.docx",
+  "sha256": "bd5cdc5205fdbbd018c09eaa354a7cf5eacaad81e5cc6170110b388ad7abdd9c",
+  "canh_bao": [],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "CHỦ ĐẦU TƯ/ĐƠN VỊ PHÁT HÀNH:"
+   },
+   {
+    "doan": 1,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 1,
+    "o": 2,
+    "khoa": "lap.y",
+    "nhan": "/TBTT-"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Kính gửi: Ông/Bà/Tổ chức"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Mã giao dịch/Hợp đồng:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "sp.loai",
+    "nhan": "Loại sản phẩm:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": " đồng mua bán/Thỏa thuận đặt cọc/Phiếu xác nhận giao dịch số"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "hd.ngay.d",
+    "nhan": "ký ngày"
+   },
+   {
+    "doan": 14,
+    "o": 3,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 14,
+    "o": 4,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "tb.dot",
+    "nhan": "Đợt thanh toán: Đợt số"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "tb.moc",
+    "nhan": "Mốc/Điều kiện phát sinh: Theo Hợp đồng/Phụ lục:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "tb.tl",
+    "nhan": "Tỷ lệ thanh toán của đợt:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá trị làm căn cứ tính:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "tb.tien",
+    "nhan": "Số tiền phải nộp của đợt này:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "tb.tien_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Số tiền đã thanh toán trước đó:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "tb.khau_tru",
+    "nhan": "Khoản giữ chỗ/đặt cọc được khấu trừ:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "tb.uu_dai",
+    "nhan": "Chiết khấu/ưu đãi được khấu trừ trong đợt này:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "tb.con",
+    "nhan": "Số tiền thực tế còn phải nộp:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "tb.gio",
+    "nhan": "Hạn thanh toán cuối cùng: Trước"
+   },
+   {
+    "doan": 29,
+    "o": 2,
+    "khoa": "tb.phut",
+    "nhan": "giờ"
+   },
+   {
+    "doan": 29,
+    "o": 3,
+    "khoa": "tb.han.d",
+    "nhan": "phút, ngày"
+   },
+   {
+    "doan": 29,
+    "o": 4,
+    "khoa": "tb.han.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 29,
+    "o": 5,
+    "khoa": "tb.han.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "ban.tk_ten",
+    "nhan": "Tên chủ tài khoản:"
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "ban.tk",
+    "nhan": "Số tài khoản:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "ban.nh",
+    "nhan": "Ngân hàng:"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "ban.nh_cn",
+    "nhan": "Chi nhánh:"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Tổng giá trị giao dịch theo hồ sơ:"
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "tt.phat_sinh",
+    "nhan": "Tổng số tiền đã phát sinh phải thu đến hiện tại:"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Tổng số tiền đã thu/đã ghi nhận:"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Khoản đang chờ đối soát:"
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "tb.tien",
+    "nhan": "Số tiền phải thu của đợt này:"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "tb.no_sau",
+    "nhan": "Tổng công nợ còn lại sau khi hoàn tất đợt này:"
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "nv.chung_tu",
+    "nhan": "Chứng từ gần nhất: Số:"
+   },
+   {
+    "doan": 55,
+    "o": 2,
+    "khoa": "nv.ngay.d",
+    "nhan": "ngày"
+   },
+   {
+    "doan": 55,
+    "o": 3,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 55,
+    "o": 4,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "Ngày ghi nhận tiền:"
+   },
+   {
+    "doan": 73,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 73,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 74,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tiền thực nhận:"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "nv.chung_tu",
+    "nhan": "Số chứng từ đối soát:"
+   },
+   {
+    "doan": 77,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú của Kế toán/Đối soát:"
+   },
+   {
+    "doan": 79,
+    "o": 1,
+    "khoa": "nv.ten",
+    "nhan": "Nhân viên/Đầu mối phụ trách:"
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "nv.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 81,
+    "o": 1,
+    "khoa": "nv.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "nv.bo_phan",
+    "nhan": "Bộ phận Kế toán/Đối soát:"
+   },
+   {
+    "doan": 83,
+    "o": 1,
+    "khoa": "ban.lien_he",
+    "nhan": "Hotline/Email hỗ trợ:"
+   }
+  ]
+ },
+ "ban_giao": {
+  "ten": "Biên bản kiểm tra, nghiệm thu và bàn giao nhà",
+  "duong_dan": "Giai đoạn 4- Giai đoạn bàn giao/Giấy tờ dùng chung cho cả căn hộ và nhà thấp tầng/Biên bản kiểm tra, nghiệm thu và bàn giao nhà.docx",
+  "sha256": "1650f923f013d27bb06bc3c6b7ae9506ff02341b429c478e27fffff15968f448",
+  "canh_bao": [
+   "Bên giao viết cho cá nhân; chủ đầu tư là công ty nên ghi người đại diện.",
+   "Các ô trống trong bảng hiện trạng không có dấu chấm nên không nằm trong bản đồ; nhân viên ghi tại chỗ."
+  ],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "lap.yy",
+    "nhan": "năm 20"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "bg.dia_diem",
+    "nhan": ", tại địa chỉ:"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "- Ông/Bà:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.dd_cccd",
+    "nhan": "- Số CCCD/CMND:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "ban.dd_ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 8,
+    "o": 3,
+    "khoa": "ban.dd_noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "- Địa chỉ thường trú:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "- Số điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "- Ông/Bà:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "- Số CCCD/CMND:"
+   },
+   {
+    "doan": 13,
+    "o": 2,
+    "khoa": "mua.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 13,
+    "o": 3,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "- Địa chỉ thường trú:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "- Số điện thoại:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "sp.loai",
+    "nhan": "- Loại nhà/Căn hộ:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "- Địa chỉ căn nhà/Số phòng:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "sp.dt_tt",
+    "nhan": "- Diện tích sử dụng:"
+   },
+   {
+    "doan": 20,
+    "o": 2,
+    "khoa": "sp.dt_san",
+    "nhan": "m² (hoặc diện tích sàn:"
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Các thiết bị khác:"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Các điểm cần khắc phục thêm (nếu có):"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "- Công tơ điện: Chỉ số mới:"
+   },
+   {
+    "doan": 72,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "kWh (Số cũ nếu có:"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "- Công tơ nước: Chỉ số mới:"
+   },
+   {
+    "doan": 73,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "m³ (Số cũ nếu có:"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "bg.bao_hanh",
+    "nhan": " theo thỏa thuận hợp đồng) sẽ được thực hiện trong thời hạn:"
+   }
+  ]
+ },
+ "du_dk_ban_giao": {
+  "ten": "Phiếu xác nhận đủ điều kiện bàn giao",
+  "duong_dan": "Giai đoạn 4- Giai đoạn bàn giao/Giấy tờ dùng chung cho cả căn hộ và nhà thấp tầng/Phiếu kiểm tra hiện trạng trước bàn giao/phiếu xác thực đủ điều kiện bàn giao.docx",
+  "sha256": "8f023baf3cc63a31f500941189038f03712d9909a65b2ef399cbff29f35c8957",
+  "canh_bao": [
+   "File nằm trong thư mục Phiếu kiểm tra hiện trạng trước bàn giao nhưng nội dung là phiếu xác nhận đủ điều kiện."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "CHỦ ĐẦU TƯ/ĐƠN VỊ PHÁT HÀNH:"
+   },
+   {
+    "doan": 1,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 1,
+    "o": 2,
+    "khoa": "lap.y",
+    "nhan": "/XN-BG/"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Khách hàng:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Số Hợp đồng/Mã giao dịch:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "hd.ngay.d",
+    "nhan": "Ngày ký Hợp đồng:"
+   },
+   {
+    "doan": 11,
+    "o": 2,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 11,
+    "o": 3,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "sp.phan_khu",
+    "nhan": "Phân khu/Tòa:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "sp.loai",
+    "nhan": "Loại sản phẩm:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "sp.dt_san",
+    "nhan": "Diện tích theo Hợp đồng:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "bg.ngay.d",
+    "nhan": "Ngày bàn giao dự kiến:"
+   },
+   {
+    "doan": 17,
+    "o": 2,
+    "khoa": "bg.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 17,
+    "o": 3,
+    "khoa": "bg.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "nv.ten",
+    "nhan": "Nhân viên/Đơn vị phụ trách:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Tổng giá trị nghĩa vụ theo Hợp đồng:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Tổng tiền khách hàng đã thanh toán lũy kế:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "tt.tl_da",
+    "nhan": "Tỷ lệ nghĩa vụ đã hoàn thành:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "Số tiền còn phải thanh toán:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "VAT còn phải thanh toán (nếu có):"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Kinh phí bảo trì còn phải thanh toán (nếu có):"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Lãi/phạt chậm trả còn tồn tại (nếu có):"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Khoản phí/điều chỉnh khác:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú công nợ:"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "[ ] Hồ sơ khác:"
+   },
+   {
+    "doan": 59,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung cần bổ sung/khắc phục:"
+   },
+   {
+    "doan": 60,
+    "o": 1,
+    "khoa": "nv.bo_phan",
+    "nhan": "Bộ phận chịu trách nhiệm xử lý:"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "Hạn hoàn tất:"
+   },
+   {
+    "doan": 61,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 61,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "bg.ngay.d",
+    "nhan": "Ngày bàn giao đề xuất:"
+   },
+   {
+    "doan": 63,
+    "o": 2,
+    "khoa": "bg.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 63,
+    "o": 3,
+    "khoa": "bg.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "bg.gio",
+    "nhan": "Khung giờ:"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "bg.dia_diem",
+    "nhan": "Địa điểm bàn giao:"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "nv.ten",
+    "nhan": "Đầu mối Chủ đầu tư/Ban bàn giao:"
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "nv.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 68,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Người nhận bàn giao dự kiến:"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "bg.ho_so",
+    "nhan": "Hồ sơ khách hàng cần mang theo:"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "bg.ho_so",
+    "nhan": "Tài sản/Chứng từ dự kiến bàn giao kèm:"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú chung:"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "Ngày có hiệu lực xác nhận:"
+   },
+   {
+    "doan": 78,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 78,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 79,
+    "o": 1,
+    "khoa": "nv.ngay.d",
+    "nhan": "Thời hạn hiệu lực của Phiếu: Đến ngày"
+   },
+   {
+    "doan": 79,
+    "o": 2,
+    "khoa": "nv.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 79,
+    "o": 3,
+    "khoa": "nv.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Điều kiện kèm theo (nếu có):"
+   },
+   {
+    "doan": 81,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú phê duyệt:"
+   }
+  ]
+ },
+ "dang_ky_bien_dong": {
+  "ten": "Đơn đăng ký biến động đất đai",
+  "duong_dan": "Giai đoạn 5 - Nhận Sổ hồng/Đơn đăng ký biến động đất đai, tài sản gắn liền với đất/Đơn đăng ký biến động đất đai, tài sản gắn liền với đất.docx",
+  "sha256": "ff31932fcdd7e74fe0db6d164bac85bd5b2808a32c2cebfac3a8fd4b8045a94e",
+  "canh_bao": [],
+  "o": [
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "bd.noi_nop",
+    "nhan": "Kính gửi:"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "a) Tên(2):"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "b) Giấy tờ nhân thân/pháp nhân(2):"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "c) Địa chỉ(2):"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "d) Điện thoại liên hệ (nếu có):"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "mua.email",
+    "nhan": "Hộp thư điện tử (nếu có):"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "bd.noi_dung",
+    "nhan": "2. Nội dung biến động(3):"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "bd.noi_dung",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "bd.kem",
+    "nhan": "(2)"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "bd.kem",
+    "nhan": "(3)"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "dia_diem",
+    "nhan": ""
+   },
+   {
+    "doan": 19,
+    "o": 2,
+    "khoa": "lap.d",
+    "nhan": ", ngày"
+   },
+   {
+    "doan": 19,
+    "o": 3,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 19,
+    "o": 4,
+    "khoa": "lap.y",
+    "nhan": ". năm"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "huong_dan",
+    "nhan": "ăn phòng đăng ký đất đai/Chi nhánh Văn phòng đăng ký đất đai"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "huong_dan",
+    "nhan": "ngoài, cá nhân nước ngoài thì ghi “Văn phòng đăng ký đất đai"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "huong_dan",
+    "nhan": "i nội dung biến động như: “nhận chuyển nhượng, nhận tặng cho"
+   },
+   {
+    "doan": 25,
+    "o": 2,
+    "khoa": "huong_dan",
+    "nhan": ", cấp lại Giấy chứng nhận do bị mất, cấp đổi Giấy chứng nhận"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "huong_dan",
+    "nhan": "n Giấy chứng nhận bị mất, gồm: số vào sổ cấp Giấy chứng nhận"
+   },
+   {
+    "doan": 26,
+    "o": 2,
+    "khoa": "huong_dan",
+    "nhan": "; Số phát hành Giấy chứng nhận (Số seri)"
+   }
+  ]
+ },
+ "giao_nhan_gcn": {
+  "ten": "Biên bản giao nhận Giấy chứng nhận",
+  "duong_dan": "Giai đoạn 5 - Nhận Sổ hồng/Biên bản giao nhận Giấy chứng nhận/Bien Ban Ban Giao 2024 (1).docx",
+  "sha256": "35f01381f705b90e9c343bb24b9f8faba258b0ba0b128bbdb9060be445d74998",
+  "canh_bao": [
+   "Thiếu chỗ ghi năm ở đoạn 17 (mẫu chỉ có chữ năm); khi điền, app tự thêm năm."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "CƠ QUAN"
+   },
+   {
+    "doan": 0,
+    "o": 2,
+    "khoa": "so_giay",
+    "nhan": "—————Số:"
+   },
+   {
+    "doan": 0,
+    "o": 3,
+    "khoa": "huong_dan",
+    "nhan": "/BB"
+   },
+   {
+    "doan": 1,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "I CHỦ NGHĨA VIỆT NAMĐộc lập – Tự do – Hạnh phúc Hà Nội, ngày"
+   },
+   {
+    "doan": 1,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 1,
+    "o": 3,
+    "khoa": "lap.yy",
+    "nhan": "năm 20"
+   },
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "( V/v bàn giao sổ đỏ tại địa chỉ :"
+   },
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "– Căn cứ vào Hợp đồng"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "– Ông (Bà) :"
+   },
+   {
+    "doan": 7,
+    "o": 2,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "– Cơ quan/ tổ chức:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "– Địa chỉ:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "– Số điện thoại liên hệ:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "– Ông (Bà) :"
+   },
+   {
+    "doan": 12,
+    "o": 2,
+    "khoa": "mua.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "– Số căn cước công dân:"
+   },
+   {
+    "doan": 13,
+    "o": 2,
+    "khoa": "mua.ngay_cap.d",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 13,
+    "o": 3,
+    "khoa": "mua.ngay_cap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 13,
+    "o": 4,
+    "khoa": "mua.ngay_cap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 13,
+    "o": 5,
+    "khoa": "mua.noi_cap",
+    "nhan": "tại CA"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "– Địa chỉ thường trú:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "– Chỗ ở hiện nay:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "– Số điện thoại liên hệ:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 17,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 17,
+    "o": 3,
+    "khoa": "gcn.so",
+    "nhan": " quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất số"
+   },
+   {
+    "doan": 17,
+    "o": 4,
+    "khoa": "bg.dia_diem",
+    "nhan": "cho bên B tại địa điểm"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Ông/bà:"
+   },
+   {
+    "doan": 19,
+    "o": 2,
+    "khoa": "mua.nam_sinh",
+    "nhan": ". Năm sinh:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "gcn.so",
+    "nhan": "Số sổ:"
+   },
+   {
+    "doan": 22,
+    "o": 2,
+    "khoa": "gcn.ngay_cap",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 22,
+    "o": 3,
+    "khoa": "gcn.co_quan",
+    "nhan": ".Cơ quan cấp:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "gcn.thua",
+    "nhan": "a. Thửa đất số :"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "b. Địa chỉ:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "gcn.dt",
+    "nhan": "c. Diện tích:"
+   },
+   {
+    "doan": 27,
+    "o": 2,
+    "khoa": "gcn.dt_chu",
+    "nhan": "m2 (Bằng chữ:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "gcn.hinh_thuc",
+    "nhan": "d. Hình thức sử dụng :"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "gcn.muc_dich",
+    "nhan": "đ. Mục đích sử dụng:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "gcn.thoi_han",
+    "nhan": "e. Thời hạn sử dụng:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "gcn.nha_o",
+    "nhan": "Nhà ở:"
+   }
+  ]
+ },
+ "moi_gioi": {
+  "ten": "Hợp đồng môi giới",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/TH-01-mua qua mô giới/hợp đồng mô giới.docx",
+  "sha256": "ce26c42e80167d05cd59b1591b93705f1cd5773ac46b999ec414c4ee1467b44c",
+  "canh_bao": [
+   "Bên A là bên thuê môi giới (bên bán). Phí môi giới, số ngày xử lý hồ sơ do hai bên thỏa thuận."
+  ],
+  "o": [
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "lap.y",
+    "nhan": "/HĐMG-BĐS/"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 5,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 5,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 5,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Tên doanh nghiệp/tổ chức:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.mst",
+    "nhan": "Mã số doanh nghiệp/Mã số thuế:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ trụ sở:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.sdt",
+    "nhan": "Điện thoại:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "ban.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "ban.tk",
+    "nhan": "Tài khoản số:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.nh",
+    "nhan": "Ngân hàng:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Đại diện theo pháp luật:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Người ký theo ủy quyền (nếu có):"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Căn cứ ủy quyền/Quyết định số:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "mg.ten",
+    "nhan": "Tên doanh nghiệp/tổ chức/cá nhân:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "mg.cccd",
+    "nhan": "Mã số doanh nghiệp/Mã số thuế/CCCD:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "mg.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "mg.sdt",
+    "nhan": "Điện thoại:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "mg.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "mg.tk",
+    "nhan": "Tài khoản số:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "mg.nh",
+    "nhan": "Ngân hàng:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "mg.dai_dien",
+    "nhan": "Người đại diện:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "mg.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "mg.chung_chi",
+    "nhan": " phép/chứng chỉ môi giới hoặc hồ sơ hành nghề (nếu áp dụng):"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Căn cứ ủy quyền/Quyết định số:"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": " bộ phận đối soát xác nhận hợp lệ. Thời hạn bảo lưu nguồn là"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "mg.phi_tl",
+    "nhan": "Tỷ lệ phí môi giới:"
+   },
+   {
+    "doan": 58,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "% trên"
+   },
+   {
+    "doan": 59,
+    "o": 1,
+    "khoa": "mg.phi",
+    "nhan": "Hoặc mức cố định:"
+   },
+   {
+    "doan": 60,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Khoản thưởng bổ sung (nếu có):"
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "6.2. Bên A thực hiện kiểm tra hồ sơ trong vòng"
+   },
+   {
+    "doan": 68,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "6.3. Thời hạn thanh toán phí môi giới: trong vòng"
+   },
+   {
+    "doan": 99,
+    "o": 1,
+    "khoa": "mg.tu.d",
+    "nhan": "12.1. Hợp đồng có hiệu lực từ ngày"
+   },
+   {
+    "doan": 99,
+    "o": 2,
+    "khoa": "mg.tu.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 99,
+    "o": 3,
+    "khoa": "mg.tu.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 99,
+    "o": 4,
+    "khoa": "mg.den.d",
+    "nhan": "đến hết ngày"
+   },
+   {
+    "doan": 99,
+    "o": 5,
+    "khoa": "mg.den.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 99,
+    "o": 6,
+    "khoa": "mg.den.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 101,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": " vi phạm nghiêm trọng nghĩa vụ và không khắc phục trong vòng"
+   },
+   {
+    "doan": 111,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đầu mối Bên A:"
+   },
+   {
+    "doan": 112,
+    "o": 1,
+    "khoa": "ban.lien_he",
+    "nhan": "Email/Số điện thoại Bên A:"
+   },
+   {
+    "doan": 113,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đầu mối Bên B:"
+   },
+   {
+    "doan": 114,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Email/Số điện thoại Bên B:"
+   },
+   {
+    "doan": 119,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "16.2. Nếu không giải quyết được trong vòng"
+   },
+   {
+    "doan": 123,
+    "o": 1,
+    "khoa": "hd.so_ban",
+    "nhan": "17.3. Hợp đồng được lập thành"
+   },
+   {
+    "doan": 123,
+    "o": 2,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản có giá trị như nhau; Bên A giữ"
+   },
+   {
+    "doan": 123,
+    "o": 3,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản, Bên B giữ"
+   },
+   {
+    "doan": 130,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "- Phụ lục khác (nếu có):"
+   }
+  ]
+ },
+ "phieu_vay": {
+  "ten": "Phiếu đăng ký nhu cầu vay",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/TH-02-vay ngân hàng/Phiếu đăng ký nhu cầu vay..docx",
+  "sha256": "e1cd36beda536056d53fe52b7acaeeb4b57306d0d9e28f281ced6261d4d3298e",
+  "canh_bao": [
+   "Phiếu này chỉ ghi nhu cầu vay; ngân hàng mới là nơi quyết định cho vay bao nhiêu."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "ĐƠN VỊ/CHỦ ĐẦU TƯ/ĐẠI LÝ:"
+   },
+   {
+    "doan": 1,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số phiếu:"
+   },
+   {
+    "doan": 1,
+    "o": 2,
+    "khoa": "lap.y",
+    "nhan": "/ĐKNV-"
+   },
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "vay.nh",
+    "nhan": "Kính gửi: Ngân hàng"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Đồng kính gửi: Chủ đầu tư/Đơn vị phân phối"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.sinh_ngay",
+    "nhan": "Ngày sinh:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "mua.sinh_thang",
+    "nhan": "/"
+   },
+   {
+    "doan": 8,
+    "o": 3,
+    "khoa": "mua.nam_sinh",
+    "nhan": "/"
+   },
+   {
+    "doan": 8,
+    "o": 4,
+    "khoa": "mua.gioi_tinh",
+    "nhan": "Giới tính:"
+   },
+   {
+    "doan": 8,
+    "o": 5,
+    "khoa": "mua.quoc_tich",
+    "nhan": "Quốc tịch:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Hộ chiếu:"
+   },
+   {
+    "doan": 9,
+    "o": 2,
+    "khoa": "mua.ngay_cap.d",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 9,
+    "o": 3,
+    "khoa": "mua.ngay_cap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 9,
+    "o": 4,
+    "khoa": "mua.ngay_cap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 9,
+    "o": 5,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ thường trú:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "mua.dia_chi_lh",
+    "nhan": "Địa chỉ liên hệ:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 12,
+    "o": 2,
+    "khoa": "mua.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Tình trạng hôn nhân: □ Độc thân   □ Đã kết hôn   □ Khác:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "kv.dong_vay",
+    "nhan": "Người đồng vay/Người cùng đứng tên (nếu có):"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "kv.quan_he",
+    "nhan": "Quan hệ với khách hàng:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": " □ Chủ doanh nghiệp   □ Hộ kinh doanh   □ Tự doanh   □ Khác:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "kv.don_vi",
+    "nhan": "Tên đơn vị công tác/Doanh nghiệp:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "kv.chuc_vu",
+    "nhan": "Chức vụ/Vị trí công việc:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Thời gian công tác/hoạt động:"
+   },
+   {
+    "doan": 20,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "năm"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "kv.thu_nhap",
+    "nhan": "Thu nhập bình quân hàng tháng:"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "kv.tn_khac",
+    "nhan": "Nguồn thu nhập khác:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "kv.tong_tn",
+    "nhan": "Tổng thu nhập hộ gia đình dự kiến:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "kv.chi_phi",
+    "nhan": "Chi phí sinh hoạt và nghĩa vụ tài chính hiện tại:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "kv.no_cu",
+    "nhan": "Khoản vay hiện hữu tại tổ chức tín dụng (nếu có):"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "kv.tra_no",
+    "nhan": "Số tiền trả nợ hiện tại mỗi tháng:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "m: □ Căn hộ   □ Liền kề   □ Biệt thự   □ Shophouse   □ Khác:"
+   },
+   {
+    "doan": 31,
+    "o": 1,
+    "khoa": "sp.vi_tri",
+    "nhan": "Địa chỉ/Vị trí sản phẩm:"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "sp.dt_dat",
+    "nhan": "Diện tích: Đất:"
+   },
+   {
+    "doan": 32,
+    "o": 2,
+    "khoa": "sp.dt_san",
+    "nhan": "m²    Xây dựng/Sàn:"
+   },
+   {
+    "doan": 32,
+    "o": 3,
+    "khoa": "sp.dt_tt",
+    "nhan": "m²    Thông thủy:"
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá bán dự kiến:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "hd.gia_sau",
+    "nhan": "Giá trị sau chiết khấu/ưu đãi (nếu có):"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "dc.tien",
+    "nhan": "Tiền giữ chỗ/đặt cọc đã thanh toán:"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "Số tiền còn phải thanh toán:"
+   },
+   {
+    "doan": 38,
+    "o": 1,
+    "khoa": "vay.tien",
+    "nhan": "Số tiền đề nghị vay:"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "vay.tien_chu",
+    "nhan": "Bằng chữ:"
+   },
+   {
+    "doan": 40,
+    "o": 1,
+    "khoa": "vay.tl",
+    "nhan": "Tỷ lệ vay trên giá trị giao dịch dự kiến:"
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "vay.tu_co",
+    "nhan": "Vốn tự có dự kiến:"
+   },
+   {
+    "doan": 42,
+    "o": 1,
+    "khoa": "kv.nam",
+    "nhan": "Thời hạn vay mong muốn:"
+   },
+   {
+    "doan": 42,
+    "o": 2,
+    "khoa": "khac",
+    "nhan": "năm/"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": " Gốc đều hàng tháng   □ Gốc linh hoạt   □ Niên kim   □ Khác:"
+   },
+   {
+    "doan": 44,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày giải ngân dự kiến:"
+   },
+   {
+    "doan": 44,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 44,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "vay.nh",
+    "nhan": "Ngân hàng ưu tiên/Chi nhánh dự kiến:"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Nhu cầu hỗ trợ lãi suất/ân hạn (nếu có):"
+   },
+   {
+    "doan": 50,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mô tả tài sản bảo đảm:"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chủ sở hữu tài sản bảo đảm:"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giá trị ước tính:"
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "ang cấp GCN   □ Tài sản hình thành trong tương lai   □ Khác:"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Tình trạng thế chấp hiện tại: □ Không   □ Có, tại:"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày tiếp nhận hồ sơ:"
+   },
+   {
+    "doan": 82,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 82,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 83,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nhân viên ngân hàng tiếp nhận:"
+   },
+   {
+    "doan": 84,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chi nhánh/Phòng giao dịch:"
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã hồ sơ vay:"
+   },
+   {
+    "doan": 87,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Số tiền vay sơ bộ đề xuất:"
+   },
+   {
+    "doan": 88,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Thời hạn vay sơ bộ:"
+   },
+   {
+    "doan": 88,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "năm/"
+   },
+   {
+    "doan": 89,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú/Yêu cầu bổ sung hồ sơ:"
+   }
+  ]
+ },
+ "cam_ket_tsr": {
+  "ten": "Cam kết tài sản riêng của vợ/chồng",
+  "duong_dan": "Giai đoạn 1-Giữ chỗ và đặt cọc/1. Hồ sơ khách hàng/3.giấy tờ hôn nhân/Văn bản xác định_thỏa thuận tài sản riêng/02-Văn bản xác định_thỏa thuận tài sản riêng.docx",
+  "sha256": "faa61c07d7b0bc7902e9f3b0ca40cd7c9071f6da608d056df2e18b5ef00fc556",
+  "canh_bao": [
+   "Người ký cam kết là vợ hoặc chồng của bên mua. Nên ký tại phòng công chứng."
+  ],
+  "o": [
+   {
+    "doan": 3,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 3,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 3,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "./"
+   },
+   {
+    "doan": 3,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 4,
+    "o": 1,
+    "khoa": "vc.ho_ten",
+    "nhan": "Tôi là"
+   },
+   {
+    "doan": 4,
+    "o": 2,
+    "khoa": "vc.nam_sinh",
+    "nhan": ", sinh năm"
+   },
+   {
+    "doan": 4,
+    "o": 3,
+    "khoa": "vc.cccd",
+    "nhan": ", mang Chứng minh nhân dân/Căn cước công dân số"
+   },
+   {
+    "doan": 4,
+    "o": 4,
+    "khoa": "vc.noi_cap",
+    "nhan": ". do"
+   },
+   {
+    "doan": 4,
+    "o": 5,
+    "khoa": "vc.ngay_cap",
+    "nhan": ".cấp ngày"
+   },
+   {
+    "doan": 4,
+    "o": 6,
+    "khoa": "vc.dia_chi",
+    "nhan": ", hộ khẩu thường trú tại:"
+   },
+   {
+    "doan": 4,
+    "o": 7,
+    "khoa": "mua.ho_ten",
+    "nhan": "., có vợ (chồng) là bà (ông)"
+   },
+   {
+    "doan": 4,
+    "o": 8,
+    "khoa": "mua.nam_sinh",
+    "nhan": ", sinh năm"
+   },
+   {
+    "doan": 4,
+    "o": 9,
+    "khoa": "mua.cccd",
+    "nhan": "., mang Chứng minh nhân dân/Căn cước công dân số"
+   },
+   {
+    "doan": 4,
+    "o": 10,
+    "khoa": "mua.noi_cap",
+    "nhan": "do"
+   },
+   {
+    "doan": 4,
+    "o": 11,
+    "khoa": "mua.ngay_cap",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 4,
+    "o": 12,
+    "khoa": "mua.dia_chi",
+    "nhan": ", thường trú tại:"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tôi có mời"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "- Ông (bà):"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "sinh năm"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": ", mang Chứng minh nhân dân/Căn cước công dân số"
+   },
+   {
+    "doan": 6,
+    "o": 4,
+    "khoa": "nv.ghi",
+    "nhan": "do"
+   },
+   {
+    "doan": 6,
+    "o": 5,
+    "khoa": "nv.ghi",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "- Ông (bà):"
+   },
+   {
+    "doan": 7,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": ". , sinh năm"
+   },
+   {
+    "doan": 7,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": ", mang Chứng minh nhân dân/Căn cước công dân số"
+   },
+   {
+    "doan": 7,
+    "o": 4,
+    "khoa": "nv.ghi",
+    "nhan": ".do"
+   },
+   {
+    "doan": 7,
+    "o": 5,
+    "khoa": "nv.ghi",
+    "nhan": "cấp ngày"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "tsr.tai_san",
+    "nhan": "Bằng văn bản này, tôi xin khẳng định:"
+   },
+   {
+    "doan": 9,
+    "o": 2,
+    "khoa": "mua.ho_ten",
+    "nhan": "(tài sản) thuộc về cá nhân bà (ông)"
+   },
+   {
+    "doan": 9,
+    "o": 3,
+    "khoa": "tsr.tai_san",
+    "nhan": "hước từ tất cả những quyền lợi của tôi (nếu có) phát sinh từ"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "tsr.tai_san",
+    "nhan": " khiếu kiện hoặc tranh chấp gì về các quyền lợi phát sinh từ"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chúng tôi,"
+   },
+   {
+    "doan": 17,
+    "o": 2,
+    "khoa": "vc.ho_ten",
+    "nhan": "- những người được ông (bà):"
+   },
+   {
+    "doan": 17,
+    "o": 3,
+    "khoa": "vc.ho_ten",
+    "nhan": "mời làm chứng, xác nhận: Ông (bà)"
+   }
+  ]
+ },
+ "giao_nhan_hd": {
+  "ten": "Biên bản giao nhận hợp đồng",
+  "duong_dan": "Giai đoạn 2-Kí Hợp Đồng mua bán/giấy tờ chung/22.Biên bản giao nhận hợp đồng/01-biên bản gaio nhận hợp đồng.docx",
+  "sha256": "03cdd9653a113a804e1dbfe87904ef7aceb00ae2dbff5e1ea13c264dd2e09345",
+  "canh_bao": [
+   "Bảng tài liệu và số bản do nhân viên đếm rồi ghi khi giao."
+  ],
+  "o": [
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số biên bản:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày lập:"
+   },
+   {
+    "doan": 6,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 6,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Mã giao dịch:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Hôm nay, vào hồi"
+   },
+   {
+    "doan": 9,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "giờ"
+   },
+   {
+    "doan": 9,
+    "o": 3,
+    "khoa": "lap.d",
+    "nhan": "phút, ngày"
+   },
+   {
+    "doan": 9,
+    "o": 4,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 9,
+    "o": 5,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 9,
+    "o": 6,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Tên cá nhân/đơn vị:"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Người đại diện:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "ban.mst",
+    "nhan": "CCCD/Mã số doanh nghiệp:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "ban.lien_he",
+    "nhan": "Điện thoại/Email:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Tên cá nhân/đơn vị:"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Người đại diện:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 32,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Mã số doanh nghiệp:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "mua.lien_he",
+    "nhan": "Điện thoại/Email:"
+   },
+   {
+    "doan": 39,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tên hợp đồng:"
+   },
+   {
+    "doan": 41,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Số hợp đồng:"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "hd.ngay.d",
+    "nhan": "Ngày ký:"
+   },
+   {
+    "doan": 43,
+    "o": 2,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 43,
+    "o": 3,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Dự án:"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã sản phẩm/Mã căn/Mã lô:"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Bên bán/Chủ đầu tư:"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Bên mua/Khách hàng:"
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá trị hợp đồng:"
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Hợp đồng mua bán/chuyển nhượng"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 68,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 71,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Phụ lục thông tin sản phẩm"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 74,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Phụ lục giá bán"
+   },
+   {
+    "doan": 79,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 80,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 81,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 82,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 85,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Phụ lục tiến độ thanh toán"
+   },
+   {
+    "doan": 86,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 87,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 88,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 89,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 92,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Phụ lục bản vẽ và diện tích"
+   },
+   {
+    "doan": 93,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 94,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 95,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 96,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 99,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Phụ lục trang thiết bị, vật liệu"
+   },
+   {
+    "doan": 100,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 101,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 102,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 103,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 106,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Phụ lục quản lý, bảo hành"
+   },
+   {
+    "doan": 107,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 108,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 109,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 110,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 113,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tài liệu khác"
+   },
+   {
+    "doan": 114,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 115,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 116,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 117,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "......"
+   },
+   {
+    "doan": 125,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 126,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 129,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 130,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 133,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 134,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 137,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 138,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 141,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 142,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 145,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 146,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 149,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "□ Đạt   □ Chưa đạt"
+   },
+   {
+    "doan": 150,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................................................"
+   },
+   {
+    "doan": 153,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tổng số hợp đồng/tài liệu giao:"
+   },
+   {
+    "doan": 155,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tổng số bản gốc:"
+   },
+   {
+    "doan": 157,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tổng số bản sao:"
+   },
+   {
+    "doan": 159,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tổng số trang:"
+   },
+   {
+    "doan": 163,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Thời hạn bổ sung (nếu có):"
+   },
+   {
+    "doan": 163,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 163,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 165,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung cần bổ sung:"
+   },
+   {
+    "doan": 172,
+    "o": 1,
+    "khoa": "hd.so_ban",
+    "nhan": "Biên bản này được lập thành"
+   },
+   {
+    "doan": 172,
+    "o": 2,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản có giá trị như nhau; Bên giao giữ"
+   },
+   {
+    "doan": 172,
+    "o": 3,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản, Bên nhận giữ"
+   }
+  ]
+ },
+ "pl_dieu_chinh": {
+  "ten": "Phụ lục điều chỉnh tiến độ thanh toán",
+  "duong_dan": "Giai đoạn 3-Thanh toán theo tiến độ/TH-02-khách hàng thanh toán chậm/Phụ lục điều chỉnh thanh toán.docx",
+  "sha256": "c51f4d049f2164f172a1700285ebfa5261bcb25133ec48d6294c0d0ddceb3bd5",
+  "canh_bao": [
+   "Lịch trả tiền mới, lãi phạt được miễn hay không là do hai bên thống nhất nên để trống."
+  ],
+  "o": [
+   {
+    "doan": 0,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "CHỦ ĐẦU TƯ/ĐƠN VỊ PHÁT HÀNH:"
+   },
+   {
+    "doan": 1,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số:"
+   },
+   {
+    "doan": 1,
+    "o": 2,
+    "khoa": "lap.y",
+    "nhan": "/PLĐC-TĐTT/"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "(Kèm theo Hợp đồng/Thỏa thuận số"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 7,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 7,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "năm"
+   },
+   {
+    "doan": 7,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Tên đơn vị:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "ban.mst",
+    "nhan": "Mã số thuế/Mã số doanh nghiệp:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "ban.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Đại diện:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "ban.can_cu",
+    "nhan": "Căn cứ đại diện/Ủy quyền:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Họ và tên/Tên tổ chức:"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "mua.cccd",
+    "nhan": "CCCD/Hộ chiếu/Mã số doanh nghiệp:"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "mua.ngay_cap.d",
+    "nhan": "Ngày cấp:"
+   },
+   {
+    "doan": 18,
+    "o": 2,
+    "khoa": "mua.ngay_cap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 18,
+    "o": 3,
+    "khoa": "mua.ngay_cap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 18,
+    "o": 4,
+    "khoa": "mua.noi_cap",
+    "nhan": "Nơi cấp:"
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "mua.dia_chi",
+    "nhan": "Địa chỉ:"
+   },
+   {
+    "doan": 20,
+    "o": 1,
+    "khoa": "mua.sdt",
+    "nhan": "Số điện thoại:"
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "mua.email",
+    "nhan": "Email:"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "sp.loai",
+    "nhan": "Loại sản phẩm:"
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Số Hợp đồng/Thỏa thuận:"
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "hd.ngay.d",
+    "nhan": "Ngày ký Hợp đồng:"
+   },
+   {
+    "doan": 27,
+    "o": 2,
+    "khoa": "hd.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 27,
+    "o": 3,
+    "khoa": "hd.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "hd.gia",
+    "nhan": "Giá trị Hợp đồng/giá bán làm căn cứ:"
+   },
+   {
+    "doan": 29,
+    "o": 1,
+    "khoa": "tt.da_nop",
+    "nhan": "Tổng số tiền đã thanh toán đến thời điểm lập Phụ lục:"
+   },
+   {
+    "doan": 30,
+    "o": 1,
+    "khoa": "tt.con_lai",
+    "nhan": "Tổng số tiền còn phải thanh toán:"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Lý do điều chỉnh:"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 36,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "............................................................"
+   },
+   {
+    "doan": 45,
+    "o": 1,
+    "khoa": "tt1.tl",
+    "nhan": "Đợt 1"
+   },
+   {
+    "doan": 46,
+    "o": 1,
+    "khoa": "tt1.tien",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 47,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 48,
+    "o": 1,
+    "khoa": "tt1.da",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 49,
+    "o": 1,
+    "khoa": "tt1.con",
+    "nhan": "................"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "tt2.tl",
+    "nhan": "Đợt 2"
+   },
+   {
+    "doan": 52,
+    "o": 1,
+    "khoa": "tt2.tien",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 53,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 54,
+    "o": 1,
+    "khoa": "tt2.da",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 55,
+    "o": 1,
+    "khoa": "tt2.con",
+    "nhan": "................"
+   },
+   {
+    "doan": 57,
+    "o": 1,
+    "khoa": "tt3.tl",
+    "nhan": "Đợt 3"
+   },
+   {
+    "doan": 58,
+    "o": 1,
+    "khoa": "tt3.tien",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 59,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 60,
+    "o": 1,
+    "khoa": "tt3.da",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 61,
+    "o": 1,
+    "khoa": "tt3.con",
+    "nhan": "................"
+   },
+   {
+    "doan": 63,
+    "o": 1,
+    "khoa": "tt4.tl",
+    "nhan": "Đợt 4"
+   },
+   {
+    "doan": 64,
+    "o": 1,
+    "khoa": "tt4.tien",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 65,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 66,
+    "o": 1,
+    "khoa": "tt4.da",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 67,
+    "o": 1,
+    "khoa": "tt4.con",
+    "nhan": "................"
+   },
+   {
+    "doan": 69,
+    "o": 1,
+    "khoa": "tt5.tl",
+    "nhan": "Đợt 5"
+   },
+   {
+    "doan": 70,
+    "o": 1,
+    "khoa": "tt5.tien",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 71,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 72,
+    "o": 1,
+    "khoa": "tt5.da",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 73,
+    "o": 1,
+    "khoa": "tt5.con",
+    "nhan": "................"
+   },
+   {
+    "doan": 75,
+    "o": 1,
+    "khoa": "tt6.tl",
+    "nhan": "Đợt 6"
+   },
+   {
+    "doan": 76,
+    "o": 1,
+    "khoa": "tt6.tien",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 77,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 78,
+    "o": 1,
+    "khoa": "tt6.da",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 79,
+    "o": 1,
+    "khoa": "tt6.con",
+    "nhan": "................"
+   },
+   {
+    "doan": 89,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đợt 1"
+   },
+   {
+    "doan": 90,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 91,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 92,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 93,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 94,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 96,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đợt 2"
+   },
+   {
+    "doan": 97,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 98,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 99,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 100,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 101,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 103,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đợt 3"
+   },
+   {
+    "doan": 104,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 105,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 106,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 107,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 108,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 110,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đợt 4"
+   },
+   {
+    "doan": 111,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 112,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 113,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 114,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 115,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 117,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đợt 5"
+   },
+   {
+    "doan": 118,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 119,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 120,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 121,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 122,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 124,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đợt 6"
+   },
+   {
+    "doan": 125,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "...... %"
+   },
+   {
+    "doan": 126,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/"
+   },
+   {
+    "doan": 127,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "__/__/____"
+   },
+   {
+    "doan": 128,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 129,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "................"
+   },
+   {
+    "doan": 130,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Tổng giá trị theo tiến độ điều chỉnh:"
+   },
+   {
+    "doan": 131,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chênh lệch so với tiến độ cũ:"
+   },
+   {
+    "doan": 132,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày bắt đầu áp dụng tiến độ mới:"
+   },
+   {
+    "doan": 132,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 132,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 137,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Miễn/giảm lãi/phạt theo phê duyệt riêng:"
+   },
+   {
+    "doan": 138,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Khoản lãi/phạt đã phát sinh:"
+   },
+   {
+    "doan": 139,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Khoản được miễn/giảm:"
+   },
+   {
+    "doan": 140,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Khoản còn phải thanh toán sau xử lý:"
+   },
+   {
+    "doan": 141,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú:"
+   },
+   {
+    "doan": 146,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Giá trị chiết khấu/ưu đãi điều chỉnh:"
+   },
+   {
+    "doan": 147,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Chính sách/Văn bản làm căn cứ:"
+   },
+   {
+    "doan": 155,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày có hiệu lực:"
+   },
+   {
+    "doan": 155,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 155,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 156,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Thời điểm áp dụng tiến độ mới: Từ"
+   },
+   {
+    "doan": 156,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 156,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 158,
+    "o": 1,
+    "khoa": "hd.so_ban",
+    "nhan": "Phụ lục được lập thành"
+   },
+   {
+    "doan": 158,
+    "o": 2,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản có giá trị như nhau; Bên A giữ"
+   },
+   {
+    "doan": 158,
+    "o": 3,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản, Bên B giữ"
+   }
+  ]
+ },
+ "yeu_cau_sua": {
+  "ten": "Biên bản yêu cầu sửa chữa",
+  "duong_dan": "Giai đoạn 4- Giai đoạn bàn giao/Giấy tờ dùng chung cho cả căn hộ và nhà thấp tầng/Biên bản yêu cầu sửa chữa.docx",
+  "sha256": "cb27a08bae65e2d72ad1a9c80e6cddfc48e9f845c23ab0c6fc174802c9b29d95",
+  "canh_bao": [
+   "Nên chụp ảnh chỗ hỏng và kèm theo biên bản."
+  ],
+  "o": [
+   {
+    "doan": 2,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 2,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 2,
+    "o": 3,
+    "khoa": "lap.yy",
+    "nhan": "năm 20"
+   },
+   {
+    "doan": 2,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại:"
+   },
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Ông/Bà:"
+   },
+   {
+    "doan": 5,
+    "o": 2,
+    "khoa": "khac",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 6,
+    "o": 1,
+    "khoa": "sp.mo_ta",
+    "nhan": "Đại diện cho (Bộ phận/Đơn vị/Cơ quan/Chủ căn hộ):"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "ban.dai_dien",
+    "nhan": "Ông/Bà:"
+   },
+   {
+    "doan": 8,
+    "o": 2,
+    "khoa": "ban.chuc_vu",
+    "nhan": "Chức vụ:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "ban.ten",
+    "nhan": "Đại diện cho (Nhà thầu/Đơn vị thi công/Ban quản lý):"
+   },
+   {
+    "doan": 17,
+    "o": 1,
+    "khoa": "sc.muc1",
+    "nhan": "1"
+   },
+   {
+    "doan": 18,
+    "o": 1,
+    "khoa": "sc.tt1",
+    "nhan": ".........................................................."
+   },
+   {
+    "doan": 19,
+    "o": 1,
+    "khoa": "sc.nn1",
+    "nhan": ".........................................................."
+   },
+   {
+    "doan": 21,
+    "o": 1,
+    "khoa": "sc.muc2",
+    "nhan": "2"
+   },
+   {
+    "doan": 22,
+    "o": 1,
+    "khoa": "sc.tt2",
+    "nhan": ".........................................................."
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "sc.nn2",
+    "nhan": ".........................................................."
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "sc.han.d",
+    "nhan": "ực hiện dự kiến: Hoàn thành việc sửa chữa chậm nhất vào ngày"
+   },
+   {
+    "doan": 26,
+    "o": 2,
+    "khoa": "sc.han.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 26,
+    "o": 3,
+    "khoa": "sc.han.yy",
+    "nhan": "năm 20"
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "hd.so_ban",
+    "nhan": "Biên bản được lập thành"
+   },
+   {
+    "doan": 28,
+    "o": 2,
+    "khoa": "hd.so_ban_moi",
+    "nhan": "bản có giá trị pháp lý như nhau, mỗi bên giữ"
+   }
+  ]
+ },
+ "hoan_thanh_sua": {
+  "ten": "Biên bản xác nhận hoàn thành sửa chữa",
+  "duong_dan": "Giai đoạn 4- Giai đoạn bàn giao/Giấy tờ dùng chung cho cả căn hộ và nhà thấp tầng/biên bản xác nhận hoàn toàn sửa chữa.docx",
+  "sha256": "596aac251a57aa15d76dd16ac589f176974f475b4f0362e2e42820e8af383777",
+  "canh_bao": [
+   "Kết quả kiểm tra lại do hai bên đánh dấu tại chỗ."
+  ],
+  "o": [
+   {
+    "doan": 5,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Hôm nay, ngày"
+   },
+   {
+    "doan": 5,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "tháng"
+   },
+   {
+    "doan": 5,
+    "o": 3,
+    "khoa": "lap.yy",
+    "nhan": "năm 20"
+   },
+   {
+    "doan": 5,
+    "o": 4,
+    "khoa": "dia_diem",
+    "nhan": ", tại"
+   },
+   {
+    "doan": 7,
+    "o": 1,
+    "khoa": "mua.ho_ten",
+    "nhan": "Khách hàng:"
+   },
+   {
+    "doan": 8,
+    "o": 1,
+    "khoa": "mua.ma_kh",
+    "nhan": "Mã khách hàng:"
+   },
+   {
+    "doan": 9,
+    "o": 1,
+    "khoa": "hd.so",
+    "nhan": "Số Hợp đồng/Mã giao dịch:"
+   },
+   {
+    "doan": 10,
+    "o": 1,
+    "khoa": "sp.du_an",
+    "nhan": "Tên dự án:"
+   },
+   {
+    "doan": 11,
+    "o": 1,
+    "khoa": "sp.phan_khu",
+    "nhan": "Phân khu/Tòa:"
+   },
+   {
+    "doan": 12,
+    "o": 1,
+    "khoa": "sp.ma_can",
+    "nhan": "Mã căn/Mã lô:"
+   },
+   {
+    "doan": 13,
+    "o": 1,
+    "khoa": "sp.dia_chi",
+    "nhan": "Địa chỉ bất động sản:"
+   },
+   {
+    "doan": 14,
+    "o": 1,
+    "khoa": "bg.ngay.d",
+    "nhan": "Ngày bàn giao ban đầu:"
+   },
+   {
+    "doan": 14,
+    "o": 2,
+    "khoa": "bg.ngay.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 14,
+    "o": 3,
+    "khoa": "bg.ngay.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 15,
+    "o": 1,
+    "khoa": "so_giay",
+    "nhan": "Số Biên bản bàn giao/kiểm tra ban đầu:"
+   },
+   {
+    "doan": 16,
+    "o": 1,
+    "khoa": "lap.d",
+    "nhan": "Ngày lập biên bản sửa chữa này:"
+   },
+   {
+    "doan": 16,
+    "o": 2,
+    "khoa": "lap.m",
+    "nhan": "/"
+   },
+   {
+    "doan": 16,
+    "o": 3,
+    "khoa": "lap.y",
+    "nhan": "/"
+   },
+   {
+    "doan": 23,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "1."
+   },
+   {
+    "doan": 24,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "2."
+   },
+   {
+    "doan": 25,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "3."
+   },
+   {
+    "doan": 26,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "4."
+   },
+   {
+    "doan": 27,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "5."
+   },
+   {
+    "doan": 28,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "6."
+   },
+   {
+    "doan": 33,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Nội dung còn tồn tại (nếu có):"
+   },
+   {
+    "doan": 34,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Thời hạn hoàn tất bổ sung:"
+   },
+   {
+    "doan": 34,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 34,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 35,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Đơn vị/Bộ phận chịu trách nhiệm:"
+   },
+   {
+    "doan": 43,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ngày xác nhận hoàn thành:"
+   },
+   {
+    "doan": 43,
+    "o": 2,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 43,
+    "o": 3,
+    "khoa": "nv.ghi",
+    "nhan": "/"
+   },
+   {
+    "doan": 44,
+    "o": 1,
+    "khoa": "nv.ghi",
+    "nhan": "Ghi chú cuối cùng:"
+   },
+   {
+    "doan": 51,
+    "o": 1,
+    "khoa": "khac",
+    "nhan": "□ Tài liệu khác:"
+   }
+  ]
+ }
+}

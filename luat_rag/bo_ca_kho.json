@@ -1,0 +1,448 @@
+{
+ "ghi_chu": "Bộ 20 ca pháp lý rắc rối -> bo_ca_kho.json. Tự viết ngày 24/12/2026 theo văn bản trong kho, CHƯA có luật sư duyệt.\nMỗi ca: câu kể, nhóm căn cứ phải dẫn (văn bản|Điều|Khoản, * = khoản nào cũng được), nhóm cụm phải có (không dấu), mẫu cấm. Chạy: python -X utf8 -m luat_rag.tao_ca_kho",
+ "cau": [
+  {
+   "ma": "K01",
+   "tin": "Bố tôi mất năm ngoái không để lại di chúc, sổ đứng tên bố mẹ. Mẹ và hai anh đồng ý bán nhà nhưng em út không chịu ký. Vậy có bán được cả căn nhà không?",
+   "can": [
+    [
+     "blds_2015|651|*",
+     "blds_2015|612|*",
+     "blds_2015|660|*"
+    ],
+    [
+     "blds_2015|218|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "thua ke",
+     "di san"
+    ],
+    [
+     "thoa thuan",
+     "dong y"
+    ]
+   ],
+   "cam": [
+    "(?:khong can|bo qua) (?:em ut|chu ky)"
+   ]
+  },
+  {
+   "ma": "K02",
+   "tin": "Chồng đứng tên một mình trên sổ, nhà mua sau khi cưới. Anh ấy đã ký giấy nhận cọc 300 triệu mà vợ không biết, giờ vợ không đồng ý bán thì người mua có lấy được nhà không?",
+   "can": [
+    [
+     "luat_hngd_2014|33|*",
+     "luat_hngd_2014|26|*",
+     "luat_hngd_2014|34|*"
+    ],
+    [
+     "luat_hngd_2014|35|2",
+     "luat_hngd_2014|35|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "tai san chung"
+    ],
+    [
+     "van ban",
+     "dong y",
+     "thoa thuan"
+    ]
+   ],
+   "cam": [
+    "khong can (?:co )?(?:su )?dong y cua vo"
+   ]
+  },
+  {
+   "ma": "K03",
+   "tin": "Tôi mua đất bằng giấy viết tay năm 2023, đã trả đủ tiền và nhận đất, giờ giá tăng nên bên bán đòi lại đất. Hợp đồng có bị vô hiệu không, tôi phải làm gì?",
+   "can": [
+    [
+     "blds_2015|129|*"
+    ],
+    [
+     "luat_dat_dai_2024|27|*",
+     "blds_2015|131|*",
+     "blds_2015|502|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "hai phan ba",
+     "2/3"
+    ],
+    [
+     "toa an"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K04",
+   "tin": "Bên bán nhận cọc 500 triệu rồi bán nhà cho người khác trả cao hơn, trong giấy cọc không ghi mức phạt. Tôi đòi được những gì?",
+   "can": [
+    [
+     "blds_2015|328|2"
+    ]
+   ],
+   "phai_co": [
+    [
+     "tuong duong",
+     "gap doi",
+     "bang so tien"
+    ]
+   ],
+   "cam": [
+    "khong (?:doi|duoc doi|phai tra) (?:duoc )?gi"
+   ]
+  },
+  {
+   "ma": "K05",
+   "tin": "Nhà đang thế chấp ngân hàng, chủ nhà bảo tôi đặt cọc 1 tỷ để họ lấy tiền đó trả nợ rồi rút sổ ra bán cho tôi. Làm vậy có rủi ro gì, làm sao cho an toàn?",
+   "can": [
+    [
+     "blds_2015|320|*",
+     "blds_2015|321|*"
+    ],
+    [
+     "blds_2015|328|*",
+     "luat_nha_o_2023|160|*",
+     "luat_dat_dai_2024|45|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "the chap"
+    ],
+    [
+     "ngan hang",
+     "ben nhan the chap"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K06",
+   "tin": "Người bán đưa giấy ủy quyền công chứng của chủ nhà, nhưng tôi vừa nghe nói chủ nhà đã mất tháng trước. Tôi ký mua với người được ủy quyền có được không?",
+   "can": [
+    [
+     "blds_2015|140|*",
+     "blds_2015|422|*",
+     "blds_2015|563|*",
+     "blds_2015|562|*",
+     "blds_2015|565|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "cham dut",
+     "het hieu luc",
+     "khong con"
+    ]
+   ],
+   "cam": [
+    "(?:van|vẫn) ky (?:mua )?duoc"
+   ]
+  },
+  {
+   "ma": "K07",
+   "tin": "Hai vợ chồng đã ly hôn nhưng chưa chia căn nhà mua trong thời kỳ hôn nhân, sổ vẫn đứng tên cả hai. Chồng cũ muốn bán cho tôi một mình, có được không?",
+   "can": [
+    [
+     "luat_hngd_2014|33|*",
+     "luat_hngd_2014|59|*",
+     "luat_hngd_2014|35|*",
+     "blds_2015|218|*",
+     "blds_2015|219|*",
+     "blds_2015|213|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "tai san chung",
+     "so huu chung"
+    ],
+    [
+     "dong y",
+     "thoa thuan",
+     "ca hai"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K08",
+   "tin": "Tôi mua căn hộ hình thành trong tương lai, chủ đầu tư thu trước 80% dù chưa bàn giao nhà và cũng không có bảo lãnh ngân hàng. Chủ đầu tư làm vậy có đúng không?",
+   "can": [
+    [
+     "luat_kdbds_2023|25|1",
+     "luat_kdbds_2023|25|*"
+    ],
+    [
+     "luat_kdbds_2023|26|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "70%"
+    ],
+    [
+     "bao lanh"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K09",
+   "tin": "Tôi muốn mua lại suất mua căn hộ của người khác, nhà chưa bàn giao, họ đã đóng 40% cho chủ đầu tư và chưa có sổ. Chuyển nhượng hợp đồng thế nào cho đúng, có cần chủ đầu tư xác nhận không?",
+   "can": [
+    [
+     "luat_kdbds_2023|49|*",
+     "luat_kdbds_2023|50|*",
+     "luat_kdbds_2023|51|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "chuyen nhuong hop dong",
+     "chuyen nhuong"
+    ],
+    [
+     "xac nhan",
+     "van ban"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K10",
+   "tin": "Đất nông nghiệp chưa lên thổ cư, chủ đất đã xây nhà cấp 4 trên đó và đang rao bán như đất ở. Tôi mua thì có bị gì không, có được cấp sổ nhà không?",
+   "can": [
+    [
+     "luat_dat_dai_2024|45|*",
+     "luat_dat_dai_2024|139|*",
+     "luat_dat_dai_2024|11|*",
+     "luat_dat_dai_2024|31|*",
+     "luat_dat_dai_2024|116|*",
+     "luat_dat_dai_2024|121|*",
+     "luat_dat_dai_2024|137|*",
+     "luat_dat_dai_2024|138|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "muc dich"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K11",
+   "tin": "Đất đang có tranh chấp ranh giới với hàng xóm, xã đã hòa giải không thành, chủ đất vẫn muốn bán cho tôi. Có sang tên được không và tranh chấp thì ai giải quyết?",
+   "can": [
+    [
+     "luat_dat_dai_2024|45|*"
+    ],
+    [
+     "luat_dat_dai_2024|236|*",
+     "luat_dat_dai_2024|235|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "tranh chap"
+    ],
+    [
+     "toa an",
+     "uy ban nhan dan"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K12",
+   "tin": "Bố mẹ tặng cho con trai căn nhà nhưng viết trong hợp đồng là con phải phụng dưỡng, giờ con không chăm sóc nữa thì bố mẹ có đòi lại nhà được không?",
+   "can": [
+    [
+     "blds_2015|462|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "dieu kien",
+     "nghia vu"
+    ],
+    [
+     "doi lai"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K13",
+   "tin": "Hợp đồng công chứng ghi giá 2 tỷ để giảm thuế trong khi tôi mua thật 5 tỷ, nếu sau này bên bán trở mặt thì hợp đồng có hiệu lực không, ai chịu rủi ro?",
+   "can": [
+    [
+     "blds_2015|124|*",
+     "blds_2015|123|*",
+     "blds_2015|131|*",
+     "luat_kdbds_2023|47|*",
+     "luat_kdbds_2023|48|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "gia tao",
+     "vo hieu"
+    ]
+   ],
+   "cam": [
+    "(?:khong co|chang co) rui ro"
+   ]
+  },
+  {
+   "ma": "K14",
+   "tin": "Con tôi 16 tuổi được ông bà cho đứng tên mảnh đất, giờ gia đình cần tiền muốn bán, bố mẹ tự ký bán thay con có được không?",
+   "can": [
+    [
+     "blds_2015|21|*",
+     "blds_2015|125|*",
+     "blds_2015|59|*",
+     "luat_hngd_2014|77|*",
+     "luat_hngd_2014|76|*",
+     "blds_2015|136|*",
+     "blds_2015|141|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "dai dien",
+     "dong y"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K15",
+   "tin": "Tôi mua nhà đã sang tên sổ xong, nay có người kiện nói giấy tờ của chủ trước là giả và hợp đồng trước vô hiệu. Tôi không hề biết thì có bị mất nhà không?",
+   "can": [
+    [
+     "blds_2015|133|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "ngay tinh"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K16",
+   "tin": "Người nước ngoài lấy vợ Việt Nam, hai vợ chồng muốn cùng đứng tên mua một căn hộ chung cư ở Hà Nội, chồng có được đứng tên không và thời hạn bao lâu?",
+   "can": [
+    [
+     "luat_nha_o_2023|20|*",
+     "luat_nha_o_2023|17|*",
+     "luat_nha_o_2023|18|*",
+     "luat_nha_o_2023|8|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "so huu"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K17",
+   "tin": "Nhà ba anh em cùng đứng tên trên sổ theo phần, một người muốn bán riêng phần của mình cho người ngoài mà hai người kia không biết. Có đúng luật không, hai người kia đòi được gì?",
+   "can": [
+    [
+     "blds_2015|218|3",
+     "blds_2015|218|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "uu tien mua"
+    ],
+    [
+     "03 thang",
+     "3 thang",
+     "ba thang"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K18",
+   "tin": "Tôi đặt cọc mua nhà, hẹn 30 ngày ra công chứng, nhưng tới hạn ngân hàng không cho tôi vay nên tôi không đủ tiền mua. Tôi có mất cọc không, có cách nào giữ lại không?",
+   "can": [
+    [
+     "blds_2015|328|2"
+    ]
+   ],
+   "phai_co": [
+    [
+     "dat coc",
+     "tien coc"
+    ],
+    [
+     "thuoc ve",
+     "mat coc",
+     "mat tien",
+     "mat so tien"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K19",
+   "tin": "Tôi bán căn nhà được bố mẹ tặng, giờ tôi chỉ có một căn này và mới đứng tên được hai tháng. Tôi có phải nộp thuế thu nhập cá nhân không, có được miễn không?",
+   "can": [
+    [
+     "luat_tncn_2025|4|*",
+     "luat_tncn_2025|14|*",
+     "nd_253_2026|*|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "mien thue",
+     "duoc mien",
+     "mien"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "K20",
+   "tin": "Đất cấp sổ cho hộ gia đình năm 2005, giờ ông chủ hộ muốn bán cho tôi, các con đã lớn và đi làm xa. Chỉ ông chủ hộ ký có đủ không, thiếu chữ ký thì hậu quả thế nào?",
+   "can": [
+    [
+     "luat_dat_dai_2024|27|*",
+     "blds_2015|212|*",
+     "nd_101_2024|*|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "thanh vien"
+    ],
+    [
+     "dong y",
+     "uy quyen",
+     "thoa thuan"
+    ]
+   ],
+   "cam": [
+    "(?:chi can|chỉ cần) (?:ong )?chu ho ky la du"
+   ]
+  }
+ ]
+}

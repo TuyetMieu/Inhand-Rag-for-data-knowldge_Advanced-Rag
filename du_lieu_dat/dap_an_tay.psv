@@ -1,0 +1,67 @@
+stt|gia_tu|gia_den|muc|dt_tu|dt_den|quan|loai|tang|ngu_tu|ngu_den|phap_ly|thang_may
+1|||khong_neu|||Hà Đông|nha_mat_pho||||co_so|
+2|5||tro_len|63|63|Hoàng Mai|chung_cu||2|2|co_so|
+3|13.5|13.5|chinh_xac|48|48|Thanh Xuân|nha_rieng|4|7|7|khong_neu|
+4|4||tro_len|||Bắc Từ Liêm|nha_rieng||||khong_neu|
+5|8|8.99|khoang|||Thanh Trì|lien_ke_phan_lo||||co_so|
+6|||khong_neu|100|100|?Quốc Oai|dat||||chua_ro_so|
+7|4|4.99|khoang|70|70|Đống Đa|chung_cu||2|2|co_so|
+8|14||tro_len|50|50|Đống Đa|nha_rieng|5|||co_so|
+9|||khong_neu|48|48|Nam Từ Liêm|ccmn|6|||co_so|1
+10|26.5|26.5|chinh_xac|50|60|Ba Đình|lien_ke_phan_lo|6|||khong_neu|1
+11|13||tro_len|||Cầu Giấy|lien_ke_phan_lo|4|4|4|khong_neu|0
+12|6|6|chinh_xac|40|40|Hoàng Mai|nha_rieng|5|3|3|khong_neu|
+13|2||tro_len|80|80|Sóc Sơn|dat||||chua_ro_so|
+14|||khong_neu|96|96|Hai Bà Trưng|lien_ke_phan_lo|4|||co_so|
+15|||khong_neu|50|50|Hà Đông|lien_ke_phan_lo|6.5|||khong_neu|1
+16|5|5.99|khoang|40|40|Thanh Trì|nha_rieng|5|||co_so|1
+17|7.5|7.5|chinh_xac|30|30|Cầu Giấy|nha_rieng|5|3|3|co_so|
+18|6.9|6.9|chinh_xac|35|35|Hoàng Mai|nha_rieng|4|||co_so|
+19|46.8|46.8|chinh_xac|80|100|Tây Hồ|biet_thu|5|4|4|co_so|1
+20|5|5.99|khoang|1933|1933|Ba Vì|dat||||dat_o_mot_phan|
+21|7|7|chinh_xac|50|50|Nam Từ Liêm|nha_rieng|5|6|6|co_so|
+22|12||tro_len|43|43|Long Biên|nha_rieng|6|||co_so|1
+23|3||tro_len|||Hà Đông|nha_rieng|5|||khong_neu|
+24|7||tro_len|45|45|Long Biên|nha_rieng|6|4|4|khong_neu|1
+25|5||tro_len|||Ba Đình|nha_rieng|5|3|3|co_so|
+26|5||tro_len|96|96|Nam Từ Liêm|chung_cu||3|3|co_so|
+27|||gia_thue|150|150|Nam Từ Liêm|biet_thu|4|||khong_neu|
+28|26.7||tro_len|108|108|Long Biên|biet_thu|4|||co_so|
+29|6|6.99|khoang|45|45|Bắc Từ Liêm|nha_rieng|4|4|4|khong_neu|
+30|5.6|5.6|chinh_xac|31|31|Hai Bà Trưng|nha_rieng|4|||khong_neu|
+31|||khong_neu|50|50|Hà Đông|nha_mat_pho|5|||khong_neu|
+32|7.88|7.88|chinh_xac|||Thanh Xuân|nha_rieng|5|3|3|co_so|
+33|30||tro_len|80|80|Ba Đình|nha_rieng|7|||co_so|1
+34|3.978|4|tu_don_gia|78|78|Hoàng Mai|chung_cu||||khong_neu|
+35|20|20|chinh_xac|47|47|Cầu Giấy|lien_ke_phan_lo|6|||co_so|1
+36|||khong_neu|50|56|Ba Đình|nha_mat_pho|5|3|3|co_so|
+37|6.9|6.9|chinh_xac|35|35|Hoàng Mai|nha_rieng|4|||co_so|
+38|10|19.99|khoang|||Tây Hồ|toa_nha|9|4|4|co_so|1
+39|2||tro_len|35|35|?Hà Đông|nha_rieng|4|||khong_neu|
+40|11.6|11.6|chinh_xac|50|50|Đống Đa|nha_rieng|4|||co_so|
+41|8.9|8.9|chinh_xac|49|49|Đống Đa|nha_rieng|5|6|7|co_so|0
+42|7.5|7.5|chinh_xac|52|52|Tây Hồ|nha_rieng|3|4|4|co_so|
+43|10.5|10.5|chinh_xac|36.9|36.9|Ba Đình|nha_rieng|7|||khong_neu|1
+44|||khong_neu|52|52|Hai Bà Trưng|lien_ke_phan_lo|6|5|5|co_so|1
+45|||khong_neu|100|100|Bắc Từ Liêm|ccmn|8|||khong_neu|
+46|4.96||tro_len|70|70|Đống Đa|chung_cu||2|2|co_so|
+47|17|17.99|khoang|83|83|Hà Đông|lien_ke_phan_lo|5|||khong_neu|1
+48|10||tro_len|48|48|Long Biên|nha_rieng|7|4|4|khong_neu|1
+49|7.8|7.8|chinh_xac|33|33|Ba Đình|nha_rieng|5|3|3|co_so|
+50|30||tro_len|123|123|Long Biên|dat||||co_so|
+51|2.7|2.7|chinh_xac|33|33|Tây Hồ|nha_rieng|3|3|3|vi_bang|
+52|||khong_neu|65|65|Long Biên|nha_rieng|7|||khong_neu|1
+53|8.6|8.6|chinh_xac|46|46|Đống Đa|nha_rieng|4|4|4|co_so|
+54|16.61|16.61|chinh_xac|77|77|Hà Đông|lien_ke_phan_lo|5|||co_so|
+55|4||tro_len|50|50|Thanh Trì|nha_rieng|4|||khong_neu|
+56|7.9|7.9|chinh_xac|40|40|Hoàng Mai|nha_rieng|5|5|5|co_so|
+57|48.9|48.9|chinh_xac|73|75|Ba Đình|nha_mat_pho|6|||co_so|1
+58|12.9|12.9|chinh_xac|48|48|Thanh Xuân|nha_rieng|4|7|7|khong_neu|
+59|30|30|chinh_xac|78|83|Ba Đình|biet_thu|3|2|2|co_so|
+60|7.4|7.4|chinh_xac|50|50|Cầu Giấy|nha_rieng||||khong_neu|
+61|11|11|chinh_xac|||Nam Từ Liêm|nha_rieng|6|||chua_ro_so|
+62|11.9|11.9|chinh_xac|60|60|Nam Từ Liêm|ccmn|7|||co_so|1
+63|7|7|chinh_xac|35|35|Đống Đa|nha_rieng|6|||co_so|
+64|8|8|chinh_xac|48|48|Hai Bà Trưng|nha_rieng|3|4|4|co_so|
+65|30|39.99|khoang|81|81|Cầu Giấy|nha_mat_pho|7|||khong_neu|1
+66|33.5|33.5|chinh_xac|66|70|Ba Đình|lien_ke_phan_lo|7|||co_so|1

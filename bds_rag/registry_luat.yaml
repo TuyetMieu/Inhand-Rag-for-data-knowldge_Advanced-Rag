@@ -1,0 +1,287 @@
+van_ban:
+  - id: luat_kdbds_2023
+    so_hieu: 29/2023/QH15
+    ten: Luật Kinh doanh bất động sản
+    loai: luat
+    ban_hanh: 2023-11-28
+    hieu_luc_tu: 2024-08-01
+    het_hieu_luc: 2027-07-01
+    sua_doi_boi: [luat_43_2024]
+    nguon_ngay: van_ban
+    files: [Luật kinh doanh bất động sản.pdf]
+    lam_sach: [chu_ky_so_cong_thong_tin, header_cong_bao]
+
+  - id: luat_nha_o_2023
+    so_hieu: 27/2023/QH15
+    ten: Luật Nhà ở
+    loai: luat
+    ban_hanh: 2023-11-27
+    hieu_luc_tu: 2024-08-01
+    het_hieu_luc: 2027-07-01
+    sua_doi_boi: [luat_43_2024]
+    nguon_ngay: van_ban
+    files:
+      - Luật nhà ở năm 2024_/luat nhà ơ(08-01-2024).pdf
+      - Luật nhà ở năm 2024_/luat nha ở(08-01-2024).pdf
+    lam_sach: [header_cong_bao]
+
+  - id: luat_dat_dai_2024
+    so_hieu: 31/2024/QH15
+    ten: Luật Đất đai
+    loai: luat
+    ban_hanh: 2024-01-18
+    hieu_luc_tu: 2024-08-01
+    het_hieu_luc: 2027-07-01
+    sua_doi_boi: [luat_43_2024, nq_254_2025]
+    nguon_ngay: van_ban
+    files:
+      - luật đất đai năm 2024/Luật đất đai 2024.pdf
+      - luật đất đai năm 2024/Luật đất đai 2024-2.pdf
+      - luật đất đai năm 2024/Luật đất đái 2024-3.pdf
+    lam_sach: [header_cong_bao]
+
+  - id: luat_43_2024
+    so_hieu: 43/2024/QH15
+    ten: Luật sửa đổi Luật Đất đai, Luật Nhà ở, Luật KDBĐS, Luật Các tổ chức tín dụng
+    loai: luat_sua_doi
+    hieu_luc_tu: 2024-08-01
+    nguon_ngay: van_ban
+    files: [Luật sửa đổi và bổ sung(43_2024_QH15).pdf]
+
+  - id: nq_254_2025
+    so_hieu: 254/2025/QH15
+    ten: Nghị quyết tháo gỡ khó khăn, vướng mắc trong tổ chức thi hành Luật Đất đai
+    loai: nghi_quyet
+    ban_hanh: 2025-12-11
+    hieu_luc_tu: 2026-01-01
+    uu_tien_hon: [luat_dat_dai_2024]
+    nguon_ngay: cong_thong_tin
+    files: [Nghị quyết 254_2025.docx]
+
+  - id: blds_2015
+    so_hieu: 91/2015/QH13
+    ten: Bộ luật Dân sự
+    loai: luat
+    ban_hanh: 2015-11-24
+    hieu_luc_tu: 2017-01-01
+    nguon_ngay: van_ban
+    files:
+      - Bộ Luật Dân sự/91 Signed.pdf
+      - Bộ Luật Dân sự/91.pdf
+    can_ocr: true
+
+  - id: luat_cong_chung_2024
+    so_hieu: 46/2024/QH15
+    ten: Luật Công chứng (văn bản hợp nhất 50/VBHN-VPQH 2026)
+    loai: luat
+    ban_hanh: 2024-11-26
+    hieu_luc_tu: 2025-07-01
+    nguon_ngay: van_ban
+    files: [Luật công chứng 46_2024_QH15 (hợp nhất 50_VBHN-VPQH 2026).pdf]
+
+  - id: luat_tncn_2025
+    so_hieu: 109/2025/QH15
+    ten: Luật Thuế thu nhập cá nhân
+    loai: luat
+    ban_hanh: 2025-12-10
+    hieu_luc_tu: 2026-07-01
+    nguon_ngay: van_ban
+    files: [Luật thuế thu nhập cá nhân 109_2025_QH15.pdf]
+
+  - id: nd_95_2024
+    so_hieu: 95/2024/NĐ-CP
+    ten: Quy định chi tiết một số điều của Luật Nhà ở
+    loai: nghi_dinh
+    ban_hanh: 2024-07-24
+    hieu_luc_tu: 2024-08-01
+    huong_dan_cho: [luat_nha_o_2023]
+    sua_doi_boi: [nd_54_2026]
+    nguon_ngay: cong_thong_tin
+    files:
+      - nghị định 95_2024_NĐ-CP/phần 1 - CB 907+908.pdf
+      - nghị định 95_2024_NĐ-CP/phần 2 - CB 909+910.pdf
+      - nghị định 95_2024_NĐ-CP/phần 3 - CB 911+912.pdf
+
+  - id: nd_96_2024
+    so_hieu: 96/2024/NĐ-CP
+    ten: Quy định chi tiết một số điều của Luật Kinh doanh bất động sản
+    loai: nghi_dinh
+    ban_hanh: 2024-07-24
+    hieu_luc_tu: 2024-08-01
+    huong_dan_cho: [luat_kdbds_2023]
+    sua_doi_boi: [nd_54_2026]
+    nguon_ngay: van_ban
+    files:
+      - nghị định 96_2024_NĐ-CP (hợp nhất 124_VBHN-BXD 2026, gồm NĐ 54_2026).pdf
+    ban_goc_khong_nap: [nghị định 96_2024_NĐ-CP.pdf]
+    ghi_chu: Ký hiệu VBHN đính chính thành 124/2026/VBHN-NĐ-BXD (CV 16920/BXD-QLN ngày 22/10/2026)
+
+  - id: nd_54_2026
+    so_hieu: 54/2026/NĐ-CP
+    ten: Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực nhà ở, kinh doanh bất động sản
+    loai: nghi_dinh_sua_doi
+    ban_hanh: 2026-02-09
+    hieu_luc_tu: 2026-02-09
+    sua_doi_cho: [nd_95_2024, nd_96_2024]
+    nguon_ngay: van_ban
+    files: [nghị định 54_2026_NĐ-CP.pdf]
+
+  - id: nd_101_2024
+    so_hieu: 101/2024/NĐ-CP
+    ten: Điều tra cơ bản đất đai; đăng ký, cấp Giấy chứng nhận; hệ thống thông tin đất đai
+    loai: nghi_dinh
+    ban_hanh: 2024-07-29
+    hieu_luc_tu: 2024-08-01
+    huong_dan_cho: [luat_dat_dai_2024]
+    sua_doi_boi: [nd_226_2025, nd_49_2026]
+    nguon_ngay: cong_thong_tin
+    files: [nghị định 101_2024_NĐ-CP.pdf]
+    can_ocr: true
+
+  - id: nd_102_2024
+    so_hieu: 102/2024/NĐ-CP
+    ten: Quy định chi tiết thi hành một số điều của Luật Đất đai
+    loai: nghi_dinh
+    ban_hanh: 2024-07-30
+    hieu_luc_tu: 2024-08-01
+    huong_dan_cho: [luat_dat_dai_2024]
+    sua_doi_boi: [nd_226_2025]
+    nguon_ngay: cong_thong_tin
+    files:
+      - nghị định 102_2024_NĐ-CP/Signed Document Oct 28 2025.pdf
+      - nghị định 102_2024_NĐ-CP/Report Oct 28 2025.pdf
+    can_ocr: true
+
+  - id: nd_151_2025
+    so_hieu: 151/2025/NĐ-CP
+    ten: Phân định thẩm quyền của chính quyền địa phương 02 cấp, phân quyền, phân cấp trong lĩnh vực đất đai
+    loai: nghi_dinh
+    ban_hanh: 2025-06-12
+    hieu_luc_tu: 2025-07-01
+    huong_dan_cho: [luat_dat_dai_2024]
+    nguon_ngay: van_ban
+    files:
+      - nghị định 151_2025_NĐ-CP/phần 1 - CB 829+830.pdf
+      - nghị định 151_2025_NĐ-CP/phần 2 - CB 831+832.pdf
+      - nghị định 151_2025_NĐ-CP/phần 3 - CB 833+834.pdf
+
+  - id: nd_226_2025
+    so_hieu: 226/2025/NĐ-CP
+    ten: Sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết thi hành Luật Đất đai
+    loai: nghi_dinh_sua_doi
+    hieu_luc_tu: 2025-08-15
+    sua_doi_cho: [nd_101_2024, nd_102_2024]
+    nguon_ngay: cong_thong_tin
+    files: [Nghi định số 226_2025_NĐ-CP(bổ sung).pdf]
+    can_ocr: true
+
+  - id: nd_49_2026
+    so_hieu: 49/2026/NĐ-CP
+    ten: Quy định chi tiết và hướng dẫn thi hành Nghị quyết 254/2025/QH15 (phân cấp, cấp Giấy chứng nhận, thủ tục đất đai)
+    loai: nghi_dinh
+    ban_hanh: 2026-01-31
+    hieu_luc_tu: 2026-01-31
+    huong_dan_cho: [nq_254_2025]
+    nguon_ngay: cong_thong_tin
+    files: [Nghị định 49_2026_NĐ-CP.pdf]
+    can_ocr: true
+
+  - id: nd_50_2026
+    so_hieu: 50/2026/NĐ-CP
+    ten: Hướng dẫn Nghị quyết 254/2025/QH15 về tiền sử dụng đất, tiền thuê đất
+    loai: nghi_dinh
+    ban_hanh: 2026-01-31
+    hieu_luc_tu: 2026-01-31
+    huong_dan_cho: [nq_254_2025]
+    nguon_ngay: cong_thong_tin
+    files: [Nghị định 50_2026_NĐ-CP.pdf]
+    can_ocr: true
+
+  - id: tt_10_2024
+    so_hieu: 10/2024/TT-BTNMT
+    ten: Hồ sơ địa chính, Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (hợp nhất 32/VBHN-BNNMT)
+    loai: thong_tu
+    ban_hanh: 2024-07-31
+    hieu_luc_tu: 2024-08-01
+    huong_dan_cho: [nd_101_2024, nd_102_2024]
+    nguon_ngay: van_ban
+    files: [Thông tư 10_2024_TT-BTNMT (hợp nhất 32_VBHN-BNNMT 2025).pdf]
+
+  - id: nd_104_2025
+    so_hieu: 104/2025/NĐ-CP
+    ten: Quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng
+    loai: nghi_dinh
+    ban_hanh: 2025-05-15
+    hieu_luc_tu: 2025-07-01
+    huong_dan_cho: [luat_cong_chung_2024]
+    sua_doi_boi: [nd_413_2026]
+    nguon_ngay: cong_thong_tin
+    files: ["nghị định 104_2025_NĐ-CP (bản ký số, dạng scan).pdf"]
+    can_ocr: true
+
+  - id: nd_413_2026
+    so_hieu: 413/2026/NĐ-CP
+    ten: Sửa đổi, bổ sung một số điều của Nghị định 104/2025/NĐ-CP
+    loai: nghi_dinh_sua_doi
+    ban_hanh: 2026-11-16
+    hieu_luc_tu: 2027-01-01
+    sua_doi_cho: [nd_104_2025]
+    nguon_ngay: cong_thong_tin
+    files: [nghị định 413_2026_NĐ-CP (sửa NĐ 104_2025).pdf]
+
+  - id: nd_253_2026
+    so_hieu: 253/2026/NĐ-CP
+    ten: Quy định chi tiết và hướng dẫn thi hành Luật Thuế thu nhập cá nhân
+    loai: nghi_dinh
+    ban_hanh: 2026-06-30
+    hieu_luc_tu: 2026-07-01
+    huong_dan_cho: [luat_tncn_2025]
+    nguon_ngay: van_ban
+    files: [nghị định 253_2026_NĐ-CP (hướng dẫn thuế TNCN).pdf]
+
+  - id: nd_10_2022
+    so_hieu: 10/2022/NĐ-CP
+    ten: Lệ phí trước bạ
+    loai: nghi_dinh
+    ban_hanh: 2022-01-15
+    hieu_luc_tu: 2022-03-01
+    sua_doi_boi: [nd_175_2025]
+    nguon_ngay: cong_thong_tin
+    files: [nghị định 10_2022_NĐ-CP (lệ phí trước bạ).pdf]
+
+  - id: nd_175_2025
+    so_hieu: 175/2025/NĐ-CP
+    ten: Sửa đổi, bổ sung một số điều của Nghị định 10/2022/NĐ-CP về lệ phí trước bạ
+    loai: nghi_dinh_sua_doi
+    ban_hanh: 2025-06-30
+    hieu_luc_tu: 2025-07-01
+    sua_doi_cho: [nd_10_2022]
+    nguon_ngay: van_ban
+    files: [nghị định 175_2025_NĐ-CP (sửa NĐ 10_2022).pdf]
+
+  - id: luat_hngd_2014
+    so_hieu: 52/2014/QH13
+    ten: Luật Hôn nhân và gia đình (văn bản hợp nhất 121/VBHN-VPQH năm 2025)
+    loai: luat
+    ban_hanh: 2014-06-19
+    hieu_luc_tu: 2015-01-01
+    nguon_ngay: van_ban
+    files: ["Luật hôn nhân và gia đình 52_2014_QH13 (hợp nhất 121_VBHN-VPQH 2025).pdf"]
+
+  - id: nd_99_2022
+    so_hieu: 99/2022/NĐ-CP
+    ten: Đăng ký biện pháp bảo đảm
+    loai: nghi_dinh
+    ban_hanh: 2022-11-30
+    hieu_luc_tu: 2023-01-15
+    huong_dan_cho: [blds_2015]
+    nguon_ngay: van_ban
+    files:
+      - nghị định 99_2022_NĐ-CP/phần 1 - CB 897+898.pdf
+      - nghị định 99_2022_NĐ-CP/phần 2 - CB 899+900.pdf
+      - nghị định 99_2022_NĐ-CP/phần 3 - CB 901+902.pdf
+
+chua_co:
+  - {so_hieu: 47/2026/QH16, ten: Luật Đất đai (sửa đổi), hieu_luc_tu: 2027-07-01, thay_the: luat_dat_dai_2024}
+  - {so_hieu: 48/2026/QH16, ten: Luật Kinh doanh bất động sản (sửa đổi), hieu_luc_tu: 2027-07-01, thay_the: luat_kdbds_2023}
+  - {so_hieu: 56/2026/QH16, ten: Luật Nhà ở (sửa đổi), hieu_luc_tu: 2027-07-01, thay_the: luat_nha_o_2023}

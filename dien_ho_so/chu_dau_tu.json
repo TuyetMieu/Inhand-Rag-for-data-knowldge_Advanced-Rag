@@ -1,0 +1,22 @@
+{
+ "_ghi_chu": "Thông tin chủ đầu tư dùng chung cho mọi giấy. Các giá trị có sẵn lấy từ bảng su_kien_bo_sung trong CSDL, hãy kiểm lại. null = chưa khai, chỗ đó trong giấy sẽ để trống.",
+ "sp.du_an": null,
+ "ban.ten": null,
+ "ban.mst": null,
+ "ban.mst_ngay": null,
+ "ban.mst_noi": null,
+ "ban.dia_chi": "Số 7 đường Bằng Lăng 1, khu đô thị Vinhomes Riverside, phường Việt Hưng, Hà Nội",
+ "ban.sdt": "024 3974 9999",
+ "ban.email": null,
+ "ban.dai_dien": "Phạm Văn Hùng",
+ "ban.chuc_vu": "Tổng Giám đốc",
+ "ban.can_cu": null,
+ "ban.dd_ngay_sinh": null,
+ "ban.dd_cccd": null,
+ "ban.dd_ngay_cap": null,
+ "ban.dd_noi_cap": null,
+ "ban.tk_ten": null,
+ "ban.tk": "1234 5678 9999",
+ "ban.nh": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+ "ban.nh_cn": "Chi nhánh Thăng Long"
+}

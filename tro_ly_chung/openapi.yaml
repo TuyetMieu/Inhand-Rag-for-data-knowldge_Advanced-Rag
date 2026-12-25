@@ -1,0 +1,83 @@
+openapi: 3.0.3
+info:
+  title: API chia câu hỏi cho ba trợ lý
+  version: 1.0.0
+  description: >
+    Chạy trên máy người dùng (127.0.0.1), không mở ra mạng ngoài. /chia tách một câu thành các câu hỏi con;
+    /hoi chia rồi trả lời trọn bằng ba trợ lý. App dùng chung đúng hàm chia này (tro_ly_chung/chia_cau.py).
+servers: [{url: "http://127.0.0.1:8765"}]
+paths:
+  /suc_khoe:
+    get:
+      summary: Máy chủ có đang chạy không
+      responses: {"200": {description: Đang chạy, content: {application/json: {schema: {type: object, properties: {ok: {type: boolean}}}, example: {ok: true}}}}}
+  /chia:
+    post:
+      summary: Tách câu đầu vào thành câu hỏi con cho ba trợ lý, không trả lời
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: "#/components/schemas/YeuCau"}
+            example: {tin: "Tìm chung cư dưới 5 tỷ ở Cầu Giấy, sổ đang thế chấp thì mua có rủi ro gì và cần giấy tờ gì?"}
+      responses:
+        "200":
+          description: Các câu hỏi con theo thứ tự trả lời
+          content: {application/json: {schema: {$ref: "#/components/schemas/KetQuaChia"}}}
+        "400": {$ref: "#/components/responses/Loi"}
+        "403": {$ref: "#/components/responses/Loi"}
+        "413": {$ref: "#/components/responses/Loi"}
+        "415": {$ref: "#/components/responses/Loi"}
+  /hoi:
+    post:
+      summary: Chia câu, cho ba trợ lý xử lý rồi trả câu trả lời nối tiếp. Câu "có khách mới…" sẽ ghi khách vào CSDL như trong app.
+      requestBody: {required: true, content: {application/json: {schema: {$ref: "#/components/schemas/YeuCau"}}}}
+      responses:
+        "200":
+          description: Câu trả lời
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [tra_loi, phan, phien]
+                properties:
+                  tra_loi: {type: string}
+                  phien: {type: string}
+                  chia: {type: array, items: {$ref: "#/components/schemas/CauCon"}}
+                  buoc: {type: string, nullable: true}
+                  phan: {type: array, items: {type: object}}
+        "400": {$ref: "#/components/responses/Loi"}
+        "403": {$ref: "#/components/responses/Loi"}
+        "413": {$ref: "#/components/responses/Loi"}
+        "415": {$ref: "#/components/responses/Loi"}
+components:
+  schemas:
+    YeuCau:
+      type: object
+      required: [tin]
+      properties:
+        tin: {type: string, minLength: 1, maxLength: 4000}
+        phien: {type: string, maxLength: 64, description: "Mã cuộc trò chuyện để hỏi tiếp; bỏ trống thì cấp mới (chỉ /hoi dùng)"}
+        truoc: {type: string, enum: [dat, luat, ho_so], description: "Trợ lý trả lời lượt trước (chỉ /chia dùng)"}
+        hoi_truoc: {type: array, maxItems: 2, items: {type: string}, description: "Các câu người dùng vừa hỏi (chỉ /chia dùng)"}
+    CauCon:
+      type: object
+      required: [stt, tro_ly, ten, cau, cho, dot]
+      properties:
+        stt: {type: integer}
+        tro_ly: {type: string, enum: [dat, luat, ho_so]}
+        ten: {type: string}
+        cau: {type: string}
+        cho: {type: array, items: {type: integer}, description: "stt các câu phải trả lời xong trước"}
+        dot: {type: integer, description: "Các câu cùng đợt được xử lý song song"}
+    KetQuaChia:
+      type: object
+      required: [tin, viec, cach]
+      properties:
+        tin: {type: string}
+        viec: {type: array, items: {$ref: "#/components/schemas/CauCon"}, description: "Rỗng khi câu nằm ngoài ba phần việc"}
+        cach: {type: string, description: "Chia bằng từ khóa hay bằng model"}
+        buoc: {type: string, nullable: true}
+        dau_hieu: {type: array, items: {type: string}}
+  responses:
+    Loi: {description: Yêu cầu không hợp lệ, content: {application/json: {schema: {type: object, required: [loi], properties: {loi: {type: string}}}}}}

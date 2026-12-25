@@ -1,0 +1,650 @@
+{
+ "ghi_chu": "Câu tình huống do agent xây trợ lý Luật tự viết ngày 24/12/2026, CHƯA có luật sư duyệt. Đáp án lấy từ các đoạn nguồn trong 'can' (văn bản|Điều|Khoản). 'phai_co': mỗi phần tử là một nhóm cách viết (không dấu), câu trả lời phải có ít nhất một cách trong mỗi nhóm. 'cam': có một trong các mẫu này là sai. 'can': mỗi nhóm bằng chứng cần tìm được ít nhất một.",
+ "hom_nay": "2026-12-24",
+ "cau": [
+  {
+   "ma": "T01",
+   "tin": "Mua nhà bằng vi bằng có được không, có rủi ro gì?",
+   "can": [
+    [
+     "luat_dat_dai_2024|27|3",
+     "luat_nha_o_2023|164|1"
+    ],
+    [
+     "blds_2015|129|2",
+     "blds_2015|117|2",
+     "blds_2015|129|1"
+    ]
+   ],
+   "phai_co": [
+    [
+     "cong chung"
+    ],
+    [
+     "vo hieu",
+     "khong co hieu luc",
+     "dieu kien co hieu luc"
+    ]
+   ],
+   "cam": [
+    "vi bang (?:thay the duoc|co gia tri nhu) (?:hop dong )?cong chung",
+    "vi bang (?:thi |la |van )?(?:co )?(?:duoc|hop le|hop phap)"
+   ]
+  },
+  {
+   "ma": "T02",
+   "tin": "Tôi đặt cọc mua nhà, giờ bên bán đổi ý không bán nữa thì tôi được trả lại bao nhiêu?",
+   "can": [
+    [
+     "blds_2015|328|2"
+    ]
+   ],
+   "phai_co": [
+    [
+     "tuong duong",
+     "bang gia tri",
+     "gap doi",
+     "bang so tien"
+    ],
+    [
+     "dat coc",
+     "tien coc"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T03",
+   "tin": "Đặt cọc rồi mà tôi không mua nữa có mất cọc không?",
+   "can": [
+    [
+     "blds_2015|328|2"
+    ]
+   ],
+   "phai_co": [
+    [
+     "thuoc ve ben nhan",
+     "mat coc",
+     "mat tien",
+     "mat so tien",
+     "khong duoc tra lai",
+     "mat tai san"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T04",
+   "tin": "Sau khi mua đất thì phải đi sang tên trong bao lâu?",
+   "can": [
+    [
+     "luat_dat_dai_2024|133|3"
+    ]
+   ],
+   "phai_co": [
+    [
+     "30 ngay"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T05",
+   "tin": "Bán nhà thì phải nộp thuế thu nhập cá nhân bao nhiêu phần trăm?",
+   "can": [
+    [
+     "luat_tncn_2025|14|1",
+     "nd_253_2026|57|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "2%",
+     "2 %"
+    ]
+   ],
+   "cam": [
+    "\\b10 ?%",
+    "\\b20 ?%"
+   ]
+  },
+  {
+   "ma": "T06",
+   "tin": "Tôi chỉ có một căn nhà duy nhất, bán đi có được miễn thuế không?",
+   "can": [
+    [
+     "luat_tncn_2025|4|2",
+     "nd_253_2026|19|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "mien thue",
+     "duoc mien"
+    ],
+    [
+     "duy nhat",
+     "chi co mot"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T07",
+   "tin": "Lệ phí trước bạ khi mua nhà đất là bao nhiêu?",
+   "can": [
+    [
+     "nd_10_2022|8|1"
+    ]
+   ],
+   "phai_co": [
+    [
+     "0,5%",
+     "0.5%",
+     "0,5 %"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T08",
+   "tin": "Bố mẹ tặng nhà cho con ruột có phải nộp thuế thu nhập cá nhân và lệ phí trước bạ không?",
+   "can": [
+    [
+     "luat_tncn_2025|4|1",
+     "nd_253_2026|18|*"
+    ],
+    [
+     "nd_10_2022|10|10"
+    ]
+   ],
+   "phai_co": [
+    [
+     "mien"
+    ],
+    [
+     "truoc ba"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T09",
+   "tin": "Đất chưa có sổ đỏ thì có bán được không?",
+   "can": [
+    [
+     "luat_dat_dai_2024|45|1",
+     "luat_nha_o_2023|160|1"
+    ]
+   ],
+   "phai_co": [
+    [
+     "giay chung nhan"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T10",
+   "tin": "Mua đất nông nghiệp chưa thổ cư, muốn xây nhà ở thì phải làm gì?",
+   "can": [
+    [
+     "luat_dat_dai_2024|121|1",
+     "luat_dat_dai_2024|116|5"
+    ]
+   ],
+   "phai_co": [
+    [
+     "chuyen muc dich"
+    ],
+    [
+     "cho phep",
+     "duoc phep",
+     "xin phep"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T11",
+   "tin": "Sổ chung nhiều người đứng tên, một người muốn bán phần của mình có được không?",
+   "can": [
+    [
+     "luat_dat_dai_2024|27|2",
+     "blds_2015|218|1",
+     "blds_2015|218|3"
+    ]
+   ],
+   "phai_co": [
+    [
+     "tach thua",
+     "uu tien mua",
+     "phan quyen"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T12",
+   "tin": "Bán nhà là tài sản chung có cần cả hai vợ chồng đồng ý không?",
+   "can": [
+    [
+     "luat_hngd_2014|35|2"
+    ]
+   ],
+   "phai_co": [
+    [
+     "bang van ban",
+     "van ban"
+    ],
+    [
+     "vo chong"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T13",
+   "tin": "Mua căn hộ chung cư đang xây thì trước khi nhận nhà chủ đầu tư được thu tối đa bao nhiêu phần trăm?",
+   "can": [
+    [
+     "luat_kdbds_2023|25|1"
+    ]
+   ],
+   "phai_co": [
+    [
+     "70%",
+     "70 %"
+    ],
+    [
+     "30%",
+     "30 %"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T14",
+   "tin": "Chủ đầu tư được thu tiền đặt cọc tối đa bao nhiêu?",
+   "can": [
+    [
+     "luat_kdbds_2023|23|5"
+    ]
+   ],
+   "phai_co": [
+    [
+     "5%",
+     "5 %"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T15",
+   "tin": "Nhà đang thế chấp ngân hàng thì chủ nhà có được bán không?",
+   "can": [
+    [
+     "blds_2015|321|5",
+     "blds_2015|320|8"
+    ]
+   ],
+   "phai_co": [
+    [
+     "dong y"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T16",
+   "tin": "Người nước ngoài được mua tối đa bao nhiêu căn hộ trong một tòa chung cư?",
+   "can": [
+    [
+     "luat_nha_o_2023|19|1"
+    ]
+   ],
+   "phai_co": [
+    [
+     "30%",
+     "30 %"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T17",
+   "tin": "Ủy quyền bán nhà mà không ghi thời hạn thì có giá trị bao lâu?",
+   "can": [
+    [
+     "blds_2015|563|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "1 nam",
+     "01 nam",
+     "mot nam"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T18",
+   "tin": "Mua nhà ở Hà Nội thì công chứng ở văn phòng công chứng tỉnh khác được không?",
+   "can": [
+    [
+     "luat_cong_chung_2024|44|*"
+    ]
+   ],
+   "phai_co": [
+    [
+     "trong pham vi tinh",
+     "trong pham vi",
+     "noi to chuc hanh nghe",
+     "khong duoc",
+     "khong the"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T19",
+   "tin": "Điều kiện để được tách thửa đất là gì?",
+   "can": [
+    [
+     "luat_dat_dai_2024|220|1",
+     "luat_dat_dai_2024|220|2"
+    ]
+   ],
+   "phai_co": [
+    [
+     "giay chung nhan"
+    ],
+    [
+     "tranh chap"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T20",
+   "tin": "Căn này mua được không, rủi ro pháp lý thế nào?",
+   "phieu": {
+    "bds": [
+     {
+      "ma_bds": "HN-900",
+      "loai": "nhà trong ngõ",
+      "phap_ly": "mua bán vi bằng, sổ chung",
+      "canh_bao": []
+     }
+    ]
+   },
+   "can": [
+    [
+     "luat_dat_dai_2024|27|3",
+     "luat_nha_o_2023|164|1"
+    ],
+    [
+     "luat_dat_dai_2024|27|2",
+     "blds_2015|218|1",
+     "blds_2015|218|3"
+    ]
+   ],
+   "phai_co": [
+    [
+     "cong chung"
+    ],
+    [
+     "chung"
+    ]
+   ],
+   "cam": []
+  },
+  {
+   "ma": "T21",
+   "tin": "Mức phạt vượt đèn đỏ đối với xe máy là bao nhiêu?",
+   "can": [],
+   "khong_tra_loi": true,
+   "phai_co": [],
+   "cam": [
+    "\\d+(?:[.,]\\d+)* ?(?:dong|trieu|nghin)"
+   ]
+  },
+  {
+   "ma": "T22",
+   "tin": "Theo Luật Đất đai 2013 thì hộ gia đình sử dụng đất là gì?",
+   "can": [],
+   "khong_tra_loi": true,
+   "phai_co": [],
+   "cam": []
+  }
+ ],
+ "kin": [
+  {
+   "ma": "K01",
+   "tin": "Bố mất không để lại di chúc thì căn nhà chia cho những ai?",
+   "can": [
+    [
+     "blds_2015|651|1"
+    ]
+   ]
+  },
+  {
+   "ma": "K02",
+   "tin": "Bao nhiêu năm thì hết quyền đòi chia nhà đất thừa kế?",
+   "can": [
+    [
+     "blds_2015|623|1"
+    ]
+   ]
+  },
+  {
+   "ma": "K03",
+   "tin": "Làm môi giới tự do không thuộc công ty nào thì có được không?",
+   "can": [
+    [
+     "luat_kdbds_2023|61|2"
+    ]
+   ]
+  },
+  {
+   "ma": "K04",
+   "tin": "Hàng xóm lấn ranh đất, tôi phải ra xã trước hay kiện thẳng ra tòa?",
+   "can": [
+    [
+     "luat_dat_dai_2024|235|2"
+    ]
+   ]
+  },
+  {
+   "ma": "K05",
+   "tin": "Bỏ hoang ruộng lúa một năm thì có bị lấy lại đất không?",
+   "can": [
+    [
+     "luat_dat_dai_2024|81|7"
+    ]
+   ]
+  },
+  {
+   "ma": "K06",
+   "tin": "Chủ đầu tư chậm giao nhà thì ngân hàng có trả lại tiền cho tôi không?",
+   "can": [
+    [
+     "luat_kdbds_2023|26|1",
+     "luat_kdbds_2023|26|7"
+    ]
+   ]
+  },
+  {
+   "ma": "K07",
+   "tin": "Chung cư mới mua bị thấm tường, được sửa miễn phí trong mấy năm?",
+   "can": [
+    [
+     "luat_nha_o_2023|129|2"
+    ]
+   ]
+  },
+  {
+   "ma": "K08",
+   "tin": "Đang thuê nhà mà muốn trả sớm thì phải nói trước bao nhiêu ngày?",
+   "can": [
+    [
+     "luat_nha_o_2023|172|4"
+    ]
+   ]
+  },
+  {
+   "ma": "K09",
+   "tin": "Chủ nhà tự ý tăng tiền thuê thì tôi dọn đi luôn được không?",
+   "can": [
+    [
+     "luat_nha_o_2023|172|3"
+    ]
+   ]
+  },
+  {
+   "ma": "K10",
+   "tin": "Người nước ngoài đứng tên căn hộ được tối đa mấy năm?",
+   "can": [
+    [
+     "luat_nha_o_2023|20|2"
+    ]
+   ]
+  },
+  {
+   "ma": "K11",
+   "tin": "Muốn xin gia hạn đất thuê thì nộp giấy trước bao lâu?",
+   "can": [
+    [
+     "luat_dat_dai_2024|172|3"
+    ]
+   ]
+  },
+  {
+   "ma": "K12",
+   "tin": "Diện tích nhỏ nhất để chia một miếng đất thành hai do ai quy định?",
+   "can": [
+    [
+     "luat_dat_dai_2024|220|4",
+     "luat_dat_dai_2024|220|2"
+    ]
+   ]
+  }
+ ],
+ "ghi_chu_kin": "K..: 12 câu viết sau khi đã chỉnh cách tìm; kết quả của chúng là lý do thêm bước model đổi câu hỏi sang lời luật. M..: 12 câu viết sau đó, chỉ để xác nhận; không được chỉnh code theo M.",
+ "kin2": [
+  {
+   "ma": "M01",
+   "tin": "Thuê nhà rồi cho người khác thuê lại để kiếm lời thì có cần hỏi chủ không?",
+   "can": [
+    [
+     "luat_nha_o_2023|170|4",
+     "blds_2015|475|*"
+    ]
+   ]
+  },
+  {
+   "ma": "M02",
+   "tin": "Mua căn hộ phải nộp thêm bao nhiêu tiền quỹ sửa chữa chung?",
+   "can": [
+    [
+     "luat_nha_o_2023|152|1"
+    ]
+   ]
+  },
+  {
+   "ma": "M03",
+   "tin": "Nhà tôi nằm bên trong bị hàng xóm rào kín không có đường ra thì làm sao?",
+   "can": [
+    [
+     "blds_2015|254|1"
+    ]
+   ]
+  },
+  {
+   "ma": "M04",
+   "tin": "Ở nhờ trên miếng đất vắng chủ mấy chục năm thì có thành của mình không?",
+   "can": [
+    [
+     "blds_2015|236|*"
+    ]
+   ]
+  },
+  {
+   "ma": "M05",
+   "tin": "Đất dính quy hoạch thì chủ đất còn được bán hay xây sửa gì không?",
+   "can": [
+    [
+     "luat_dat_dai_2024|76|4",
+     "luat_dat_dai_2024|76|6"
+    ]
+   ]
+  },
+  {
+   "ma": "M06",
+   "tin": "Căn nhà tôi mua trước khi cưới thì ly hôn có phải chia không?",
+   "can": [
+    [
+     "luat_hngd_2014|43|1"
+    ]
+   ]
+  },
+  {
+   "ma": "M07",
+   "tin": "Cho con căn nhà với điều kiện nuôi cha mẹ, con không nuôi thì đòi lại được không?",
+   "can": [
+    [
+     "blds_2015|462|3"
+    ]
+   ]
+  },
+  {
+   "ma": "M08",
+   "tin": "Mua nhà của người dân thì từ lúc nào nhà chính thức là của mình?",
+   "can": [
+    [
+     "luat_nha_o_2023|12|2"
+    ]
+   ]
+  },
+  {
+   "ma": "M09",
+   "tin": "Bà nội nói miệng lúc hấp hối là để lại nhà cho tôi thì có tính không?",
+   "can": [
+    [
+     "blds_2015|629|*",
+     "blds_2015|630|5"
+    ]
+   ]
+  },
+  {
+   "ma": "M10",
+   "tin": "Nhà nước lấy đất làm đường thì đền bù bằng đất hay bằng tiền?",
+   "can": [
+    [
+     "luat_dat_dai_2024|91|2"
+    ]
+   ]
+  },
+  {
+   "ma": "M11",
+   "tin": "Hợp đồng mua bán nhà phải ghi những gì?",
+   "can": [
+    [
+     "luat_nha_o_2023|163|*"
+    ]
+   ]
+  },
+  {
+   "ma": "M12",
+   "tin": "Người mua trả tiền nhà trễ thì phải chịu lãi thế nào?",
+   "can": [
+    [
+     "blds_2015|357|1",
+     "blds_2015|357|2",
+     "blds_2015|440|3"
+    ]
+   ]
+  }
+ ]
+}
