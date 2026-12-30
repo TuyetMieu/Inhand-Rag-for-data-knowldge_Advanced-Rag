@@ -46,6 +46,6 @@ _sao_luu/
 /dataset/
 /luat_rag/nguon/
 /luat_rag/du_lieu/
-/du_lieu_dat/goc/
+!/du_lieu_dat/bds.sqlite
 /so_sanh_model/khoa_het_luot.json
 /so_sanh_model/cai_dat_app.json
