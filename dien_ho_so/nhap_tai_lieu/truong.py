@@ -8,6 +8,7 @@ import unicodedata
 
 from dien_ho_so import cau_hinh
 from dien_ho_so.doc_tin_nhan import kd
+from dien_ho_so.nhap_tai_lieu import dinh_dang
 from db import truy_van as q
 from tools.sinh_ho_so import doc_so
 
@@ -271,6 +272,20 @@ def _doc_gia_tri(v, cach, a):
         return (s, x, y) if 6 <= len(s) <= 90 else None
 
 
+def _hong(v, cach, a):
+    """Nhãn có nhưng giá trị sai định dạng (chỉ xét chữ đọc từ ảnh) → mục trống kèm lý do để app hỏi, thay vì bỏ qua."""
+    kieu = {"ngay": "ngay", "cccd": "cccd", "sdt": "sdt"}.get(cach)
+    i = v.i(a)
+    if not kieu or v.dong[i][3] is None:
+        return None
+    s = v.dong[i][2]
+    for k, x, y, ly in dinh_dang.soat(s):
+        x, y = x + v.dau[i], y + v.dau[i]
+        if k == kieu and a <= y and x - a <= 12 and not re.search(r"\d", v.chu[a:x]):
+            return None, x, y, f"{ly}: “{v.chu[x:y].strip()}”. Hãy nhìn bản gốc rồi gõ vào"
+    return None
+
+
 def nguoi(v):
     su_kien = []
     for i, (_, _, s, _) in enumerate(v.dong):
@@ -299,7 +314,7 @@ def nguoi(v):
             su_kien.append((m.start(), 1, "trong", None, None))
     for k, mau, cach in THUOC:
         for m in re.finditer(mau, v.k):
-            g = _doc_gia_tri(v, cach, m.end())
+            g = _doc_gia_tri(v, cach, m.end()) or _hong(v, cach, m.end())
             if g and k in ("ngay_cap", "noi_cap"):
                 truoc = [x[0] for x in re.finditer(r"\d{12}|cccd|cmnd|can cuoc|dinh danh|(?:so so|so vao so|chung nhan(?: quyen)?|doanh nghiep|mst)", v.k[max(0, m.start() - 260):m.start()])]
                 if not truoc or not re.match(r"\d|cccd|cmnd|can|dinh", truoc[-1]):
@@ -471,6 +486,23 @@ def so_tien(v, loai):
     return xet[0]
 
 
+def _dong_hong(v, kieu):
+    for i, (_, _, s, w) in enumerate(v.dong):
+        if w is not None:
+            for k, a, b, ly in dinh_dang.soat(s):
+                if k == kieu:
+                    yield v.dau[i], v.dau[i] + a, v.dau[i] + b, f"{ly}: “{s[a:b].strip()}”. Hãy nhìn bản gốc rồi gõ vào"
+
+
+def _ngay_giay_hong(v):
+    return next(((a, b, ly) for d, a, b, ly in _dong_hong(v, "ngay") if re.search(r"hom nay|ngay (?:lap|ky|giao dich|chung tu|hach toan)", v.k[d:b])), None)
+
+
+def _tien_hong(v, loai):
+    mau = TIEN_NHAN.get(loai)
+    return next(((a, b, ly) for d, a, b, ly in _dong_hong(v, "tien") if re.search(rf"(?<![a-z])(?:{mau})[^\d\n]{{0,75}}$", v.k[d:a])), None) if mau else None
+
+
 def trich(dong, ten_file, ma_kh=None, qr=()):
     v = Van(dong)
     muc = []
@@ -490,13 +522,17 @@ def trich(dong, ten_file, ma_kh=None, qr=()):
     x = ngay_giay(v, loai)
     if x:
         them("ngay_giay", f"{x[0]:%d/%m/%Y}", x[1], x[2])
+    elif x := _ngay_giay_hong(v):
+        them("ngay_giay", None, x[0], x[1], tc=0, ghi=x[2])
     if hd:
         uu = "HĐC" if loai in ("dat_coc", "phieu_thu", "da_nhan_coc") else "GC" if loai == "giu_cho" else "HĐTD" if loai == "vay" else "HĐMB"
         dem = collections.Counter(s for s, *_ in hd)
         s, a, b = max(hd, key=lambda h: (h[0].startswith(uu + "-"), dem[h[0]], -h[1]))
         them("so_hop_dong", s, a, b)
-    x = so_tien(v, loai)
-    if x:
+    x, tien_hong = so_tien(v, loai), _tien_hong(v, loai)
+    if tien_hong and not (x and (x[3] or x[1] < tien_hong[0])):
+        them("so_tien", None, tien_hong[0], tien_hong[1], tc=0, ghi=tien_hong[2], nhan=TIEN_CUA.get(loai))
+    elif x:
         them("so_tien", x[0], x[1], x[2], ghi={True: "khớp số tiền viết bằng chữ", False: "KHÁC số tiền viết bằng chữ trong giấy", None: None}[x[3]], nhan=TIEN_CUA.get(loai))
     kh = next((k for k in _khach()[0] if k["ma_kh"] == ma), None)
     x = ma_can(v, kh and kh["ma_can"])
@@ -520,7 +556,11 @@ def trich(dong, ten_file, ma_kh=None, qr=()):
             m = next(iter(con.values()))
             g["cccd"] = [(m[1], m.start(), m.end(), "số nằm rời khỏi nhãn, app đoán đây là CCCD của khách")]
     for k in ("ngay_sinh", "gioi_tinh", "cccd", "ngay_cap", "noi_cap", "dia_chi", "dia_chi_lh", "sdt", "email", "hon_nhan"):
-        ds_g = g.get(k) or []
+        ds_g = [x for x in g.get(k) or [] if x[0] is not None]
+        if not ds_g and g.get(k):
+            _, a, b, ly = g[k][0]
+            them(k, None, a, b, tc=0, ghi=ly)
+            continue
         if k == "cccd" and len(ds_g) > 1 and g.get("doi"):
             so_doi, ds_g = ds_g[1], ds_g[:1]
         if not ds_g:
@@ -531,7 +571,7 @@ def trich(dong, ten_file, ma_kh=None, qr=()):
     doi = vc[0]["ten"] if vc else g.get("doi")
     if doi:
         them("vo_chong", *doi)
-        so = (vc and vc[0].get("cccd")) or ([so_doi] if so_doi else [])
+        so = [x for x in vc and vc[0].get("cccd") or [] if x[0] is not None] or ([so_doi] if so_doi else [])
         if not so and len(g.get("cccd") or []) == 1:
             m = re.compile(r"\s*(?:va|,|;)\s*(?:cccd|cmnd)?[^\d\n]{0,12}(\d{12})(?!\d)").match(v.k, g["cccd"][0][2])
             so = [(m[1], m.start(1), m.end(1))] if m else []

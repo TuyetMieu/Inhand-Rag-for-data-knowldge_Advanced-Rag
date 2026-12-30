@@ -6,6 +6,7 @@ import sys
 import threading
 from collections import OrderedDict
 
+from dien_ho_so.nhap_tai_lieu.doc_api import cau_rieng_tu
 from dien_ho_so import bo_sua_van_ban, cau_hinh, dien, hoi_ho_so, khach_moi, mau_kho, mua_lai, sua_giay, tim_noi_dung, tim_tai_lieu, tinh_huong, tro_ly, so_giay, tu_soan
 from dien_ho_so.doc_tin_nhan import cac_ngay, cac_so_tien, goi_model, kd, ma_kh_trong
 from dien_ho_so.nhap_tai_lieu import api
@@ -17,7 +18,7 @@ from db import truy_van as q
 
 GIUP = ("Tôi giúp được bốn việc về hồ sơ khách: hỏi tiến độ, tiền, hợp đồng của khách; đưa giấy tờ khách đã có; nhập và đọc tài liệu bạn đưa vào; "
         "gợi ý và điền giấy. Bạn nêu mã khách (ví dụ KH008) và việc cần làm.")
-CACH_NHAP = ("Bạn bấm nút đính kèm và chọn file PDF, ảnh chụp, Word hoặc Excel, chọn nhiều file một lần cũng được. Tôi đọc chữ ngay trên máy này, tách thông tin, so với dữ liệu khách rồi để bạn xem từng mục. "
+CACH_NHAP = ("Bạn bấm nút đính kèm và chọn file PDF, ảnh chụp, Word hoặc Excel, chọn nhiều file một lần cũng được. Tôi đọc chữ, tách thông tin, so với dữ liệu khách rồi để bạn xem từng mục. "
              "Bạn duyệt thì tài liệu mới được lưu và dùng để điền giấy.")
 LOI_NHAC = """Bạn phân loại câu nói của nhân viên bất động sản về hồ sơ khách hàng. Chỉ trả JSON {"viec": "...", "muc": [...], "giay": "..." | null}.
 viec:
@@ -211,8 +212,8 @@ def _nhap(tin, s, tep):
     if not ma:
         if re.search(r"cho duyet|nao|\bgi\b|danh sach|duyet|liet ke", lenh):
             d = [f"Có {len(cho)} tài liệu chờ duyệt:"] + [f"  - {x['ma']} – {x['ten']}: {x['ten_loai']}, {x['ma_kh'] or 'chưa rõ khách'}, còn {x['con_hoi']} mục cần trả lời" for x in cho[:15]] + (["Nhắn mã (ví dụ “xem " + cho[0]["ma"] + "”) để xem từng mục."] if cho else [])
-            return _kq("\n".join(d) if cho else "Không có tài liệu nào đang chờ duyệt. " + CACH_NHAP, "ok" if cho else "khong_co", phieu={"tai_lieu": _phieu_tl(cho)}, cho_duyet_tai_lieu=cho, mo_nhap=not cho, **k)
-        return _kq(CACH_NHAP, mo_nhap=True, cho_duyet_tai_lieu=cho, **k)
+            return _kq("\n".join(d) if cho else "Không có tài liệu nào đang chờ duyệt. " + CACH_NHAP + " " + cau_rieng_tu(), "ok" if cho else "khong_co", phieu={"tai_lieu": _phieu_tl(cho)}, cho_duyet_tai_lieu=cho, mo_nhap=not cho, **k)
+        return _kq(CACH_NHAP + " " + cau_rieng_tu(), mo_nhap=True, cho_duyet_tai_lieu=cho, **k)
     try:
         x = api.xem(ma)
     except LookupError:

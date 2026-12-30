@@ -6,6 +6,7 @@ from pathlib import Path
 
 from dien_ho_so import cau_hinh, dien, tim_tai_lieu
 from dien_ho_so.nhap_tai_lieu import api
+from dien_ho_so.nhap_tai_lieu.doc_api import cau_rieng_tu
 from tro_ly_chung.dieu_phoi import BUOC, TEN, DieuPhoi, ghep, ho_so_chinh
 
 from PySide6.QtCore import QObject, QSize, Qt, QTimer, Signal
@@ -200,7 +201,7 @@ class TrangChatChung(U.TrangChat):
             h.addWidget(b)
             l.addWidget(c)
         if self.kem_ds:
-            l.addWidget(nhan("App đọc chữ trong giấy tờ ngay trên máy, không gửi file lên mạng. Khi hỏi nội dung giấy, đoạn liên quan được che tên, số rồi mới gửi model.", "mo"), 1)
+            l.addWidget(nhan(cau_rieng_tu() + " Khi hỏi nội dung giấy, đoạn liên quan được che tên, số rồi mới gửi model.", "mo"), 1)
         self.dai_kem.setVisible(bool(self.kem_ds))
 
     def _ve_dang_lam(self, chu):
@@ -588,7 +589,7 @@ class TrangTaiLieu(QWidget):
         v = QVBoxLayout(w)
         v.setContentsMargins(24, 20, 14, 18)
         v.addWidget(nhan("Tài liệu", "tieu_de"))
-        v.addWidget(nhan("Kéo thả PDF, ảnh chụp, Word hoặc Excel vào đây. App đọc chữ ngay trên máy, không gửi file lên mạng.", "phu"))
+        v.addWidget(nhan("Kéo thả PDF, ảnh chụp, Word hoặc Excel vào đây. " + cau_rieng_tu(), "phu"))
         self.n_them = U.nut("Thêm tài liệu", self.chon_file, chinh=True, icon="cong")
         v.addWidget(self.n_them)
         self.thanh = QProgressBar()

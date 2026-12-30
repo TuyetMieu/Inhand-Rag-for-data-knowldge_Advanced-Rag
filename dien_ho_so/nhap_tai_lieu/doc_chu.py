@@ -12,13 +12,16 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
 from dien_ho_so import cau_hinh
+from dien_ho_so.nhap_tai_lieu import dinh_dang, doc_api
 from config import long_path
 from ingest.extract import W, _p_text, _table_lines, _v
 from ingest.ocr import TESS, TESSDATA
 
 TOI_DA_MB, TOI_DA_TRANG, TOI_DA_DONG_XLSX, TOI_DA_GIAI_NEN = 60, 200, 5000, 400 * 2 ** 20
 IT_CHU = 25
+ANH_CA_TRANG, ANH_DANG_KE, CHU_LAN_TRANG_QUET = 0.5, 0.15, 600
 QUA_MO = 45
+DO_HON, DAU_NHO, DAU_TO = 40, 0.07, 0.4
 CANH_DAI = 3300
 SO_LUONG = max(2, min(10, (os.cpu_count() or 4) // 2))
 _CHO = threading.BoundedSemaphore(SO_LUONG)
@@ -68,6 +71,31 @@ def loai_file(b, ten):
     raise LoiFile(f"Chưa hỗ trợ loại file {duoi or 'này'}. Nhận PDF, ảnh, Word (.docx), Excel (.xlsx)")
 
 
+def loc_dau_do(m):
+    """Ảnh RGB → ảnh xám đã xóa nét con dấu đỏ. Chỉ xóa trong khung hình đỏ to cỡ con dấu; chữ in đỏ nằm ngoài dấu giữ nguyên."""
+    import cv2
+    xam = cv2.cvtColor(m, cv2.COLOR_RGB2GRAY)
+    t = min(1.0, 1200 / max(xam.shape))
+    n = cv2.resize(m, None, fx=t, fy=t, interpolation=cv2.INTER_AREA).astype(np.int16)
+    do = n[..., 0] - n[..., 1:].max(axis=2)
+    nen = max(0, int(np.median(do)))
+    k = cv2.morphologyEx((do > nen + DO_HON).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((5, 5), np.uint8))
+    canh = max(k.shape)
+    for x, y, w, h, _ in cv2.connectedComponentsWithStats(k)[2][1:]:
+        if min(w, h) < DAU_NHO * canh or max(w, h) > DAU_TO * canh:
+            continue
+        o = np.s_[max(0, int((y - 4) / t)):int((y + h + 4) / t) + 1, max(0, int((x - 4) / t)):int((x + w + 4) / t) + 1]
+        v, g = m[o].astype(np.int16), xam[o]
+        r, d = v[..., 0], v[..., 0] - v[..., 1:].max(axis=2) - nen
+        net, giay = d > DO_HON, d < 12
+        if not net.any() or not giay.any():
+            continue
+        sang = float(np.median(g[giay]))
+        moi = np.minimum(r * (sang / max(float(np.median(r[net])), 1.0)), sang)
+        xam[o] = np.where(d >= 12, np.maximum(moi, g), g).astype(np.uint8)
+    return xam
+
+
 def _xam(im):
     from PIL import ImageOps
     im = ImageOps.exif_transpose(im)
@@ -76,6 +104,8 @@ def _xam(im):
         im = im.convert("RGBA")
         nen = Image.new("RGBA", im.size, "white")
         im = Image.alpha_composite(nen, im)
+    if im.mode in ("RGB", "RGBA", "CMYK", "YCbCr"):
+        return loc_dau_do(np.asarray(im.convert("RGB")))
     return np.asarray(im.convert("L"))
 
 
@@ -178,7 +208,27 @@ def ocr_anh(a, huy=None):
     return kq, round(d, 1), round(huong * 90 + g, 1)
 
 
-def _lam_trang(viec, tien_do, huy, tong):
+def _doc_mot(n, a, huy, api):
+    if not api:
+        return (*ocr_anh(a, huy), "tesseract")
+    hong = False
+    try:
+        kq, d, g = ocr_anh(a, huy)
+    except (FileNotFoundError, LoiFile):
+        kq, d, g, hong = [], 0.0, 0.0, True
+    k = round(g / 90)
+    x = api.doc(n, _xoay(np.ascontiguousarray(np.rot90(_co_chuan(a), k)), g - 90 * k), kq, d)
+    if bi_huy(huy):
+        raise DaHuy
+    if x is None:
+        if hong:
+            raise LoiFile(f"Trang {n}: model chưa đọc ({api.loi.get(n) or 'đã dùng hết số trang cho phép mỗi file'}) và Tesseract trên máy chưa cài hoặc bị lỗi")
+        return kq, d, g, "tesseract"
+    x, ten = x
+    return x, round(_diem(x)[0], 1), g, ten
+
+
+def _lam_trang(viec, tien_do, huy, tong, api=None):
     xong, khoa = [0], threading.Lock()
 
     def mot(v):
@@ -186,7 +236,7 @@ def _lam_trang(viec, tien_do, huy, tong):
         if bi_huy(huy):
             raise DaHuy
         a = lay()
-        ra = (*ocr_anh(a, huy), _doc_qr(a))
+        ra = (*_doc_mot(n, a, huy, api), _doc_qr(a))
         with khoa:
             xong[0] += 1
             if tien_do:
@@ -223,6 +273,12 @@ def _dong_pdf(pg):
     return ra
 
 
+def _phan_anh(pg):
+    import pymupdf
+    s = sum(abs((pymupdf.Rect(x["bbox"]) & pg.rect).get_area()) for x in pg.get_image_info() if pymupdf.Rect(x["bbox"]).intersects(pg.rect))
+    return min(1.0, s / max(pg.rect.get_area(), 1))
+
+
 def _pdf(b, tien_do, huy, cb):
     import pymupdf
     pymupdf.TOOLS.mupdf_display_errors(False)
@@ -242,14 +298,18 @@ def _pdf(b, tien_do, huy, cb):
         if bi_huy(huy):
             raise DaHuy
         x = _dong_pdf(pg)
-        if sum(len(re.sub(r"\W", "", s)) for s in x) >= IT_CHU:
+        so, anh = sum(len(re.sub(r"\W", "", s)) for s in x), _phan_anh(pg)
+        if so >= IT_CHU and not (anh >= ANH_CA_TRANG and so < CHU_LAN_TRANG_QUET):
             chu[i] = x
+            if ANH_DANG_KE <= anh < ANH_CA_TRANG:
+                cb.append(f"Trang {i} có ảnh chèn giữa chữ, chữ trong ảnh chưa được đọc")
         elif pg.get_images() or len(pg.get_drawings()) > 20:
             def lay(i=i):
                 with khoa:
                     pg = d[i - 1]
-                    p = pg.get_pixmap(dpi=min(300, int(72 * 4500 / max(pg.rect.width, pg.rect.height, 1))), colorspace=pymupdf.csGRAY)
-                    return np.frombuffer(p.samples, np.uint8).reshape(p.height, p.stride)[:, :p.width].copy()
+                    p = pg.get_pixmap(dpi=min(300, int(72 * 4500 / max(pg.rect.width, pg.rect.height, 1))), colorspace=pymupdf.csRGB)
+                    m = np.frombuffer(p.samples, np.uint8).reshape(p.height, p.stride)[:, :p.width * 3].reshape(p.height, p.width, 3).copy()
+                return loc_dau_do(m)
             viec.append((i, lay))
         else:
             chu[i] = x
@@ -356,23 +416,26 @@ def _anh(b, cb):
     return {}, [(i, lambda a=a: a) for i, a in enumerate(ds, 1)], n
 
 
-def doc_bytes(b, ten, tien_do=None, huy=None):
+def doc_bytes(b, ten, tien_do=None, huy=None, goi=None):
     if len(b) > TOI_DA_MB * 2 ** 20:
         raise LoiFile(f"File nặng {len(b) / 2 ** 20:.0f} MB, vượt mức {TOI_DA_MB} MB")
     kieu, cb = loai_file(b, ten), []
     chu, viec, n = _pdf(b, tien_do, huy, cb) if kieu == "pdf" else {"docx": _docx, "xlsx": _xlsx, "anh": _anh}[kieu](b, cb)
     if tien_do and viec:
         tien_do(f"Đang đọc ảnh: 0/{len(viec)} trang", (n - len(viec)) / n)
-    ocr = _lam_trang(viec, tien_do, huy, n)
+    api = doc_api.Luot(goi, lambda: bi_huy(huy)) if viec and (goi or doc_api.bat()) else None
+    ocr = _lam_trang(viec, tien_do, huy, n, api)
+    if api:
+        cb += api.canh_bao()
     dong, trang, qr = [], [], []
     for i in range(1, n + 1):
         if i in ocr:
-            kq, d, g, q = ocr[i]
+            kq, d, g, may_doc, q = ocr[i]
             if d < 35 and sum(len(re.sub(r"\W", "", x)) for x, _ in kq) < 40 and n > 1:
                 cb.append(f"Trang {i} trắng hoặc không có chữ")
                 trang.append({"trang": i, "nguon": "trang", "tin_cay": None, "xoay": 0})
                 continue
-            trang.append({"trang": i, "nguon": "ocr", "tin_cay": d, "xoay": g})
+            trang.append({"trang": i, "nguon": "ocr", "tin_cay": d, "xoay": g, "may_doc": may_doc})
             dong += [[i, j, s, [[t, round(c)] for t, c in ds]] for j, (s, ds) in enumerate(kq, 1)]
             qr += [[i, q]] if q else []
         else:
@@ -380,6 +443,7 @@ def doc_bytes(b, ten, tien_do=None, huy=None):
             dong += [[i, j, s, None] for j, s in enumerate((x for x in chu.get(i, []) if x.strip()), 1)]
     if not dong:
         raise LoiFile("Không thấy chữ nào trong file. Nếu là ảnh chụp thì chụp lại rõ hơn, đủ sáng, thẳng góc")
+    cb += dinh_dang.ha_tin(dong)
     o = [t for t in trang if t["nguon"] == "ocr"]
     if o and len(o) == len([t for t in trang if t["nguon"] == "ocr" or chu.get(t["trang"])]):
         tb = sum(t["tin_cay"] for t in o) / len(o)
